@@ -1258,36 +1258,6 @@ redirect_from:
     <button class="publication-filter" type="button" data-publication-filter="2024" aria-pressed="false">2024</button>
   </div>
 
-  <!-- MERIDIAN / Yi Town paper (with Jingyi) -->
-  <div class="paper-box" data-publication-year="2026" data-stage="personal">
-    <div class="paper-box-image">
-      <div class="badge">Preprint</div>
-      <img src="images/meridian_yi_town.png" alt="Yi Town: Jingyi and Yifan by the fountain with the guide Rayford and the cats Coffee and Duoduo, houses 6, 7 and 9 below" width="75%">
-    </div>
-    <div class="paper-box-text">
-      <a href="https://arxiv.org/abs/2610.41776"
-         target="_blank" rel="noopener">
-        MERIDIAN: Memory-Encoded Rituals for Intimacy across Distance in an Interactive, Asynchronous Neighbourhood
-      </a>
-      Jingyi Chen, <strong>Yang, Yifan</strong><sup>&dagger;</sup>.<br>
-      <em>arXiv</em>, 2026. <a class="paper-venue-url" href="https://arxiv.org/abs/2610.41776" target="_blank" rel="noopener">https://arxiv.org/abs/2610.41776</a>
-
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2610.41776"
-           target="_blank" rel="noopener"
-           class="paper-link link-paper"><i class="fas fa-file-alt" aria-hidden="true"></i>Paper</a>
-
-        <a href="https://jingyifan.love/"
-           target="_blank" rel="noopener"
-           class="paper-link link-doi"><i class="fas fa-gamepad" aria-hidden="true"></i>Play</a>
-
-        <a href="https://github.com/rayford295/yi-town"
-           target="_blank" rel="noopener"
-           class="paper-link link-code"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
-      </div>
-    </div>
-  </div>
-
   <!-- PrepStreet Paper (preprint) -->
   <div class="paper-box" data-publication-year="2026" data-stage="phd">
     <div class="paper-box-image">
@@ -1380,6 +1350,36 @@ redirect_from:
            class="paper-link link-doi"><i class="fas fa-link" aria-hidden="true"></i>DOI</a>
 
         <a href="https://github.com/rayford295/RAPID"
+           target="_blank" rel="noopener"
+           class="paper-link link-code"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MERIDIAN / Yi Town paper (with Jingyi) -->
+  <div class="paper-box" data-publication-year="2026" data-stage="personal">
+    <div class="paper-box-image">
+      <div class="badge">Preprint</div>
+      <img src="images/meridian_yi_town.png" alt="Yi Town: Jingyi and Yifan by the fountain with the guide Rayford and the cats Coffee and Duoduo, houses 6, 7 and 9 below" width="75%">
+    </div>
+    <div class="paper-box-text">
+      <a href="https://arxiv.org/abs/2610.41776"
+         target="_blank" rel="noopener">
+        MERIDIAN: Memory-Encoded Rituals for Intimacy across Distance in an Interactive, Asynchronous Neighbourhood
+      </a>
+      Jingyi Chen, <strong>Yang, Yifan</strong><sup>&dagger;</sup>.<br>
+      <em>arXiv</em>, 2026. <a class="paper-venue-url" href="https://arxiv.org/abs/2610.41776" target="_blank" rel="noopener">https://arxiv.org/abs/2610.41776</a>
+
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2610.41776"
+           target="_blank" rel="noopener"
+           class="paper-link link-paper"><i class="fas fa-file-alt" aria-hidden="true"></i>Paper</a>
+
+        <a href="https://jingyifan.love/"
+           target="_blank" rel="noopener"
+           class="paper-link link-doi"><i class="fas fa-gamepad" aria-hidden="true"></i>Play</a>
+
+        <a href="https://github.com/rayford295/yi-town"
            target="_blank" rel="noopener"
            class="paper-link link-code"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
       </div>
