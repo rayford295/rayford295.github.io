@@ -1288,6 +1288,36 @@ redirect_from:
     </div>
   </div>
 
+  <!-- PrepStreet Paper (preprint) -->
+  <div class="paper-box" data-publication-year="2026" data-stage="phd">
+    <div class="paper-box-image">
+      <div class="badge">Preprint</div>
+      <img src="images/prepstreet_framework.png" alt="PrepStreet framework: multimodal pre-event inputs, A Predict, B Generate, C Integrate" width="75%">
+    </div>
+    <div class="paper-box-text">
+      <a href="https://arxiv.org/abs/2612.00626"
+         target="_blank" rel="noopener">
+        Seeing Hurricane Damage Before It Happens: Multimodal GeoAI for Street-Level Prediction and Visualization
+      </a>
+      <strong>Yang, Yifan</strong>, Lei Zou.<br>
+      <em>arXiv</em>, 2026. <a class="paper-venue-url" href="https://arxiv.org/abs/2612.00626" target="_blank" rel="noopener">https://arxiv.org/abs/2612.00626</a>
+
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2612.00626"
+           target="_blank" rel="noopener"
+           class="paper-link link-paper"><i class="fas fa-file-alt" aria-hidden="true"></i>Paper</a>
+
+        <a href="https://rayford295.github.io/PrepStreet/"
+           target="_blank" rel="noopener"
+           class="paper-link link-doi"><i class="fas fa-link" aria-hidden="true"></i>Demo</a>
+
+        <a href="https://github.com/rayford295/PrepStreet"
+           target="_blank" rel="noopener"
+           class="paper-link link-code"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
+      </div>
+    </div>
+  </div>
+
   <!-- CrossViewGate GeoSearch Paper -->
   <div class="paper-box" data-publication-year="2026" data-stage="phd">
     <div class="paper-box-image">
