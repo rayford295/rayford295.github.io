@@ -875,30 +875,6 @@ layout: compress
   document.addEventListener('visibilitychange', function () { if (reduce) return; cancelAnimationFrame(raf); if (!document.hidden) raf = requestAnimationFrame(frame); });
 })();
 </script>
-<!-- Rolling digits on the big clock: each changed digit slides in -->
-<style>
-  .hp-digit { display: inline-block; background: inherit; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
-  .hp-digit.roll { animation: hp-roll .45s cubic-bezier(.2, .8, .2, 1); }
-  @keyframes hp-roll { from { transform: translateY(-35%); opacity: 0; } to { transform: none; opacity: 1; } }
-  @media (prefers-reduced-motion: reduce) { .hp-digit.roll { animation: none; } }
-</style>
-<script>
-(function () {
-  var clock = document.getElementById('homepage-clock'); if (!clock) return;
-  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, last = '';
-  var obs = new MutationObserver(render);
-  function render() {
-    var t = clock.textContent; if (t === last) return;
-    var prev = last, html = ''; last = t;
-    for (var i = 0; i < t.length; i++) {
-      var c = t[i];
-      html += /\d/.test(c) ? '<span class="hp-digit' + (prev && prev[i] !== c && !reduce ? ' roll' : '') + '">' + c + '</span>' : c;
-    }
-    obs.disconnect(); clock.innerHTML = html; obs.observe(clock, { childList: true, characterData: true, subtree: true });
-  }
-  obs.observe(clock, { childList: true, characterData: true, subtree: true }); render();
-})();
-</script>
 
     {% include scripts.html %}
   </body>
