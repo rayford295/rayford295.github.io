@@ -801,6 +801,105 @@ layout: compress
       }());
     </script>
 
+<!-- Variant C: a dotted world map with the live day/night line behind the clocks; each clock's city lights up with an arc from College Station -->
+<style>
+  .homepage-minimal__time-suite { isolation: isolate; }
+  #hp-world { position: absolute; left: 50%; top: 50%; z-index: -1; pointer-events: none; transform: translate(-50%, -50%); }
+  .homepage-minimal__world-clock { cursor: default; transition: transform .3s cubic-bezier(.2,.8,.2,1); }
+  .homepage-minimal__world-clock.is-on { transform: translateY(-4px) scale(1.06); }
+  .homepage-minimal__world-clock.is-on .homepage-minimal__world-clock-city { color: #9a6a1f; }
+  .homepage-minimal__panel { transition: transform .4s cubic-bezier(.2,.8,.2,1), box-shadow .4s; }
+  .homepage-minimal__panel:hover { transform: translateY(-3px); box-shadow: 0 30px 70px -28px rgba(20, 40, 61, .35); }
+</style>
+<script>
+(function () {
+  var MASK = '000000007ff7ffff8003e000000700000000000000c0078fffff0002000000004000000000000018ff007fff00000003001ff801d00000000375af003ffe0000000408fffff0c00001fe007f23783ffe0000f0001bffffffff083ffffffffffffffffffc00e0040000000000dffffffffffffffffff0c30000000000000003ffffffe2080e00003effffffffffffffbf07f9ffffc0700000003e4ffffffffffffc6000601fffe07e000002063fffffffffff018002000ffffe7f80000210fffffffffffc0380000007fffe7fc0000bbfffffffffffff8200000007fffff8400000ffffffffffffff4000000003fffffc200001ffffffffffffff0000000003fffffa000001fbf5e7fffffffe0000000003fffff000000f9de067fffffff08000000003ffffc000000f12dff7ffffff608000000001ffff8000000f041ff3ffffff910000000000ffffc0000007f007ffffffff0700000000007fff0000000ffc83ffffffff0800000000001ff20000000fffffefffffff8000000000002f810000001ffffbf7ffffff00000000000017800000003ffffdfa1fffff80000000000003830000007ffffeff0ff7fc00000000000003884000007ffffefe07c7c000000000000001f80000003ffffe7c0783e0800000000000001e0000007fffff700301f080000000000000060000007fffff8003017080000000000000022e00003ffffff003012100000000000000007f80001ffffff000800020000000000000007fe0000d3fffe000028300000000000000007ff000000fffc00001460000000000000000fff000000fff800000ce0000000000000000fffe00000fff000000ce8700000000000001ffff800007ff0000000001c0000000000000ffffc00007ff0000001801e00000000000007fffc00007ff0000000040100000000000007fff800007ff000000000e000000000000003fff000007ff100000003c400000000000001fff000007fe300000007fc00000000000000fff000007fc20000000ffe00000000000000ffe000003fc60000007fff00000000000000ff8000003fc20000007fff80000000000000ff8000003f800000003fff80000000000001ff0000001f000000003fff80000000000001fe0000001e000000003c3f80000000000001f80000000000000000001f00000000000001f80000000000000000000f00000000000001e00000000000000000000000200000000003e00000000000000000000200800000000003c00000000000000000000001000000000003c00000000000000000000000000000000003800000000000000000000000000000000003000000000000000000000000000000000000c000000000000000000000000000000000000000000000000000000000000', COLS = 144, ROWS = 56, STEP = 2.5, LAT0 = 80;
+  var suite = document.querySelector('.homepage-minimal__time-suite');
+  var cv = document.createElement('canvas'); cv.id = 'hp-world'; cv.setAttribute('aria-hidden', 'true'); suite.prepend(cv);
+  var ctx = cv.getContext('2d'), reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var land = [];
+  for (var r = 0; r < ROWS; r++) { var hex = MASK.substr(r * 36, 36), bits = BigInt('0x' + hex).toString(2).padStart(COLS, '0'); for (var c = 0; c < COLS; c++) if (bits[c] === '1') land.push([-180 + STEP / 2 + c * STEP, LAT0 - r * STEP]); }
+  var HOME = [-96.33, 30.63];
+  var CITY = { "Xi'an, China": [108.94, 34.34], 'Shenzhen, China': [114.06, 22.54], 'Los Angeles, USA': [-118.24, 34.05], 'Helsinki, Finland': [24.94, 60.17], 'Texas, USA': HOME, 'New York, USA': [-74.0, 40.71] };
+  var clocks = [].slice.call(document.querySelectorAll('.homepage-minimal__world-clock'));
+  var W, H, s, ox, oy, active = 0, locked = false, t0 = performance.now(), raf;
+  function size() {
+    var d = Math.min(devicePixelRatio || 1, 2), w = Math.min(suite.clientWidth * 1.15, 1100);
+    W = w; H = w * (ROWS * STEP * 1.0) / 360 + 40; cv.width = W * d; cv.height = H * d; cv.style.width = W + 'px'; cv.style.height = H + 'px';
+    ctx.setTransform(d, 0, 0, d, 0, 0); s = W / 360; ox = 0; oy = 20;
+  }
+  function P(ll) { return [ox + (ll[0] + 180) * s, oy + (LAT0 - ll[1]) * s]; }
+  function sun(now) {
+    var start = Date.UTC(now.getUTCFullYear(), 0, 0), doy = (now - start) / 864e5;
+    var dec = -23.44 * Math.cos(2 * Math.PI / 365 * (doy + 10)) * Math.PI / 180;
+    var hrs = now.getUTCHours() + now.getUTCMinutes() / 60;
+    return [dec, (12 - hrs) * 15 * Math.PI / 180];
+  }
+  function dark() { return document.documentElement.getAttribute('data-theme') === 'dark'; }
+  function arc(a, b, p) {
+    var A = P(a), B = P(b), mx = (A[0] + B[0]) / 2, my = Math.min(A[1], B[1]) - Math.abs(B[0] - A[0]) * .22;
+    ctx.beginPath(); ctx.moveTo(A[0], A[1]);
+    var n = 40, k = Math.max(0, Math.min(1, p));
+    for (var i = 1; i <= n * k; i++) { var t = i / n, x = (1 - t) * (1 - t) * A[0] + 2 * (1 - t) * t * mx + t * t * B[0], y = (1 - t) * (1 - t) * A[1] + 2 * (1 - t) * t * my + t * t * B[1]; ctx.lineTo(x, y); }
+    ctx.stroke();
+  }
+  function frame(now) {
+    ctx.clearRect(0, 0, W, H);
+    var sd = sun(new Date()), dec = sd[0], ls = sd[1], dk = dark(), r = Math.max(1, s * 0.9);
+    for (var i = 0; i < land.length; i++) {
+      var lo = land[i][0] * Math.PI / 180, la = land[i][1] * Math.PI / 180;
+      var cz = Math.sin(la) * Math.sin(dec) + Math.cos(la) * Math.cos(dec) * Math.cos(lo - ls), q = P(land[i]);
+      ctx.fillStyle = cz > 0 ? (dk ? 'rgba(201,159,83,' + (.25 + cz * .35) + ')' : 'rgba(27,102,130,' + (.16 + cz * .22) + ')') : (dk ? 'rgba(120,150,180,.18)' : 'rgba(20,40,61,.2)');
+      ctx.fillRect(q[0] - r / 2, q[1] - r / 2, r, r);
+    }
+    var el = clocks[active], ll = el && CITY[el.querySelector('.homepage-minimal__world-clock-city').textContent.trim()];
+    var ph = ((now - t0) % 3200) / 3200;
+    if (ll) {
+      ctx.strokeStyle = 'rgba(201,159,83,.85)'; ctx.lineWidth = 1.6; ctx.setLineDash([4, 4]);
+      if (ll !== HOME) arc(HOME, ll, reduce ? 1 : ph * 1.6);
+      ctx.setLineDash([]);
+      var c = P(ll); ctx.fillStyle = '#c99f53'; ctx.beginPath(); ctx.arc(c[0], c[1], 3.6, 0, 7); ctx.fill();
+      for (var k = 0; k < 2; k++) { var p = (ph + k * .5) % 1; ctx.strokeStyle = 'rgba(201,159,83,' + (1 - p) * .8 + ')'; ctx.lineWidth = 1.3; ctx.beginPath(); ctx.arc(c[0], c[1], 4 + p * 22, 0, 7); ctx.stroke(); }
+    }
+    var h = P(HOME); ctx.fillStyle = dk ? '#78b8cd' : '#1b6682'; ctx.beginPath(); ctx.arc(h[0], h[1], 3.2, 0, 7); ctx.fill();
+    if (!reduce) raf = requestAnimationFrame(frame);
+  }
+  function setActive(i) { active = i; t0 = performance.now(); clocks.forEach(function (c, j) { c.classList.toggle('is-on', j === i); }); if (reduce) frame(0); }
+  clocks.forEach(function (c, i) {
+    c.addEventListener('pointerenter', function () { locked = true; setActive(i); });
+    c.addEventListener('pointerleave', function () { locked = false; });
+  });
+  setInterval(function () { if (!locked) setActive((active + 1) % clocks.length); }, 3200);
+  size(); setActive(0); addEventListener('resize', function () { size(); if (reduce) frame(0); });
+  if (reduce) { frame(0); setInterval(function () { frame(0); }, 60000); } else raf = requestAnimationFrame(frame);
+  document.addEventListener('visibilitychange', function () { if (reduce) return; cancelAnimationFrame(raf); if (!document.hidden) raf = requestAnimationFrame(frame); });
+})();
+</script>
+<!-- Rolling digits on the big clock: each changed digit slides in -->
+<style>
+  .hp-digit { display: inline-block; }
+  .hp-digit.roll { animation: hp-roll .45s cubic-bezier(.2, .8, .2, 1); }
+  @keyframes hp-roll { from { transform: translateY(-35%); opacity: 0; } to { transform: none; opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .hp-digit.roll { animation: none; } }
+</style>
+<script>
+(function () {
+  var clock = document.getElementById('homepage-clock'); if (!clock) return;
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, last = '';
+  var obs = new MutationObserver(render);
+  function render() {
+    var t = clock.textContent; if (t === last) return;
+    var prev = last, html = ''; last = t;
+    for (var i = 0; i < t.length; i++) {
+      var c = t[i];
+      html += /\d/.test(c) ? '<span class="hp-digit' + (prev && prev[i] !== c && !reduce ? ' roll' : '') + '">' + c + '</span>' : c;
+    }
+    obs.disconnect(); clock.innerHTML = html; obs.observe(clock, { childList: true, characterData: true, subtree: true });
+  }
+  obs.observe(clock, { childList: true, characterData: true, subtree: true }); render();
+})();
+</script>
+
     {% include scripts.html %}
   </body>
 </html>
