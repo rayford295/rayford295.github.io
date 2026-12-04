@@ -2772,15 +2772,15 @@ document.querySelectorAll(".video-cover[data-video-src]").forEach(function (cove
   </p>
 
   <div class="hobby-gallery">
-    <figure class="hobby-card hobby-card--wide">
-      <img src="/hobby/philadelphia-76ers-autograph-photo.png" alt="A woman holding a signed Philadelphia 76ers basketball card" loading="lazy" decoding="async">
+    <figure class="hobby-card hobby-card--portrait">
+      <img src="/hobby/philadelphia-76ers-autograph-card.png" alt="Signed Ladaron Philon Jr. Philadelphia 76ers rookie card" loading="lazy" decoding="async">
       <figcaption>
         <strong>Philadelphia 76ers</strong>
         <span>A signed basketball card.</span>
       </figcaption>
     </figure>
-    <figure class="hobby-card hobby-card--wide">
-      <img src="/hobby/atlanta-hawks-franchise-fabrics.png" alt="A woman holding a Topps Franchise Fabrics Atlanta Hawks card featuring a red number 4 jersey" loading="lazy" decoding="async">
+    <figure class="hobby-card hobby-card--portrait">
+      <img src="/hobby/atlanta-hawks-franchise-fabrics-card.png" alt="Topps Franchise Fabrics Atlanta Hawks card featuring a red number 4 jersey" loading="lazy" decoding="async">
       <figcaption>
         <strong>Atlanta Hawks — Franchise Fabrics</strong>
         <span>Topps player-worn memorabilia card.</span>
