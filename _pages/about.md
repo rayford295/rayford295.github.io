@@ -633,8 +633,8 @@ redirect_from:
 </head>
 
 <section id="about-me">
-  <div class="job-market" style="border: 1.5px solid #c99f53; border-left: 6px solid #c99f53; background: rgba(201, 159, 83, 0.08); border-radius: 10px; padding: 14px 18px; margin: 0 0 1.4em; line-height: 1.6;">
-    <strong style="color: #1b6682; font-size: 1.05em;">📢 On the job market for Fall 2027</strong><br>
+  <div class="job-market" style="border: 1px solid rgba(38,69,99,0.14); border-radius: 10px; background: #ffffff; box-shadow: 0 0.4rem 1.2rem rgba(37,56,78,0.08); padding: 14px 18px; margin: 0 0 1.4em; line-height: 1.6; color: #2a3d50;">
+    <strong style="color: #1b6682; font-size: 1.05em;">Open to opportunities · Fall 2027</strong><br>
     I am actively seeking <strong>postdoctoral fellowships</strong> and <strong>industry R&amp;D roles</strong> in GeoAI, disaster resilience, spatial intelligence, and GIScience, starting Fall 2027.
     My expertise spans multi-agent systems, multimodal vision-language frameworks, and high-performance computing.
     Please feel free to reach out at <a href="mailto:yyf990925@gmail.com">yyf990925@gmail.com</a>.
@@ -659,12 +659,6 @@ redirect_from:
   <a href="https://vztu.github.io/" target="_blank" rel="noopener">Dr. Zhengzhong Tu</a>.
 </p>
 
-    <!-- 🌟 Added Vision Statement -->
-    <p style="font-style: italic; color: #4b5563; border-left: 3px solid #c99f53; padding-left: 12px; margin-top: 10px;">
-      🔭 Vision: To transcend the boundaries of screens and make the real world our playground of intelligence — 
-      where AI, space, and humanity coexist and co-create.
-    </p>
-    <!-- End Vision -->
     
     <p>
      Before starting my Ph.D. studies, I earned a master’s degree in Spatial Data Science from the 
@@ -682,8 +676,7 @@ redirect_from:
 
     <p>
       Prior to graduate school, I received a bachelor’s degree in Software Engineering from 
-      <a href="https://www.hainanu.edu.cn/" target="_blank" rel="noopener">Hainan University</a> in China.  
-      I’m also an AI4Science enthusiast, and my hobbies are basketball🏀, football⚽, golf🏌️‍♀️, poker🎴, and talk shows🎆.
+      <a href="https://www.hainanu.edu.cn/" target="_blank" rel="noopener">Hainan University</a> in China.
     </p>
 
 <p>
@@ -2774,8 +2767,8 @@ document.querySelectorAll(".video-cover[data-video-src]").forEach(function (cove
   <h2>🌎 Miscellaneous</h2>
 
   <p class="misc-text">
-    Outside of research, I enjoy playing <strong>eFootball</strong>, following football and basketball,
-    and collecting <strong>trading cards</strong>, especially limited and signed cards from athletes I admire.
+    Outside of research, I am an AI4Science enthusiast. I play basketball 🏀, football ⚽, golf 🏌️, and <strong>eFootball</strong>,
+    enjoy poker 🎴 and talk shows 🎆, and collect <strong>trading cards</strong>, especially limited and signed cards from athletes I admire.
   </p>
 
   <div class="hobby-gallery">
