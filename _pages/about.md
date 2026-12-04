@@ -635,7 +635,8 @@ redirect_from:
 <section id="about-me">
   <div class="job-market" style="border: 1.5px solid #c99f53; border-left: 6px solid #c99f53; background: rgba(201, 159, 83, 0.08); border-radius: 10px; padding: 14px 18px; margin: 0 0 1.4em; line-height: 1.6;">
     <strong style="color: #1b6682; font-size: 1.05em;">📢 On the job market for Fall 2027</strong><br>
-    I will complete my Ph.D. in August 2027 and am looking for <strong>industry</strong> (AI research / applied scientist) and <strong>academic</strong> (postdoc / faculty) positions starting Fall 2027.
+    I am actively seeking <strong>postdoctoral fellowships</strong> and <strong>industry R&amp;D roles</strong> in GeoAI, disaster resilience, spatial intelligence, and GIScience, starting Fall 2027.
+    My expertise spans multi-agent systems, multimodal vision-language frameworks, and high-performance computing.
     Please feel free to reach out at <a href="mailto:yyf990925@gmail.com">yyf990925@gmail.com</a>.
   </div>
 
