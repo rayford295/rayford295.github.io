@@ -1334,7 +1334,7 @@ redirect_from:
         RAPID: A Reproducible Multi-Agent Pipeline for Interpretable Disaster Damage Assessment from Satellite and Street-View Imagery
       </a>
       <strong>Yang, Yifan</strong>, Wenjing Gong, Kaili Zhang, Lei Zou, Zhengzhong Tu, Hao Li, Zongrong Li, Xinyue Ye.<br>
-      <em>Proceedings of the 34th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL '26)</em>, November 3–6, 2026, Riverside, CA, USA. ACM, New York, NY, USA, 12 pages, doi: <a class="doi-inline" href="https://doi.org/10.1145/3841645.3843346" target="_blank" rel="noopener">10.1145/3841645.3843346</a>.
+      <em>Proceedings of the 34th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL '26)</em>, November 3–6, 2026, Riverside, CA, USA. ACM, New York, NY, USA, 12 pages, doi: <a class="doi-inline" href="https://doi.org/10.1145/3841645.3843346" target="_blank" rel="noopener">10.1145/3841645.3843346</a>. <span class="paper-honor">Oral</span>
 
       <div class="paper-links">
         <a href="https://arxiv.org/abs/2606.21819"
@@ -1424,6 +1424,7 @@ redirect_from:
 <style>
   .paper-box-text a.doi-inline,
   .paper-box-text a.doi-inline:hover { color: inherit; text-decoration: none; }
+  .paper-box-text .paper-honor { color: #e0201b; font-weight: 600; }
 </style>
 <div class="paper-box" data-publication-year="2026" data-stage="phd">
   <div class="paper-box-image">
@@ -1471,7 +1472,7 @@ redirect_from:
       </a>
       <strong>Yang, Yifan</strong>, Lei Zou, Wenjing Gong, Kani Fu, Zongrong Li, Siqin Wang, Bing Zhou, Heng Cai, Hao Tian.<br>
       <em>arXiv</em>, 2026. <a class="paper-venue-url" href="https://arxiv.org/abs/2603.14837" target="_blank" rel="noopener">https://arxiv.org/abs/2603.14837</a><br>
-      <span style="font-weight:500;">
+      <span class="paper-honor">
         🏆 2nd Place — AAG GIS Specialty Group (GISSG) Student Honors Paper Competition, 2026
       </span>
 
@@ -1500,7 +1501,7 @@ redirect_from:
       </a>
       <strong>Yang, Yifan</strong>, Lei Zou. <br>
       <em>Abstracts of the International Cartographic Association</em>, Volume 10, 310, 2025, doi: <a class="doi-inline" href="https://doi.org/10.5194/ica-abs-10-310-2025" target="_blank" rel="noopener">10.5194/ica-abs-10-310-2025</a>. <br>
-      <span style="font-weight:600;">
+      <span class="paper-honor">
         🏆 Best Student Paper Award — ICC 2025, Vancouver, Canada
       </span>
 
@@ -1533,7 +1534,7 @@ redirect_from:
       </a>
       <strong>Yang, Yifan</strong>, Lei Zou, Bing Zhou, Daoyang Li, Binin Lin, Joynal Abedin, Mengyang Yang. <br>
       <em>Computers, Environment and Urban Systems</em>, Volume 121, 102335, 2025, doi: <a class="doi-inline" href="https://doi.org/10.1016/j.compenvurbsys.2025.102335" target="_blank" rel="noopener">10.1016/j.compenvurbsys.2025.102335</a>.
-      <span style="font-weight:500;">
+      <span class="paper-honor">
         <br>💐 Honorable Mention — AAG GIS Specialty Group (GISSG) Student Honors Paper Competition, 2025
       </span>
 
