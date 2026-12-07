@@ -1300,7 +1300,7 @@ redirect_from:
         When Satellite and Street Views Disagree: Cross-View Complementarity in Disaster Damage Assessment
       </a>
       <strong>Yang, Yifan</strong>, Lei Zou.<br>
-      <em>Proceedings of the 5th ACM SIGSPATIAL International Workshop on Searching and Mining Large Collections of Geospatial Data (GeoSearch '26)</em>, November 3–6, 2026, Riverside, CA, USA. ACM, New York, NY, USA, 4 pages, doi: <a class="doi-inline" href="https://doi.org/10.1145/3849732.3857333" target="_blank" rel="noopener">10.1145/3849732.3857333</a>.
+      <em>Proceedings of the 5th ACM SIGSPATIAL International Workshop on Searching and Mining Large Collections of Geospatial Data (GeoSearch '26)</em>, November 3–6, 2026, Riverside, CA, USA. ACM, New York, NY, USA, 4 pages, doi: <a class="doi-inline" href="https://doi.org/10.1145/3849732.3857333" target="_blank" rel="noopener">10.1145/3849732.3857333</a>. <span class="paper-honor">Oral</span>
 
       <div class="paper-links">
         <a href="https://dl.acm.org/doi/10.1145/3849732.3857333"
@@ -1398,7 +1398,7 @@ redirect_from:
         RAPIDMap: Rapid Multi-Agent Pipeline for Interpretable Disaster Mapping from Satellite and Street-view Imagery
       </a>
       <strong>Yang, Yifan</strong>, Lei Zou.<br>
-      <em>CaGIS Conference 2026</em>, September 8–11, 2026, St. Louis, MO, USA.
+      <em>CaGIS Conference 2026</em>, September 8–11, 2026, St. Louis, MO, USA. <span class="paper-honor">Oral</span>
 
       <div class="paper-links">
         <a href="https://arxiv.org/abs/2609.00046"
@@ -1437,7 +1437,7 @@ redirect_from:
       Satellite-to-Street: Synthesizing Post-Disaster Views from Satellite Imagery via Generative Vision Models
     </a>
     <strong>Yang, Yifan</strong>, Lei Zou, Wendy Jepson. <br>
-    <em>IGARSS 2026 – 2026 IEEE International Geoscience and Remote Sensing Symposium</em>, Washington, DC, USA, 2026, pp. 1764–1768, doi: <a class="doi-inline" href="https://doi.org/10.1109/IGARSS60577.2026.11730816" target="_blank" rel="noopener">10.1109/IGARSS60577.2026.11730816</a>. <br>
+    <em>IGARSS 2026 – 2026 IEEE International Geoscience and Remote Sensing Symposium</em>, Washington, DC, USA, 2026, pp. 1764–1768, doi: <a class="doi-inline" href="https://doi.org/10.1109/IGARSS60577.2026.11730816" target="_blank" rel="noopener">10.1109/IGARSS60577.2026.11730816</a>. <span class="paper-honor">Oral</span> <br>
 
     <div class="paper-links">
       <a href="https://ieeexplore.ieee.org/document/11730816"
