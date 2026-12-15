@@ -766,6 +766,15 @@ redirect_from:
   <div class="news-container">
 
 <div class="news-item">
+  <div class="news-date">Dec 2026</div>
+  <div class="news-text">
+    Our co-authored manuscript has been <strong>provisionally accepted</strong> by the
+    <em>International Journal of Geographical Information Science (IJGIS)</em>.
+    Many thanks to Wenjing and all our collaborators for their contributions and support.
+  </div>
+</div>
+
+<div class="news-item">
   <div class="news-date">Nov 2026</div>
   <div class="news-text">
     Three of my submissions were selected as <strong>finalists</strong> at
