@@ -1080,8 +1080,7 @@ redirect_from:
       </div>
       <div class="experience-content">
         <p class="experience-date">Aug. 2024 – Present</p>
-        <p class="experience-role">Ph.D. Candidate in Geography</p>
-        <p class="experience-summary">Research focus: GIScience and GeoAI.</p>
+        <p class="experience-role">Ph.D. Candidate in Geography (GIScience-GeoAI)</p>
         <p class="experience-summary">Advisor: Prof. Lei Zou, GEAR Lab.</p>
         <p class="experience-organization">Texas A&amp;M University</p>
       </div>
