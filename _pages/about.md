@@ -1080,7 +1080,8 @@ redirect_from:
       </div>
       <div class="experience-content">
         <p class="experience-date">Aug. 2024 – Present</p>
-        <p class="experience-role">Ph.D. Candidate in Geography (GIScience-GeoAI)</p>
+        <p class="experience-role">Ph.D. Candidate in Geography</p>
+        <p class="experience-summary">Research focus: GIScience and GeoAI.</p>
         <p class="experience-summary">Advisor: Prof. Lei Zou, GEAR Lab.</p>
         <p class="experience-organization">Texas A&amp;M University</p>
       </div>
@@ -1092,7 +1093,7 @@ redirect_from:
       </div>
       <div class="experience-content">
         <p class="experience-date">Aug. 2022 – May 2024</p>
-        <p class="experience-role">M.S. Student in Spatial Data Science</p>
+        <p class="experience-role">M.S. in Spatial Data Science</p>
         <p class="experience-summary">Advisors: Prof. John Wilson and Prof. Siqin Wang.</p>
         <p class="experience-organization">University of Southern California</p>
       </div>
@@ -1104,7 +1105,7 @@ redirect_from:
       </div>
       <div class="experience-content">
         <p class="experience-date">Aug. 2018 – May 2022</p>
-        <p class="experience-role">B.S. Student in Software Engineering</p>
+        <p class="experience-role">B.S. in Software Engineering</p>
         <p class="experience-summary">Advisors: Prof. Jieren Cheng and Prof. Qi Qi.</p>
         <p class="experience-organization">Hainan University</p>
       </div>
