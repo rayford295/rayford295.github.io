@@ -768,7 +768,8 @@ redirect_from:
 <div class="news-item">
   <div class="news-date">Dec 2026</div>
   <div class="news-text">
-    Our co-authored manuscript has been <strong>provisionally accepted</strong> by the
+    Our co-authored manuscript <strong>“Sparse-to-dense imputation of hyperlocal PM2.5 with geospatial foundation model embeddings and state-space spatial learning”</strong>
+    has been <strong>provisionally accepted</strong> by the
     <em>International Journal of Geographical Information Science (IJGIS)</em>.
     Many thanks to Wenjing and all our collaborators for their contributions and support.
   </div>
