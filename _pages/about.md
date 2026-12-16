@@ -2184,6 +2184,7 @@ redirect_from:
     <li><strong>Conferences &amp; Workshops</strong>
       <ul>
         <li><em><a href="https://iclr.cc/Conferences/2027" target="_blank" rel="noopener" style="color: inherit; text-decoration: none;">The 15th International Conference on Learning Representations (ICLR 2027)</a></em></li>
+        <li><em>ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2027) – AI4Sciences Track</em></li>
         <li><em>32nd SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2026) – AI for Sciences Track</em></li>
         <li><em>GeoSearch 2026: 5th ACM SIGSPATIAL International Workshop on Searching and Mining Large Collections of Geospatial Data</em></li>
       </ul>
@@ -2192,6 +2193,7 @@ redirect_from:
       <ul>
         <li><em>ACM Transactions on Autonomous and Adaptive Systems</em></li>
         <li><em>Climatic Change</em></li>
+        <li><em>Cities</em></li>
         <li><em>Computational Urban Science</em></li>
         <li><em>Image and Vision Computing</em></li>
         <li><em>International Journal of Applied Earth Observation and Geoinformation</em></li>
@@ -2202,6 +2204,7 @@ redirect_from:
         <li><em>Journal of Transport Geography</em></li>
         <li><em>npj Natural Hazards</em></li>
         <li><em>Scientific Reports</em></li>
+        <li><em>Sustainable Cities and Society: Advances</em></li>
         <li><em>Tourism Geographies</em></li>
         <li><em>Transactions in GIS</em></li>
       </ul>
