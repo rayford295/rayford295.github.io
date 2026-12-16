@@ -2204,7 +2204,7 @@ redirect_from:
         <li><em>Journal of Transport Geography</em></li>
         <li><em>npj Natural Hazards</em></li>
         <li><em>Scientific Reports</em></li>
-        <li><em>Sustainable Cities and Society: Advances</em></li>
+        <li><em>Sustainable Cities and Society</em></li>
         <li><em>Tourism Geographies</em></li>
         <li><em>Transactions in GIS</em></li>
       </ul>
