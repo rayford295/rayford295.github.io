@@ -2202,6 +2202,7 @@ redirect_from:
         <li><em>International Journal of ITS Research</em></li>
         <li><em>International Journal of Remote Sensing</em></li>
         <li><em>Journal of Transport Geography</em></li>
+        <li><em>Natural Hazards</em></li>
         <li><em>npj Natural Hazards</em></li>
         <li><em>Scientific Reports</em></li>
         <li><em>Sustainable Cities and Society: Advances</em></li>
