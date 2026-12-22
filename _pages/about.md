@@ -776,16 +776,6 @@ redirect_from:
 <div class="news-item">
   <div class="news-date">Dec 2026</div>
   <div class="news-text">
-    The <strong>AAG 2027 Annual Meeting</strong> program is out. In February, I will co-organize and teach
-    <a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/schedule/items/27501" target="_blank" rel="noopener">Geospatial Big Data for Human Dynamics and Disaster Resilience</a>
-    with Lei Zou, present PrepStreet, and co-chair the Responsible GeoAI panel.
-    <a href="{{ '/presentation/#aag-2027' | relative_url }}">See the schedule</a>.
-  </div>
-</div>
-
-<div class="news-item">
-  <div class="news-date">Dec 2026</div>
-  <div class="news-text">
     Our co-authored manuscript <strong>“Sparse-to-dense imputation of hyperlocal PM2.5 with geospatial foundation model embeddings and state-space spatial learning”</strong>
     has been <strong>provisionally accepted</strong> by the
     <em>International Journal of Geographical Information Science (IJGIS)</em>.
@@ -1673,19 +1663,9 @@ redirect_from:
           <a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/27164" target="_blank" rel="noopener">Session 27164</a>).
           <ul class="presentation-subitems">
             <li>
-              <em>Workshop Organizer and Instructor</em> ·
-              <a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/schedule/items/27501" target="_blank" rel="noopener">Geospatial Big Data for Human Dynamics and Disaster Resilience</a>, with Lei Zou.
-              February 8, 9:40 AM–12:40 PM ET.
-            </li>
-            <li>
               <em>Oral Presentation</em> · Seeing Hurricane Damage Before It Happens: Multimodal GeoAI for Street-Level Prediction and Visualization (PrepStreet).
               <a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/26387" target="_blank" rel="noopener">GeoAI Symposium: GeoAI for Disaster Resilience II</a>.
               Session scheduled for February 8, 3:20–4:40 PM ET, America's Hall I, Room 2, Hilton.
-            </li>
-            <li>
-              <em>Primary Organizer and Co-Chair</em> ·
-              <a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/27330" target="_blank" rel="noopener">Responsible GeoAI: Challenges and Opportunities of Integrating Geography and AI in the Real World</a>.
-              February 10, 11:20 AM–12:40 PM ET, Lincoln, Fourth Floor, Hilton.
             </li>
           </ul>
         </li>
@@ -2177,16 +2157,6 @@ redirect_from:
       <em>Student Co-Lead</em>,
       <a href="https://gisersym.github.io/2027/" target="_blank" rel="noopener">AAG Symposium on GIScience for Human Experience and Responsibility (GISER 2027)</a>,
       AAG Annual Meeting, New York, NY, February 8–12, 2027
-    </li>
-    <li>
-      <em>Workshop Organizer and Instructor</em> with Lei Zou,
-      <a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/schedule/items/27501" target="_blank" rel="noopener">Geospatial Big Data for Human Dynamics and Disaster Resilience</a>,
-      AAG 2027 Annual Meeting, February 8, 2027
-    </li>
-    <li>
-      <em>Primary Organizer and Co-Chair</em>,
-      <a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/27330" target="_blank" rel="noopener">Responsible GeoAI: Challenges and Opportunities of Integrating Geography and AI in the Real World</a>,
-      AAG 2027 Annual Meeting, February 10, 2027
     </li>
     <li>
       <em>Program Committee Member</em>,
