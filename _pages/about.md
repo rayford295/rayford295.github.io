@@ -635,8 +635,8 @@ redirect_from:
 <section id="about-me">
   <div class="job-market" style="border: 1px solid rgba(38,69,99,0.14); border-radius: 10px; background: #ffffff; box-shadow: 0 0.4rem 1.2rem rgba(37,56,78,0.08); padding: 14px 18px; margin: 0 0 1.4em; line-height: 1.6; color: #2a3d50;">
     <strong style="color: #1b6682; font-size: 1.05em;">Open to opportunities · Fall 2027</strong><br>
-    I am actively seeking <strong>postdoctoral fellowships</strong> and <strong>industry R&amp;D roles</strong> in GeoAI, disaster resilience, spatial intelligence, and GIScience, starting Fall 2027.
-    My expertise spans multi-agent systems, multimodal vision-language frameworks, and high-performance computing.
+    I am seeking <strong>postdoctoral fellowships</strong> and <strong>industry R&amp;D roles</strong> in AI for Science, multimodal AI, and agentic systems, starting Fall 2027.
+    My expertise spans multi-agent systems, vision-language models, and high-performance computing.
     Please feel free to reach out at <a href="mailto:yyf990925@gmail.com">yyf990925@gmail.com</a>.
   </div>
 
@@ -648,8 +648,16 @@ redirect_from:
   <a href="https://www.tamu.edu" target="_blank" rel="noopener">Texas&nbsp;A&amp;M University</a>,
   advised by <a href="https://www.geoearlab.com/people" target="_blank" rel="noopener">Dr. Lei Zou</a>
   in the <a href="https://www.geoearlab.com" target="_blank" rel="noopener">Geospatial Exploration and Resolution (GEAR) Lab</a>.
-  My research builds autonomous and accountable GeoAI: systems that reason about places from incomplete, conflicting, and changing observations, transfer across regions, and know when the evidence is not enough. Disasters are my current testbed, where these conditions are most extreme.
-  Beyond my research, I founded
+</p>
+
+<p>
+  My research focuses on <strong>AI for Science</strong>. I want to bring AI from the world of bits to real problems in the world of atoms that have been beyond its reach.
+  I build autonomous and accountable systems that reason from incomplete or conflicting observations, adapt to unfamiliar regions, and indicate when the evidence is insufficient.
+  Disaster assessment is my current testbed. I combine satellite, drone, and street-view imagery to assess what changed and give decision-makers evidence they can inspect.
+</p>
+
+<p>
+  I founded
   <a href="https://autogeoai4sci.github.io/" target="_blank" rel="noopener">AutonomousGeoAI4Science</a>,
   an open community hub for papers, tools, benchmarks, and collaboration, and I lead
   <a href="https://rayford-ai.com/" target="_blank" rel="noopener">Rayford AI Lab</a>,
@@ -671,7 +679,7 @@ redirect_from:
      <a href="https://dornsife.usc.edu/spatial/profile/siqin-sisi-wang/" target="_blank" rel="noopener">Dr. Siqin Wang</a>,  
      I also completed a research internship at the 
      <a href="https://sdl.gis.harvard.edu/" target="_blank" rel="noopener">Spatial Data Lab, Harvard University</a>,  
-     which further strengthened my expertise in Geospatial AI and interdisciplinary data science.
+     where I gained experience in applying AI to spatial data and working across disciplines.
      </p>
 
     <p>
@@ -687,16 +695,7 @@ redirect_from:
   <span style="color:#6b7280; font-size:0.92em;">(last updated: December 7, 2026)</span>
 </p>
 
-<div style="text-align: center; margin-top: 30px; margin-bottom: 35px;">
-  <img 
-    src="https://raw.githubusercontent.com/rayford295/rayford295.github.io/main/images/research-interests-geoai-disaster-resilience.png"
-    alt="Research interests: GeoAI for disaster resilience, organized around spatiotemporal complementarity, place specificity vs. transferability, accountability, and place-based decision support"
-    style="max-width: 900px; width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.2);"
-  >
-</div>
-
-<p style="margin-bottom: 10px;"><strong>Research interests:</strong></p>
-<p style="margin-bottom: 14px;">My current research interests mainly lie in <strong>Geospatial AI</strong>, especially in:</p>
+<h3>Research Interests</h3>
 
 <style>
   .ri-list { margin: 0 0 26px; padding-left: 1.4em; }
@@ -706,35 +705,35 @@ redirect_from:
 </style>
 <ul class="ri-list">
   <li>
-    <strong>Spatiotemporal Complementarity</strong>:
-    Any single view, time slice, or model observes a place only partially. The pre-disaster baseline, the overhead view, and the
-    ground-level view carry evidence that cannot substitute for one another, and disagreement between them is information, not noise.
-    How can a model restore the missing baseline, arbitrate conflicting observations, and turn partial evidence into a defensible judgment?
+    <strong>Multimodal Reasoning</strong>.
+    Satellite and street-level observations reveal different signs of damage, and pre-event imagery helps establish what changed.
+    I study how AI can combine these observations, account for disagreements, and infer missing baselines.
   </li>
   <li>
-    <strong>Place Specificity vs. Transferability</strong>:
-    Disasters are geographically specific, yet response demands methods that are general. Task-specific models win on specificity;
-    generative foundation models win on zero-shot transfer across hazards and regions, and no single model achieves both.
-    How should this trade-off be managed at the level of the framework, and how do we evaluate semantic correctness rather than mere perceptual realism?
+    <strong>Generalization Across Real-World Settings</strong>.
+    I study how foundation models and task-specific models transfer across regions, hazards, and sensor types while accounting for local conditions.
+    I evaluate whether generated images preserve the features that matter for assessing damage.
   </li>
   <li>
-    <strong>Accountability as a Constitutive Condition of GeoAI</strong>:
-    Once GeoAI moves from emitting labels to recommending decisions, evidence lineage, process validity, and the ability to refuse when
-    evidence is insufficient are no longer add-ons but preconditions for the output to count as geographic knowledge.
-    How do we build agentic GeoAI that anticipates, inspects, and communicates place-based impacts, and remains auditable while doing so?
+    <strong>Accountable AI Agents</strong>.
+    I build agents that record their sources and analysis steps, communicate uncertainty, and abstain when the evidence is insufficient.
+    The goal is to help people check a finding before using it to make a decision.
   </li>
 </ul>
+
+<figure style="text-align: center; margin: 30px 0 35px;">
+  <img
+    src="{{ '/images/research-interests-geoai-disaster-resilience.png' | relative_url }}"
+    alt="Examples of evidence integration, transfer across regions, accountability, and decision support in disaster resilience research"
+    style="max-width: 900px; width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.2);"
+  >
+  <figcaption>Disaster resilience is my testbed for these methods, from damage assessment to decision support.</figcaption>
+</figure>
 
 <p style="margin-bottom: 10px;"><strong>Keywords:</strong></p>
 <div style="display:flex; flex-wrap:wrap; gap:10px; margin-bottom:10px;">
   <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:ai4science" target="_blank" rel="noopener" style="text-decoration:none;" title="Google Scholar label">
-    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#eef4fb; color:#005fa3; border:1px solid #cfe0f1; font-size:0.92em; font-weight:500;">AI4Science</span>
-  </a>
-  <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:geoai" target="_blank" rel="noopener" style="text-decoration:none;" title="Google Scholar label">
-    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#eef4fb; color:#005fa3; border:1px solid #cfe0f1; font-size:0.92em; font-weight:500;">GeoAI</span>
-  </a>
-  <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:disaster_resilience" target="_blank" rel="noopener" style="text-decoration:none;" title="Google Scholar label">
-    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#eef4fb; color:#005fa3; border:1px solid #cfe0f1; font-size:0.92em; font-weight:500;">Disaster Resilience</span>
+    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#eef4fb; color:#005fa3; border:1px solid #cfe0f1; font-size:0.92em; font-weight:500;">AI for Science</span>
   </a>
   <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:generative_ai" target="_blank" rel="noopener" style="text-decoration:none;" title="Google Scholar label">
     <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#eef4fb; color:#005fa3; border:1px solid #cfe0f1; font-size:0.92em; font-weight:500;">Generative AI</span>
@@ -742,14 +741,20 @@ redirect_from:
   <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:agentic_ai" target="_blank" rel="noopener" style="text-decoration:none;" title="Google Scholar label">
     <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#eef4fb; color:#005fa3; border:1px solid #cfe0f1; font-size:0.92em; font-weight:500;">Agentic AI</span>
   </a>
-  <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:giscience" target="_blank" rel="noopener" style="text-decoration:none;" title="Google Scholar label">
-    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#eef4fb; color:#005fa3; border:1px solid #cfe0f1; font-size:0.92em; font-weight:500;">GIScience</span>
-  </a>
   <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:multimodal_learning" target="_blank" rel="noopener" style="text-decoration:none;" title="Google Scholar label">
     <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#eef4fb; color:#005fa3; border:1px solid #cfe0f1; font-size:0.92em; font-weight:500;">Multimodal Learning</span>
   </a>
   <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:responsible_ai" target="_blank" rel="noopener" style="text-decoration:none;" title="Google Scholar label">
     <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#eef4fb; color:#005fa3; border:1px solid #cfe0f1; font-size:0.92em; font-weight:500;">Responsible AI</span>
+  </a>
+  <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:disaster_resilience" target="_blank" rel="noopener" style="text-decoration:none;" title="Google Scholar label">
+    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#eef4fb; color:#005fa3; border:1px solid #cfe0f1; font-size:0.92em; font-weight:500;">Disaster Resilience</span>
+  </a>
+  <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:geoai" target="_blank" rel="noopener" style="text-decoration:none;" title="Google Scholar label">
+    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#eef4fb; color:#005fa3; border:1px solid #cfe0f1; font-size:0.92em; font-weight:500;">GeoAI</span>
+  </a>
+  <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:giscience" target="_blank" rel="noopener" style="text-decoration:none;" title="Google Scholar label">
+    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#eef4fb; color:#005fa3; border:1px solid #cfe0f1; font-size:0.92em; font-weight:500;">GIScience</span>
   </a>
 </div>
 
@@ -1014,7 +1019,7 @@ redirect_from:
     <a href="https://www.mosaic51.com/featured/how-texas-am-is-pioneering-damage-assessment-using-mosaic-imagery-from-hurricane-milton/" target="_blank" rel="noopener">
       <strong>“How Texas A&amp;M is Pioneering Damage Assessment Using Mosaic Imagery from Hurricane Milton”</strong>
     </a>, 
-    highlighting my research on hyperlocal disaster damage assessment using bi-temporal street-view imagery and GeoAI.
+    highlighting how I use AI and before-and-after street-view imagery to assess disaster damage at street level.
   </div>
 </div>
 
@@ -1032,7 +1037,7 @@ redirect_from:
     Received the <strong>2026 AAG-IGIF Scholarship Award</strong> from the 
     <strong>AAG International Geographic Information Fund (IGIF)</strong>, and was awarded 
     <strong>2nd Place</strong> in the <strong>2026 AAG-GISSG Student Honors Paper Competition</strong>, 
-    recognizing contributions to GeoAI-driven disaster research and spatial intelligence.
+    recognizing contributions to AI for disaster assessment and spatial reasoning.
   </div>
 </div>
     
@@ -1040,7 +1045,7 @@ redirect_from:
      <div class="news-date">Mar 2026</div>
      <div class="news-text">
     Invited by <strong>Niantic Spatial</strong> to visit its San Francisco office for an 
-    academic exchange on <strong>GeoAI, multimodal spatial intelligence, and disaster-related spatial analytics</strong>, 
+    academic exchange on <strong>multimodal AI, spatial reasoning, and disaster analytics</strong>,
     with discussions focused on bridging academic research and large-scale spatial systems in industry.
     <a href="/images/niantic.png" target="_blank" rel="noopener">[Invitation Letter]</a>
       </div>
@@ -1123,7 +1128,7 @@ redirect_from:
       <div class="experience-content">
         <p class="experience-date">Jan. 2026 – Present</p>
         <p class="experience-role">Founder</p>
-        <p class="experience-summary">An open research initiative advancing autonomous GeoAI agents for scientific discovery.</p>
+        <p class="experience-summary">An open research initiative advancing autonomous AI agents for scientific discovery with geospatial data.</p>
         <p class="experience-organization"><a href="https://autogeoai4sci.github.io/" target="_blank" rel="noopener noreferrer">Autonomous GeoAI4Science</a></p>
       </div>
     </article>
@@ -2296,7 +2301,7 @@ redirect_from:
       </div>
       <div class="experience-content">
         <p class="experience-role">Lab Lead</p>
-        <p class="experience-summary">Rayford AI Lab builds geospatial AI for disaster resilience: models and agents that read satellite, street-view, and drone imagery, explain what they see, and show the evidence behind every number. The lab site collects the projects with live demos, papers, and open code; my doctoral committee (Dr. Lei Zou, Dr. Zhengzhong Tu, Dr. Heng Cai, and Dr. Andrew Klein) advises the work.</p>
+        <p class="experience-summary">Rayford AI Lab builds multimodal AI systems for disaster resilience. Our models and agents analyze satellite, street-view, and drone imagery and show the evidence behind their assessments. The lab site collects live demos, papers, and open code. My doctoral committee (Dr. Lei Zou, Dr. Zhengzhong Tu, Dr. Heng Cai, and Dr. Andrew Klein) advises the work.</p>
         <p class="experience-organization"><a href="https://rayford-ai.com/" target="_blank" rel="noopener noreferrer">Rayford AI Lab</a> · <a href="https://github.com/Rayford-AI" target="_blank" rel="noopener noreferrer">GitHub</a></p>
       </div>
     </article>
@@ -2307,7 +2312,7 @@ redirect_from:
       </div>
       <div class="experience-content">
         <p class="experience-role">Academic Exchange</p>
-        <p class="experience-summary">Invited by Niantic Spatial for an academic exchange in San Francisco on GeoAI, multimodal spatial intelligence, and disaster-related spatial analytics, highlighting the relevance of my research to large-scale spatial systems in industry.</p>
+        <p class="experience-summary">Niantic Spatial invited me to San Francisco to discuss multimodal AI, spatial reasoning, and disaster analytics, including how this research could inform large-scale spatial systems in industry.</p>
         <p class="experience-summary"><a href="/images/niantic.png" target="_blank" rel="noopener">Invitation Letter</a></p>
         <p class="experience-organization"><a href="https://www.nianticspatial.com/" target="_blank" rel="noopener noreferrer">Niantic Spatial</a></p>
       </div>
@@ -2371,7 +2376,7 @@ redirect_from:
         🗺️ Esri Blog: “Showcasing Innovation in GIS Education at the LA Geospatial Summit.”
       </a>
       <p style="margin-left: 1em;">
-        Esri featured my project for demonstrating innovative uses of GIS and GeoAI at the Los Angeles Geospatial Summit.
+        Esri featured the AI and GIS project I presented at the Los Angeles Geospatial Summit.
       </p>
     </li>
     <li>
@@ -2379,7 +2384,7 @@ redirect_from:
         🌎 TAMU College of Arts & Sciences: “Five Texas A&M Researchers Join National Climate-Health Initiative”
       </a>
       <p style="margin-left: 1em;">
-        Featured as one of the five Texas A&M researchers contributing to a national effort connecting climate science and public health, highlighting my GeoAI-based research on climate resilience and environmental health.
+        The article featured me as one of five Texas A&amp;M researchers contributing to a national effort connecting climate science and public health. It highlights my use of AI to study climate resilience and environmental health.
       </p>
     </li>
   </ul>
@@ -2794,7 +2799,7 @@ document.querySelectorAll(".video-cover[data-video-src]").forEach(function (cove
   <h2>🌎 Miscellaneous</h2>
 
   <p class="misc-text">
-    Outside of research, I am an AI4Science enthusiast. I play basketball 🏀, football ⚽, golf 🏌️, and <strong>eFootball</strong>,
+    Outside of research, I play basketball 🏀, football ⚽, golf 🏌️, and <strong>eFootball</strong>,
     enjoy poker 🎴 and talk shows 🎆, and collect <strong>trading cards</strong>, especially limited and signed cards from athletes I admire.
   </p>
 

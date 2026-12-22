@@ -16,14 +16,14 @@
 
 ## About
 
-Yifan Yang is a Ph.D. candidate in the Department of Geography at Texas A&amp;M University, advised by [Dr. Lei Zou](https://www.geoearlab.com/people) in the [Geospatial Exploration and Resolution (GEAR) Lab](https://www.geoearlab.com). His research centers on Responsible GeoAI and Autonomous GeoAI for explainable spatial reasoning under incomplete, changing, and real-world observations.
+Yifan Yang is a Ph.D. candidate in Geography at Texas A&amp;M University, advised by [Dr. Lei Zou](https://www.geoearlab.com/people) in the [GEAR Lab](https://www.geoearlab.com). His research focuses on AI for Science. He builds autonomous and accountable AI systems that reason from incomplete or conflicting observations, with disaster assessment as a testbed.
 
-He founded [AutonomousGeoAI4Science](https://github.com/AutoGeoAI4Sci), an open research initiative for papers, tools, benchmarks, and collaboration around autonomous GeoAI for science.
+He founded [AutonomousGeoAI4Science](https://github.com/AutoGeoAI4Sci), an open research initiative that shares papers, tools, and benchmarks for autonomous AI research with geospatial data.
 
 ### Research Interests
 
-- AI4Science · [Spatial Data Science](https://scholar.google.com/citations?view_op=search_authors&hl=zh-CN&mauthors=label:spatial_data_science) · GeoAI
-- GIScience · Multimodal AI · Disaster Resilience · Generative AI
+- AI for Science · Multimodal AI · Agentic AI · Responsible AI
+- Disaster Resilience · [Spatial Data Science](https://scholar.google.com/citations?view_op=search_authors&hl=zh-CN&mauthors=label:spatial_data_science)
 
 ### Academic Journey
 
