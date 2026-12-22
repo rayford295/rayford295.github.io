@@ -719,15 +719,18 @@ redirect_from:
     I build agents that record their sources and analysis steps, communicate uncertainty, and abstain when the evidence is insufficient.
     The goal is to help people check a finding before using it to make a decision.
   </li>
+  <li>
+    <strong>Autonomous AI</strong>.
+    I study how AI agents can plan multistep scientific tasks, use tools to carry them out, and revise their plans based on the results.
+  </li>
 </ul>
 
 <figure style="text-align: center; margin: 30px 0 35px;">
   <img
-    src="{{ '/images/ai-for-science-research-interests.png' | relative_url }}"
-    alt="AI for Science research framework covering multimodal reasoning, generalization across real-world settings, accountable AI agents, and disaster resilience"
+    src="{{ '/images/ai-for-science-research-directions.drawio.png' | relative_url }}"
+    alt="AI for Science connects multimodal reasoning, generalization across settings, accountable AI agents, and autonomous AI. Autonomous agents plan, use tools, check results, and revise their plans."
     style="max-width: 900px; width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.2);"
   >
-  <figcaption>Disaster resilience is my testbed for these methods, from damage assessment to decision support.</figcaption>
 </figure>
 
 <p style="margin-bottom: 10px;"><strong>Keywords:</strong></p>
