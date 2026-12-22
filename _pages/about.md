@@ -773,6 +773,16 @@ redirect_from:
 <div class="news-item">
   <div class="news-date">Dec 2026</div>
   <div class="news-text">
+    The <strong>AAG 2027 Annual Meeting</strong> program is out. In February, I will co-organize and teach
+    <a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/schedule/items/27501" target="_blank" rel="noopener">Geospatial Big Data for Human Dynamics and Disaster Resilience</a>
+    with Lei Zou, present PrepStreet, and co-chair the Responsible GeoAI panel.
+    <a href="{{ '/presentation/#aag-2027' | relative_url }}">See the schedule</a>.
+  </div>
+</div>
+
+<div class="news-item">
+  <div class="news-date">Dec 2026</div>
+  <div class="news-text">
     Our co-authored manuscript <strong>“Sparse-to-dense imputation of hyperlocal PM2.5 with geospatial foundation model embeddings and state-space spatial learning”</strong>
     has been <strong>provisionally accepted</strong> by the
     <em>International Journal of Geographical Information Science (IJGIS)</em>.
@@ -1215,6 +1225,18 @@ redirect_from:
   <div class="experience-timeline" aria-label="Teaching history">
     <article class="experience-entry">
       <div class="experience-logo-card">
+        <img src="{{ '/images/conferences/aag.svg' | relative_url }}" alt="American Association of Geographers logo">
+      </div>
+      <div class="experience-content">
+        <p class="experience-date">February 8, 2027 · 9:40 AM–12:40 PM ET</p>
+        <p class="experience-role">Workshop Organizer and Instructor</p>
+        <p class="experience-summary"><a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/schedule/items/27501" target="_blank" rel="noopener">Geospatial Big Data for Human Dynamics and Disaster Resilience</a>, with Lei Zou.</p>
+        <p class="experience-organization">AAG 2027 Annual Meeting · New York, NY</p>
+      </div>
+    </article>
+
+    <article class="experience-entry">
+      <div class="experience-logo-card">
         <img src="images/tamu_logo.webp" alt="Texas A&amp;M University logo">
       </div>
       <div class="experience-content">
@@ -1649,17 +1671,32 @@ redirect_from:
     <li class="presentation-year">
       <span class="presentation-year-label">2027</span>
       <ul class="presentation-items">
-        <li>
+        <li id="aag-2027">
           <strong>American Association of Geographers Annual Meeting</strong>, New York, New York, February 8–12, 2027
           (<a href="https://aag.secure-platform.com/aag2027/gallery/rounds/161/details/108301" target="_blank" rel="noopener">Abstract 108301</a>,
           <a href="https://aag.secure-platform.com/aag2027/gallery/rounds/161/details/107519" target="_blank" rel="noopener">Abstract 107519</a>,
           <a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/26496" target="_blank" rel="noopener">Session 26496</a>,
           <a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/26121" target="_blank" rel="noopener">Session 26121</a>,
           <a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/26340" target="_blank" rel="noopener">Session 26340</a>,
-          <a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/26387" target="_blank" rel="noopener">Session 26387</a>,
-          <a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/27330" target="_blank" rel="noopener">Session 27330</a>,
           <a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/27166" target="_blank" rel="noopener">Session 27166</a>,
           <a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/27164" target="_blank" rel="noopener">Session 27164</a>).
+          <ul class="presentation-subitems">
+            <li>
+              <em>Workshop Organizer and Instructor</em> ·
+              <a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/schedule/items/27501" target="_blank" rel="noopener">Geospatial Big Data for Human Dynamics and Disaster Resilience</a>, with Lei Zou.
+              February 8, 9:40 AM–12:40 PM ET.
+            </li>
+            <li>
+              <em>Oral Presentation</em> · Seeing Hurricane Damage Before It Happens: Multimodal GeoAI for Street-Level Prediction and Visualization (PrepStreet).
+              <a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/26387" target="_blank" rel="noopener">GeoAI Symposium: GeoAI for Disaster Resilience II</a>.
+              Session scheduled for February 8, 3:20–4:40 PM ET, America's Hall I, Room 2, Hilton.
+            </li>
+            <li>
+              <em>Primary Organizer and Co-Chair</em> ·
+              <a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/27330" target="_blank" rel="noopener">Responsible GeoAI: Challenges and Opportunities of Integrating Geography and AI in the Real World</a>.
+              February 10, 11:20 AM–12:40 PM ET, Lincoln, Fourth Floor, Hilton.
+            </li>
+          </ul>
         </li>
       </ul>
     </li>
@@ -2070,6 +2107,11 @@ redirect_from:
         <li>Cartography and Geographic Information Society (CaGIS) Doctoral Scholarship Award, $1,000.</li>
         <li>AAG-GISSG Student Honors Paper Competition — 🥈 2nd Place, $350.</li>
         <li>AAG-IGIF Scholarship Award, AAG International Geographic Information Funds (IGIF), $1,200.</li>
+        <li>
+          <strong>NSF I-GUIDE Spatial AI Challenge</strong> · Projects selected in two consecutive editions.
+          <a href="https://i-guide.io/spatial-ai-challenge-2024/accepted-abstracts/" target="_blank" rel="noopener">Perceiving Multidimensional Disaster Damages from Street-View Images Using Visual-Language Models (2024)</a>
+          and <a href="https://i-guide.io/spatial-ai-challenge-2025-26-accepted-projects/" target="_blank" rel="noopener">GeoAgent4Disaster (2025–26)</a>.
+        </li>
         <li>NSF I-GUIDE Summer School: Spatial AI &amp; Convergence Science — Selected Travel Award, over $2,000.</li>
         <li>IEEE GRSS Travel Grant — IGARSS 2026, Washington, D.C., $500.</li>
         <li>GEOG Graduate Travel Funding, Department of Geography, Texas A&amp;M University, 2026–2027, $1,000.</li>
@@ -2141,6 +2183,16 @@ redirect_from:
       <em>Student Co-Lead</em>,
       <a href="https://gisersym.github.io/2027/" target="_blank" rel="noopener">AAG Symposium on GIScience for Human Experience and Responsibility (GISER 2027)</a>,
       AAG Annual Meeting, New York, NY, February 8–12, 2027
+    </li>
+    <li>
+      <em>Workshop Organizer and Instructor</em> with Lei Zou,
+      <a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/schedule/items/27501" target="_blank" rel="noopener">Geospatial Big Data for Human Dynamics and Disaster Resilience</a>,
+      AAG 2027 Annual Meeting, February 8, 2027
+    </li>
+    <li>
+      <em>Primary Organizer and Co-Chair</em>,
+      <a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/27330" target="_blank" rel="noopener">Responsible GeoAI: Challenges and Opportunities of Integrating Geography and AI in the Real World</a>,
+      AAG 2027 Annual Meeting, February 10, 2027
     </li>
     <li>
       <em>Program Committee Member</em>,
