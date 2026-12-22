@@ -723,8 +723,8 @@ redirect_from:
 
 <figure style="text-align: center; margin: 30px 0 35px;">
   <img
-    src="{{ '/images/research-interests-geoai-disaster-resilience.png' | relative_url }}"
-    alt="Examples of evidence integration, transfer across regions, accountability, and decision support in disaster resilience research"
+    src="{{ '/images/ai-for-science-research-interests.png' | relative_url }}"
+    alt="AI for Science research framework covering multimodal reasoning, generalization across real-world settings, accountable AI agents, and disaster resilience"
     style="max-width: 900px; width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.2);"
   >
   <figcaption>Disaster resilience is my testbed for these methods, from damage assessment to decision support.</figcaption>
