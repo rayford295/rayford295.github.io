@@ -727,7 +727,7 @@ redirect_from:
 
 <figure style="text-align: center; margin: 30px 0 35px;">
   <img
-    src="{{ '/images/ai-for-science-research-directions.drawio.png' | relative_url }}"
+    src="{{ '/images/ai-for-science-autonomous-ai.png' | relative_url }}"
     alt="AI for Science connects multimodal reasoning, generalization across settings, accountable AI agents, and autonomous AI. Autonomous agents plan, use tools, check results, and revise their plans."
     style="max-width: 900px; width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.2);"
   >
