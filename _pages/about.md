@@ -2159,7 +2159,7 @@ redirect_from:
     </li>
     <li>
       <em>Data Science Student Ambassador</em>,  
-      <a href="https://tamids.tamu.edu/2025/07/18/tamids-announces-2025-2026-cohort-of-student-ambassadors/" target="_blank" rel="noopener">Texas A&M Institute of Data Science (TAMIDS)</a>, 2025 – 2026
+      <a href="https://tamids.tamu.edu/story/tamids-announces-2025-2026-cohort-of-student-ambassadors/" target="_blank" rel="noopener">Texas A&M Institute of Data Science (TAMIDS)</a>, 2025 – 2026
     </li>
     <li>
       <em>Executive Committee Member</em>,  
@@ -2351,7 +2351,7 @@ redirect_from:
       </p>
     </li>
     <li>
-      <a href="https://tamids.tamu.edu/2025/07/18/tamids-announces-2025-2026-cohort-of-student-ambassadors/" target="_blank" rel="noopener">
+      <a href="https://tamids.tamu.edu/story/tamids-announces-2025-2026-cohort-of-student-ambassadors/" target="_blank" rel="noopener">
         📊 TAMIDS Announces 2025-2026 Cohort of Student Ambassadors.
       </a>
       <p style="margin-left: 1em;">
