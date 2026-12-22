@@ -651,9 +651,6 @@ redirect_from:
   My research focuses on <strong>AI for Science</strong>. I want to bring AI from the world of bits to real problems in the world of atoms that have been beyond its reach.
   I build autonomous and accountable systems that reason from incomplete or conflicting observations, adapt to unfamiliar regions, and indicate when the evidence is insufficient.
   Disaster assessment is my current testbed. I combine satellite, drone, and street-view imagery to assess what changed and give decision-makers evidence they can inspect.
-</p>
-
-<p>
   My doctoral committee members are
   <a href="https://artsci.tamu.edu/geography/contact/profiles/heng-cai.html" target="_blank" rel="noopener">Dr. Heng Cai</a>,
   <a href="https://artsci.tamu.edu/geography/contact/profiles/andrew-klein.html" target="_blank" rel="noopener">Dr. Andrew Klein</a>, and
