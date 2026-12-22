@@ -1228,18 +1228,6 @@ redirect_from:
   <div class="experience-timeline" aria-label="Teaching history">
     <article class="experience-entry">
       <div class="experience-logo-card">
-        <img src="{{ '/images/conferences/aag.svg' | relative_url }}" alt="American Association of Geographers logo">
-      </div>
-      <div class="experience-content">
-        <p class="experience-date">February 8, 2027 · 9:40 AM–12:40 PM ET</p>
-        <p class="experience-role">Workshop Organizer and Instructor</p>
-        <p class="experience-summary"><a href="https://aag.secure-platform.com/aag2027/solicitations/103/sessiongallery/schedule/items/27501" target="_blank" rel="noopener">Geospatial Big Data for Human Dynamics and Disaster Resilience</a>, with Lei Zou.</p>
-        <p class="experience-organization">AAG 2027 Annual Meeting · New York, NY</p>
-      </div>
-    </article>
-
-    <article class="experience-entry">
-      <div class="experience-logo-card">
         <img src="images/tamu_logo.webp" alt="Texas A&amp;M University logo">
       </div>
       <div class="experience-content">
@@ -2110,11 +2098,6 @@ redirect_from:
         <li>Cartography and Geographic Information Society (CaGIS) Doctoral Scholarship Award, $1,000.</li>
         <li>AAG-GISSG Student Honors Paper Competition — 🥈 2nd Place, $350.</li>
         <li>AAG-IGIF Scholarship Award, AAG International Geographic Information Funds (IGIF), $1,200.</li>
-        <li>
-          <strong>NSF I-GUIDE Spatial AI Challenge</strong> · Projects selected in two consecutive editions.
-          <a href="https://i-guide.io/spatial-ai-challenge-2024/accepted-abstracts/" target="_blank" rel="noopener">Perceiving Multidimensional Disaster Damages from Street-View Images Using Visual-Language Models (2024)</a>
-          and <a href="https://i-guide.io/spatial-ai-challenge-2025-26-accepted-projects/" target="_blank" rel="noopener">GeoAgent4Disaster (2025–26)</a>.
-        </li>
         <li>NSF I-GUIDE Summer School: Spatial AI &amp; Convergence Science — Selected Travel Award, over $2,000.</li>
         <li>IEEE GRSS Travel Grant — IGARSS 2026, Washington, D.C., $500.</li>
         <li>GEOG Graduate Travel Funding, Department of Geography, Texas A&amp;M University, 2026–2027, $1,000.</li>
@@ -2127,6 +2110,10 @@ redirect_from:
         <li>International Cartographic Conference (ICC), Vancouver, Canada — 🏆 Best Student Paper Award.</li>
         <li>Environment and Sustainability Graduate Fellow Award, Texas A&amp;M University, $2,500.</li>
         <li>2025–2026 Texas A&amp;M Institute of Data Science (TAMIDS) Student Ambassador Scholarship, Domain Data Science Track, TAMU, $2,000.</li>
+        <li>
+          <strong>NSF I-GUIDE Spatial AI Challenge (2025–26)</strong> · Selected Abstract,
+          <a href="https://i-guide.io/spatial-ai-challenge-2025-26-accepted-projects/" target="_blank" rel="noopener">GeoAgent4Disaster</a>.
+        </li>
         <li>CaGIS International Travel Grant — 2025 ICC, Vancouver, Canada, $2,100.</li>
         <li>AAG-GISSG Student Honors Paper Competition — Honorable Mention, $200 (Top 5).</li>
         <li>AAG Applied Geography Specialty Group — AGSG Annual Meeting Award, $196.</li>
@@ -2139,6 +2126,10 @@ redirect_from:
       <h3 class="honor-year">2024</h3>
       <ul class="honor-list">
         <li>Los Angeles Geospatial Summit — ArcGIS StoryMaps Competition: 🏆 Most Suitably Applied Analysis Methodology.</li>
+        <li>
+          <strong>NSF I-GUIDE Spatial AI Challenge</strong> · Selected Abstract,
+          <a href="https://i-guide.io/spatial-ai-challenge-2024/accepted-abstracts/" target="_blank" rel="noopener">Perceiving Multidimensional Disaster Damages from Street-View Images Using Visual-Language Models</a>.
+        </li>
         <li>Lifetime Membership — Nu Theta Chapter, Gamma Theta Upsilon (International Geographic Honor Society).</li>
         <li>Travel Grant (Visiting), Department of Geography, University of South Carolina, $400.</li>
         <li>GEOG Graduate Travel Funding, Department of Geography, Texas A&amp;M University, 2024–2025, $1,000.</li>
