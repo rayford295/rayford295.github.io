@@ -648,12 +648,16 @@ redirect_from:
   <a href="https://www.tamu.edu" target="_blank" rel="noopener">Texas&nbsp;A&amp;M University</a>,
   advised by <a href="https://www.geoearlab.com/people" target="_blank" rel="noopener">Dr. Lei Zou</a>
   in the <a href="https://www.geoearlab.com" target="_blank" rel="noopener">Geospatial Exploration and Resolution (GEAR) Lab</a>.
-</p>
-
-<p>
   My research focuses on <strong>AI for Science</strong>. I want to bring AI from the world of bits to real problems in the world of atoms that have been beyond its reach.
   I build autonomous and accountable systems that reason from incomplete or conflicting observations, adapt to unfamiliar regions, and indicate when the evidence is insufficient.
   Disaster assessment is my current testbed. I combine satellite, drone, and street-view imagery to assess what changed and give decision-makers evidence they can inspect.
+</p>
+
+<p>
+  My doctoral committee members are
+  <a href="https://artsci.tamu.edu/geography/contact/profiles/heng-cai.html" target="_blank" rel="noopener">Dr. Heng Cai</a>,
+  <a href="https://artsci.tamu.edu/geography/contact/profiles/andrew-klein.html" target="_blank" rel="noopener">Dr. Andrew Klein</a>, and
+  <a href="https://vztu.github.io/" target="_blank" rel="noopener">Dr. Zhengzhong Tu</a>.
 </p>
 
 <p>
@@ -661,10 +665,7 @@ redirect_from:
   <a href="https://autogeoai4sci.github.io/" target="_blank" rel="noopener">AutonomousGeoAI4Science</a>,
   an open community hub for papers, tools, benchmarks, and collaboration, and I lead
   <a href="https://rayford-ai.com/" target="_blank" rel="noopener">Rayford AI Lab</a>,
-  which gathers the projects, live demos, papers, and code from this work in one place. My doctoral committee members are
-  <a href="https://artsci.tamu.edu/geography/contact/profiles/heng-cai.html" target="_blank" rel="noopener">Dr. Heng Cai</a>,
-  <a href="https://artsci.tamu.edu/geography/contact/profiles/andrew-klein.html" target="_blank" rel="noopener">Dr. Andrew Klein</a>, and
-  <a href="https://vztu.github.io/" target="_blank" rel="noopener">Dr. Zhengzhong Tu</a>.
+  which gathers the projects, live demos, papers, and code from this work in one place.
 </p>
 
     
