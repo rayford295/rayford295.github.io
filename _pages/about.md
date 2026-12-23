@@ -2089,7 +2089,7 @@ redirect_from:
         <li>Environment and Sustainability Graduate Fellow Award, Texas A&amp;M University, $2,500.</li>
         <li>2025–2026 Texas A&amp;M Institute of Data Science (TAMIDS) Student Ambassador Scholarship, Domain Data Science Track, TAMU, $2,000.</li>
         <li>
-          <strong>NSF I-GUIDE Spatial AI Challenge (2025–26)</strong> · Selected Abstract,
+          NSF I-GUIDE Spatial AI Challenge (2025–26) · Selected Abstract,
           <a href="https://i-guide.io/spatial-ai-challenge-2025-26-accepted-projects/" target="_blank" rel="noopener">GeoAgent4Disaster</a>.
         </li>
         <li>CaGIS International Travel Grant — 2025 ICC, Vancouver, Canada, $2,100.</li>
@@ -2105,7 +2105,7 @@ redirect_from:
       <ul class="honor-list">
         <li>Los Angeles Geospatial Summit — ArcGIS StoryMaps Competition: 🏆 Most Suitably Applied Analysis Methodology.</li>
         <li>
-          <strong>NSF I-GUIDE Spatial AI Challenge</strong> · Selected Abstract,
+          NSF I-GUIDE Spatial AI Challenge (2024) · Selected Abstract,
           <a href="https://i-guide.io/spatial-ai-challenge-2024/accepted-abstracts/" target="_blank" rel="noopener">Perceiving Multidimensional Disaster Damages from Street-View Images Using Visual-Language Models</a>.
         </li>
         <li>Lifetime Membership — Nu Theta Chapter, Gamma Theta Upsilon (International Geographic Honor Society).</li>
