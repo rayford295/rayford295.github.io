@@ -2198,7 +2198,7 @@ redirect_from:
     <ul>
 
     <li>
-  <em>Reviewer for leading journals and conferences:</em>
+  <em>Invited to review for leading journals and conferences</em>
   <ul style="margin-left: 1em;">
     <li><strong>Conferences &amp; Workshops</strong>
       <ul>
