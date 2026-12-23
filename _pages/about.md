@@ -2105,7 +2105,7 @@ redirect_from:
       <ul class="honor-list">
         <li>Los Angeles Geospatial Summit — ArcGIS StoryMaps Competition: 🏆 Most Suitably Applied Analysis Methodology.</li>
         <li>
-          NSF I-GUIDE Spatial AI Challenge (2024) · Selected Abstract,
+          NSF I-GUIDE Spatial AI Challenge (2024–25) · Selected Abstract,
           <a href="https://i-guide.io/spatial-ai-challenge-2024/accepted-abstracts/" target="_blank" rel="noopener">Perceiving Multidimensional Disaster Damages from Street-View Images Using Visual-Language Models</a>.
         </li>
         <li>Lifetime Membership — Nu Theta Chapter, Gamma Theta Upsilon (International Geographic Honor Society).</li>
