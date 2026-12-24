@@ -775,7 +775,7 @@ redirect_from:
   <div class="news-date">Dec 2026</div>
   <div class="news-text">
     Our co-authored paper <strong>“Sparse-to-dense imputation of hyperlocal PM2.5 with geospatial foundation model embeddings and state-space spatial learning”</strong>
-    has been accepted for publication in the <em>International Journal of Geographical Information Science</em> and is now in production.
+    has been accepted for publication in the <em>International Journal of Geographical Information Science</em>.
     DOI: <a href="https://doi.org/10.1080/13658816.2026.2785417">10.1080/13658816.2026.2785417</a>.
   </div>
 </div>
