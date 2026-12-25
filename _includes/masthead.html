@@ -9,7 +9,11 @@
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="/?v={{ nav_version }}" target="_self">Homepage</a></li>
           {% for link in site.data.navigation.main %}
-            <li class="masthead__menu-item{% if link.alt %} masthead__menu-item--alt{% endif %}"><a href="{{ domain }}{{ link.url }}?v={{ nav_version }}" target="_self">{{ link.title }}</a>{% if link.alt %}<a class="masthead__alt-link" href="{{ domain }}{{ link.alt.url }}?v={{ nav_version }}" target="_self" hreflang="{{ link.alt.lang }}" title="{{ link.alt.label }}" aria-label="{{ link.alt.label }}">{{ link.alt.title }}</a>{% endif %}</li>
+            <li class="masthead__menu-item{% if link.alt %} masthead__menu-item--alt{% endif %}"><a href="{{ domain }}{{ link.url }}?v={{ nav_version }}" target="_self">{{ link.title }}</a>{% if link.alt %}
+              <div class="masthead__alt-menu">
+                <a class="masthead__alt-default" href="{{ domain }}{{ link.url }}?v={{ nav_version }}" target="_self">{{ link.alt.default_title }}</a>
+                <a class="masthead__alt-link" href="{{ domain }}{{ link.alt.url }}?v={{ nav_version }}" target="_self" hreflang="{{ link.alt.lang }}" lang="{{ link.alt.lang }}" aria-label="{{ link.alt.label }}">{{ link.alt.title }}</a>
+              </div>{% endif %}</li>
           {% endfor %}
           {% if site.data.navigation.more %}
             <li class="masthead__menu-item masthead__more">
@@ -36,25 +40,72 @@
 </div>
 
 <style>
-  /* "CV | 中文": one item, two links. !important answers the link padding set in head/custom.html. */
-  .greedy-nav .masthead__menu-item--alt a { display: inline-block; }
-  .greedy-nav .masthead__menu-item--alt a:first-child { margin-right: 0 !important; padding-right: 0 !important; }
-  .greedy-nav .masthead__menu-item--alt .masthead__alt-link {
-    margin-left: 0 !important;
-    padding-left: 0 !important;
-    font-size: 0.82em;
-    opacity: 0.8;
+  /* "CV" opens the English PDF; hovering or tabbing to it reveals both languages. */
+  .greedy-nav .masthead__menu-item--alt { position: relative; }
+
+  .greedy-nav .visible-links .masthead__alt-menu {
+    position: absolute;
+    z-index: 30;
+    top: calc(100% + 10px);
+    left: 50%;
+    display: none;
+    min-width: 6.5rem;
+    padding: 0.4rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.16);
+    transform: translateX(-50%);
   }
-  .greedy-nav .masthead__menu-item--alt .masthead__alt-link::after {
+
+  /* Hover bridge so the pointer can travel from "CV" into the panel. */
+  .greedy-nav .visible-links .masthead__alt-menu::before {
+    position: absolute;
+    top: -12px;
+    right: 0;
+    left: 0;
+    height: 12px;
     content: "";
-    float: left;
-    height: 0.95em;
-    margin: 0.3em 0.45rem 0;
-    border-left: 1px solid currentColor;
-    opacity: 0.55;
   }
-  .greedy-nav .masthead__menu-item--alt .masthead__alt-link:hover,
-  .greedy-nav .masthead__menu-item--alt .masthead__alt-link:focus-visible { opacity: 1; }
+
+  .greedy-nav .visible-links .masthead__menu-item--alt:focus-within .masthead__alt-menu { display: block; }
+
+  @media (hover: hover) {
+    .greedy-nav .visible-links .masthead__menu-item--alt:hover .masthead__alt-menu { display: block; }
+  }
+
+  .greedy-nav .visible-links .masthead__alt-menu a {
+    margin: 0 !important;
+    padding: 0.38rem 0.6rem;
+    border-radius: 6px;
+    color: #243b53 !important;
+    font-size: 0.92rem;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  .greedy-nav .visible-links .masthead__alt-menu a::before { display: none; }
+
+  .greedy-nav .visible-links .masthead__alt-menu a:hover { background: #f1f5f8; }
+
+  /* The Menu dropdown (phones) has no hover: keep the second language on the CV row. */
+  .greedy-nav .hidden-links .masthead__menu-item--alt { display: flex; }
+
+  .greedy-nav .hidden-links .masthead__alt-default { display: none; }
+
+  .greedy-nav .hidden-links .masthead__alt-link { border-left: 1px solid #e5e7eb; }
+
+  html[data-theme="dark"] .greedy-nav .visible-links .masthead__alt-menu {
+    border-color: #2a2d3a;
+    background: #1e2130;
+  }
+
+  html[data-theme="dark"] .greedy-nav .visible-links .masthead__alt-menu a { color: #c9d1d9 !important; }
+
+  html[data-theme="dark"] .greedy-nav .visible-links .masthead__alt-menu a:hover {
+    background: #2a2d3a;
+    color: #fff !important;
+  }
 
   .greedy-nav .masthead__more { position: relative; }
 

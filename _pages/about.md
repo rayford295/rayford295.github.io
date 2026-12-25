@@ -2361,48 +2361,205 @@ redirect_from:
 
 <section id="media-coverage">
   <h2>📺 Media Coverage</h2>
-  <ul>
-    <li>
-      <a href="https://www.mosaic51.com/featured/how-texas-am-is-pioneering-damage-assessment-using-mosaic-imagery-from-hurricane-milton/" target="_blank" rel="noopener">
-        📷 Mosaic Featured Story: “How Texas A&amp;M is Pioneering Damage Assessment Using Mosaic Imagery from Hurricane Milton”
-      </a>
-      <p style="margin-left: 1em;">
-        Featured by Mosaic for research led with Dr. Lei Zou on hyperlocal disaster damage assessment, showing how bi-temporal street-view imagery can complement satellite observations for post-disaster analysis.
-      </p>
-    </li>
-    <li>
-      <a href="https://tamids.tamu.edu/story/tamids-announces-2025-2026-cohort-of-student-ambassadors/" target="_blank" rel="noopener">
-        📊 TAMIDS Announces 2025-2026 Cohort of Student Ambassadors.
-      </a>
-      <p style="margin-left: 1em;">
-        Recognized as a Data Science Student Ambassador in the Texas A&amp;M Institute of Data Science (TAMIDS) 2025–2026 cohort.
-      </p>
-    </li>
-    <li>
-      <a href="https://engineering.tamu.edu/news/2024/09/throwing-shade-at-heatwaves.html" target="_blank" rel="noopener">
-        🌡️ TAMU Engineering News: “Throwing Shade at Heatwaves.”
-      </a>
-      <p style="margin-left: 1em;">
-        Featured in a Texas A&M Engineering article highlighting my research on mitigating urban heat through shade and geospatial analysis.
-      </p>
-    </li>
-    <li>
-      <a href="https://www.esri.com/en-us/industries/blog/articles/showcasing-innovation-in-gis-education-through-student-projects-at-the-la-geospatial-summit" target="_blank" rel="noopener">
-        🗺️ Esri Blog: “Showcasing Innovation in GIS Education at the LA Geospatial Summit.”
-      </a>
-      <p style="margin-left: 1em;">
-        Esri featured the AI and GIS project I presented at the Los Angeles Geospatial Summit.
-      </p>
-    </li>
-    <li>
-      <a href="https://artsci.tamu.edu/research/updates/five-texas-am-researchers-join-national-climate-health-initiative.html" target="_blank" rel="noopener">
-        🌎 TAMU College of Arts & Sciences: “Five Texas A&M Researchers Join National Climate-Health Initiative”
-      </a>
-      <p style="margin-left: 1em;">
-        The article featured me as one of five Texas A&amp;M researchers contributing to a national effort connecting climate science and public health. It highlights my use of AI to study climate resilience and environmental health.
-      </p>
-    </li>
-  </ul>
+
+  <a class="media-hero" href="https://www.mosaic51.com/featured/how-texas-am-is-pioneering-damage-assessment-using-mosaic-imagery-from-hurricane-milton/" target="_blank" rel="noopener">
+    <svg class="media-hero__art" viewBox="0 0 320 320" aria-hidden="true">
+      <g fill="none" stroke="#9fd3e2">
+        <circle cx="160" cy="160" r="150" opacity=".22"/><circle cx="160" cy="160" r="118" stroke-dasharray="3 9" opacity=".55"/><circle cx="160" cy="160" r="86" opacity=".32"/>
+        <g class="media-hero__spin" stroke-width="7" stroke-linecap="round"><path d="M160 122c44 0 74 32 66 84" opacity=".9"/><path d="M160 198c-44 0-74-32-66-84" opacity=".9"/></g>
+      </g>
+      <circle cx="160" cy="160" r="30" fill="none" stroke="#e2b868" stroke-width="7"/>
+      <g fill="#e2b868"><circle cx="160" cy="10" r="4"/><circle cx="310" cy="160" r="4"/><circle cx="160" cy="310" r="4"/><circle cx="10" cy="160" r="4"/></g>
+    </svg>
+    <span class="media-hero__body">
+      <span class="media-meta"><b>Mosaic</b><span>April 2026</span><span>Featured story</span></span>
+      <span class="media-hero__title">How Texas A&amp;M is Pioneering Damage Assessment Using Mosaic Imagery from Hurricane Milton</span>
+      <span class="media-hero__text">Featured by Mosaic for research led with Dr. Lei Zou on hyperlocal disaster damage assessment, showing how bi-temporal street-view imagery can complement satellite observations for post-disaster analysis.</span>
+      <span class="media-go">Read the story</span>
+    </span>
+  </a>
+
+  <div class="media-grid">
+    <a class="media-card media-card--climate" href="https://artsci.tamu.edu/research/updates/five-texas-am-researchers-join-national-climate-health-initiative.html" target="_blank" rel="noopener">
+      <svg class="media-card__art" viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#9fd3e2" stroke-width="1.2" opacity=".75"><circle cx="290" cy="80" r="58"/><ellipse cx="290" cy="80" rx="24" ry="58"/><ellipse cx="290" cy="80" rx="45" ry="58"/><path d="M232 80h116M240 52h100M240 108h100"/></g><path d="M0 84h118l12-24 16 52 16-72 14 56 9-12h215" fill="none" stroke="#e2b868" stroke-width="2.6" stroke-linejoin="round"/></svg>
+      <span class="media-card__body">
+        <span class="media-meta"><b>TAMU Arts &amp; Sciences</b><span>October 2025</span></span>
+        <span class="media-card__title">Five Texas A&amp;M Researchers Join National Climate-Health Initiative</span>
+        <span class="media-card__text">One of five Texas A&amp;M researchers in a national effort connecting climate science and public health, using AI to study climate resilience and environmental health.</span>
+        <span class="media-go">Read article</span>
+      </span>
+    </a>
+    <a class="media-card media-card--data" href="https://tamids.tamu.edu/story/tamids-announces-2025-2026-cohort-of-student-ambassadors/" target="_blank" rel="noopener">
+      <svg class="media-card__art" viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke="#9fc4d6" stroke-width="1.1" opacity=".6"><path d="M60 110 130 50 210 95 285 40 350 88M130 50 285 40M60 110 210 95 350 88M130 50 170 128 210 95 262 122 350 88M170 128 262 122M285 40 262 122" fill="none"/></g><g fill="#9fd3e2"><circle cx="60" cy="110" r="5"/><circle cx="130" cy="50" r="8"/><circle cx="285" cy="40" r="6"/><circle cx="350" cy="88" r="8"/><circle cx="170" cy="128" r="4"/><circle cx="262" cy="122" r="5"/></g><circle cx="210" cy="95" r="12" fill="#e2b868"/><circle cx="210" cy="95" r="21" fill="none" stroke="#e2b868" opacity=".6"/></svg>
+      <span class="media-card__body">
+        <span class="media-meta"><b>TAMIDS</b><span>2025</span></span>
+        <span class="media-card__title">TAMIDS Announces 2025-2026 Cohort of Student Ambassadors</span>
+        <span class="media-card__text">Recognized as a Data Science Student Ambassador in the Texas A&amp;M Institute of Data Science 2025–2026 cohort.</span>
+        <span class="media-go">Read article</span>
+      </span>
+    </a>
+    <a class="media-card media-card--heat" href="https://engineering.tamu.edu/news/2024/09/throwing-shade-at-heatwaves.html" target="_blank" rel="noopener">
+      <svg class="media-card__art" viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="312" cy="44" r="22" fill="#f1c878"/><g fill="none" stroke="#f1c878" opacity=".5"><circle cx="312" cy="44" r="34"/><circle cx="312" cy="44" r="48"/><circle cx="312" cy="44" r="64"/></g><path d="M0 126h400v24H0z" fill="#0f2b3a" opacity=".55"/><path d="M20 126 112 126 150 126 60 144 -20 144z" fill="#06161f" opacity=".55"/><path d="M128 126V82" stroke="#d9e6ea" stroke-width="5"/><g fill="#5fae9f"><circle cx="128" cy="62" r="28"/><circle cx="105" cy="74" r="19"/><circle cx="151" cy="74" r="19"/></g><path d="M196 126V92" stroke="#d9e6ea" stroke-width="4"/><circle cx="196" cy="80" r="20" fill="#3f8d86"/></svg>
+      <span class="media-card__body">
+        <span class="media-meta"><b>TAMU Engineering</b><span>October 2024</span></span>
+        <span class="media-card__title">Throwing Shade at Heatwaves</span>
+        <span class="media-card__text">Featured in a Texas A&amp;M Engineering article highlighting my research on mitigating urban heat through shade and geospatial analysis.</span>
+        <span class="media-go">Read article</span>
+      </span>
+    </a>
+    <a class="media-card media-card--map" href="https://www.esri.com/en-us/industries/blog/articles/showcasing-innovation-in-gis-education-through-student-projects-at-the-la-geospatial-summit" target="_blank" rel="noopener">
+      <svg class="media-card__art" viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#a9d2c6" stroke-width="1.2" opacity=".6"><path d="M-10 120C60 60 110 140 180 92S320 40 420 84"/><path d="M-10 98C60 38 110 118 180 70S320 18 420 62"/><path d="M-10 76C60 16 110 96 180 48S320 -4 420 40"/><path d="M-10 142C60 82 110 162 180 114S320 62 420 106"/></g><path d="M92 112 168 96 246 70 300 62" fill="none" stroke="#e2b868" stroke-width="2.4" stroke-dasharray="6 6"/><circle cx="92" cy="112" r="5" fill="#e2b868"/><path d="M300 62c-15-17-20-24-20-33a20 20 0 0 1 40 0c0 9-5 16-20 33z" fill="#f4f8fa"/><circle cx="300" cy="29" r="7.5" fill="#1b6682"/></svg>
+      <span class="media-card__body">
+        <span class="media-meta"><b>Esri Blog</b><span>2024</span></span>
+        <span class="media-card__title">Showcasing Innovation in GIS Education through Student Projects at the LA Geospatial Summit</span>
+        <span class="media-card__text">Esri featured the AI and GIS project I presented at the Los Angeles Geospatial Summit.</span>
+        <span class="media-go">Read article</span>
+      </span>
+    </a>
+  </div>
+
+  <style>
+    #media-coverage .media-hero,
+    #media-coverage .media-card {
+      overflow: hidden;
+      border-radius: 18px;
+      text-decoration: none !important;
+      transition: transform 220ms ease, box-shadow 220ms ease;
+    }
+    #media-coverage .media-hero {
+      position: relative;
+      display: flex;
+      align-items: center;
+      min-height: 330px;
+      margin: 0 0 1.25rem;
+      border: 0;
+      background: linear-gradient(90deg, rgba(9, 24, 39, .94) 0%, rgba(9, 24, 39, .72) 55%, rgba(9, 24, 39, .25) 100%), #0c2033 url("/images/media-hero.webp") center / cover;
+      box-shadow: 0 18px 44px rgba(20, 40, 61, .26);
+      color: #fff !important;
+    }
+    #media-coverage .media-hero__body {
+      position: relative;
+      display: block;
+      max-width: 66%;
+      padding: 2.2rem 2.3rem;
+    }
+    #media-coverage .media-hero__art {
+      position: absolute;
+      top: 50%;
+      right: 2.2rem;
+      width: 27%;
+      max-width: 270px;
+      transform: translateY(-50%);
+    }
+    #media-coverage .media-hero__spin { transform-origin: 160px 160px; }
+    #media-coverage .media-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .3rem .9rem;
+      margin-bottom: .7rem;
+      color: #58718a;
+      font-size: .78rem;
+      line-height: 1.4;
+    }
+    #media-coverage .media-meta b { color: #1b6682; }
+    #media-coverage .media-hero .media-meta { color: #b9cbd9; }
+    #media-coverage .media-hero .media-meta b { color: #e2b868; }
+    #media-coverage .media-hero__title {
+      display: block;
+      color: #fff;
+      font-size: clamp(1.35rem, 2.3vw, 1.85rem);
+      font-weight: 700;
+      line-height: 1.25;
+      text-wrap: balance;
+    }
+    #media-coverage .media-hero__text {
+      display: block;
+      margin-top: .9rem;
+      color: #d3dfe8;
+      font-size: .95rem;
+      line-height: 1.65;
+    }
+    #media-coverage .media-go {
+      display: inline-block;
+      margin-top: 1rem;
+      color: #1b6682;
+      font-size: .86rem;
+      font-weight: 700;
+    }
+    #media-coverage .media-go::after {
+      display: inline-block;
+      margin-left: .4rem;
+      content: "\2192";
+      transition: transform 220ms ease;
+    }
+    #media-coverage .media-hero .media-go {
+      margin-top: 1.3rem;
+      padding: .5rem 1.1rem;
+      border-radius: 999px;
+      background: #e2b868;
+      color: #14283d;
+    }
+    #media-coverage .media-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+    #media-coverage .media-card {
+      display: flex;
+      flex-direction: column;
+      border: 1px solid rgba(38, 69, 99, .14);
+      background: #fff;
+      box-shadow: 0 8px 22px rgba(20, 40, 61, .07);
+      color: #2a3d50 !important;
+    }
+    #media-coverage .media-card__art { display: block; width: 100%; height: 168px; }
+    #media-coverage .media-card--climate .media-card__art { background: linear-gradient(120deg, #14283d, #1b6682); }
+    #media-coverage .media-card--data .media-card__art { background: linear-gradient(120deg, #1d2f55, #2f5f86); }
+    #media-coverage .media-card--heat .media-card__art { background: linear-gradient(120deg, #1b4a5c, #b0713c); }
+    #media-coverage .media-card--map .media-card__art { background: linear-gradient(120deg, #16443f, #2b7a78); }
+    #media-coverage .media-card__body {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      padding: 1.15rem 1.3rem 1.25rem;
+    }
+    #media-coverage .media-card__title {
+      color: #14283d;
+      font-size: 1.05rem;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+    #media-coverage .media-card__text {
+      margin-top: .55rem;
+      font-size: .9rem;
+      line-height: 1.6;
+    }
+    #media-coverage .media-card .media-go { margin-top: auto; padding-top: 1rem; }
+    #media-coverage .media-hero:hover,
+    #media-coverage .media-card:hover { transform: translateY(-4px); box-shadow: 0 20px 44px rgba(20, 40, 61, .2); }
+    #media-coverage a:hover .media-go::after { transform: translateX(4px); }
+    #media-coverage .media-hero:focus-visible,
+    #media-coverage .media-card:focus-visible { outline: 3px solid #c99f53; outline-offset: 3px; }
+    @media (prefers-reduced-motion: no-preference) {
+      #media-coverage .media-hero__spin { animation: media-spin 24s linear infinite; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #media-coverage .media-hero,
+      #media-coverage .media-card,
+      #media-coverage .media-go::after { transition: none; }
+    }
+    @keyframes media-spin { to { transform: rotate(-360deg); } }
+    @media (max-width: 760px) {
+      #media-coverage .media-grid { grid-template-columns: 1fr; }
+      #media-coverage .media-hero__body { max-width: none; padding: 1.6rem 1.4rem; }
+      #media-coverage .media-hero__art { display: none; }
+    }
+    html[data-theme="dark"] #media-coverage .media-card { border-color: #2a2d3a; background: #1e2130; color: #b8c2cc !important; }
+    html[data-theme="dark"] #media-coverage .media-card__title { color: #eef3f7; }
+    html[data-theme="dark"] #media-coverage .media-card .media-meta { color: #93a4b3; }
+    html[data-theme="dark"] #media-coverage .media-card .media-meta b,
+    html[data-theme="dark"] #media-coverage .media-card .media-go { color: #78b8cd; }
+  </style>
 </section>
 
 <section id="writing-and-reflections">

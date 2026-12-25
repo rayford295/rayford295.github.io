@@ -27,10 +27,14 @@ main:
   - title: "Industry"
     url: "/industry/"
 
+  - title: "Media"
+    url: "/media/"
+
   - title: "CV"
     url: "/resume/Yifan_Yang_CV.pdf"
-    # Second language, shown right after the main link (English stays the default).
+    # Languages offered when hovering the link; clicking it opens the default (English).
     alt:
+      default_title: "English"
       title: "中文"
       label: "Chinese CV (中文简历)"
       lang: "zh-CN"
@@ -38,10 +42,8 @@ main:
 
 # Grouped links inside the "More" menu.
 more:
-  - title: "Media & Life"
+  - title: "Life & Writing"
     links:
-      - title: "Media"
-        url: "/media/"
       - title: "Blog"
         url: "/blog/"
       - title: "Videos"
