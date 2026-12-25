@@ -438,6 +438,28 @@ layout: compress
         color: #fff;
       }
 
+      /* One pill, two languages: English CV first, Chinese CV beside it. */
+      .homepage-minimal__split {
+        display: flex;
+        min-width: 0;
+      }
+
+      .homepage-minimal__split a:first-child {
+        flex: 1 1 auto;
+        border-top-right-radius: 0;
+        border-bottom-right-radius: 0;
+      }
+
+      .homepage-minimal__split a:last-child {
+        flex: 0 0 auto;
+        padding-right: 0.8rem;
+        padding-left: 0.6rem;
+        border-left-color: rgba(255, 255, 255, 0.38);
+        border-top-left-radius: 0;
+        border-bottom-left-radius: 0;
+        font-size: 0.8rem;
+      }
+
       .homepage-minimal__links a,
       .homepage-minimal__updated-btn {
         display: inline-flex;
@@ -711,7 +733,10 @@ layout: compress
         <p class="homepage-minimal__tagline">Bringing AI from the world of bits to problems in the world of atoms.</p>
         <nav class="homepage-minimal__links" aria-label="Homepage shortcuts">
           <a class="is-primary" href="/publications/"><i class="fas fa-book-open" aria-hidden="true"></i>Publications</a>
-          <a class="is-primary" href="/resume/Yifan_Yang_CV.pdf"><i class="fas fa-file-alt" aria-hidden="true"></i>CV</a>
+          <span class="homepage-minimal__split">
+            <a class="is-primary" href="/resume/Yifan_Yang_CV.pdf"><i class="fas fa-file-alt" aria-hidden="true"></i>CV</a>
+            <a class="is-primary" href="/resume/Yifan_Yang_CV_zh.pdf" hreflang="zh-CN" title="Chinese CV (中文简历)" aria-label="Chinese CV (中文简历)">中文</a>
+          </span>
           <a href="/about/"><i class="fas fa-user" aria-hidden="true"></i>About</a>
           <a href="/news/"><i class="fas fa-newspaper" aria-hidden="true"></i>News</a>
           <a href="https://github.com/rayford295" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>

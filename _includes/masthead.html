@@ -9,7 +9,7 @@
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="/?v={{ nav_version }}" target="_self">Homepage</a></li>
           {% for link in site.data.navigation.main %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}?v={{ nav_version }}" target="_self">{{ link.title }}</a></li>
+            <li class="masthead__menu-item{% if link.alt %} masthead__menu-item--alt{% endif %}"><a href="{{ domain }}{{ link.url }}?v={{ nav_version }}" target="_self">{{ link.title }}</a>{% if link.alt %}<a class="masthead__alt-link" href="{{ domain }}{{ link.alt.url }}?v={{ nav_version }}" target="_self" hreflang="{{ link.alt.lang }}" title="{{ link.alt.label }}" aria-label="{{ link.alt.label }}">{{ link.alt.title }}</a>{% endif %}</li>
           {% endfor %}
           {% if site.data.navigation.more %}
             <li class="masthead__menu-item masthead__more">
@@ -36,6 +36,26 @@
 </div>
 
 <style>
+  /* "CV | 中文": one item, two links. !important answers the link padding set in head/custom.html. */
+  .greedy-nav .masthead__menu-item--alt a { display: inline-block; }
+  .greedy-nav .masthead__menu-item--alt a:first-child { margin-right: 0 !important; padding-right: 0 !important; }
+  .greedy-nav .masthead__menu-item--alt .masthead__alt-link {
+    margin-left: 0 !important;
+    padding-left: 0 !important;
+    font-size: 0.82em;
+    opacity: 0.8;
+  }
+  .greedy-nav .masthead__menu-item--alt .masthead__alt-link::after {
+    content: "";
+    float: left;
+    height: 0.95em;
+    margin: 0.3em 0.45rem 0;
+    border-left: 1px solid currentColor;
+    opacity: 0.55;
+  }
+  .greedy-nav .masthead__menu-item--alt .masthead__alt-link:hover,
+  .greedy-nav .masthead__menu-item--alt .masthead__alt-link:focus-visible { opacity: 1; }
+
   .greedy-nav .masthead__more { position: relative; }
 
   .greedy-nav .masthead__more-toggle i {

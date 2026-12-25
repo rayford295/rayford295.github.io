@@ -29,6 +29,12 @@ main:
 
   - title: "CV"
     url: "/resume/Yifan_Yang_CV.pdf"
+    # Second language, shown right after the main link (English stays the default).
+    alt:
+      title: "中文"
+      label: "Chinese CV (中文简历)"
+      lang: "zh-CN"
+      url: "/resume/Yifan_Yang_CV_zh.pdf"
 
 # Grouped links inside the "More" menu.
 more:

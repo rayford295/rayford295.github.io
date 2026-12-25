@@ -690,6 +690,7 @@ redirect_from:
   <a href="/resume/Yifan_Yang_CV.pdf" target="_blank">
     View CV
   </a>
+  · <a href="/resume/Yifan_Yang_CV_zh.pdf" target="_blank" hreflang="zh-CN">中文简历</a>
   <span style="color:#6b7280; font-size:0.92em;">(last updated: December 24, 2026)</span>
 </p>
 
