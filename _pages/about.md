@@ -2392,7 +2392,7 @@ redirect_from:
         <img src="images/tamu_logo.webp" alt="Texas A&amp;M University logo">
       </div>
       <div class="experience-content">
-        <p class="experience-date">2025</p>
+        <p class="experience-date">August 2025</p>
         <p class="experience-role"><a href="https://tamids.tamu.edu/story/tamids-announces-2025-2026-cohort-of-student-ambassadors/" target="_blank" rel="noopener">TAMIDS Announces 2025-2026 Cohort of Student Ambassadors</a></p>
         <p class="experience-summary">Recognized as a Data Science Student Ambassador in the 2025–2026 cohort.</p>
         <p class="experience-organization"><a href="https://tamids.tamu.edu/story/tamids-announces-2025-2026-cohort-of-student-ambassadors/" target="_blank" rel="noopener">Texas A&amp;M Institute of Data Science (TAMIDS)</a></p>
@@ -2413,10 +2413,10 @@ redirect_from:
 
     <article class="experience-entry">
       <div class="experience-logo-card">
-        <span class="media-wordmark">Esri</span>
+        <img src="images/esri_logo.png" alt="Esri logo">
       </div>
       <div class="experience-content">
-        <p class="experience-date">2024</p>
+        <p class="experience-date">May 2024</p>
         <p class="experience-role"><a href="https://www.esri.com/en-us/industries/blog/articles/showcasing-innovation-in-gis-education-through-student-projects-at-the-la-geospatial-summit" target="_blank" rel="noopener">Showcasing Innovation in GIS Education through Student Projects at the LA Geospatial Summit</a></p>
         <p class="experience-summary">Esri featured the AI and GIS project I presented at the Los Angeles Geospatial Summit.</p>
         <p class="experience-organization"><a href="https://www.esri.com/en-us/industries/blog/articles/showcasing-innovation-in-gis-education-through-student-projects-at-the-la-geospatial-summit" target="_blank" rel="noopener">Esri Blog</a></p>
@@ -2429,7 +2429,6 @@ redirect_from:
     #media-coverage .experience-role a:hover,
     #media-coverage .experience-role a:focus-visible { color: #1b6682; text-decoration: underline !important; }
     html[data-theme="dark"] #media-coverage .experience-role a:hover { color: #78b8cd; }
-    #media-coverage .media-wordmark { color: #14283d; font-size: 1.25rem; font-weight: 700; }
   </style>
 </section>
 
