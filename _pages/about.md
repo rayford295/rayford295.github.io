@@ -1285,7 +1285,7 @@ redirect_from:
          target="_blank" rel="noopener">
         Seeing Hurricane Damage Before It Happens: Multimodal GeoAI for Street-Level Prediction and Visualization
       </a>
-      <strong>Yang, Yifan</strong>, Lei Zou, Hao Tian, Wenjing Gong.<br>
+      <strong>Yang, Yifan</strong>, Lei Zou, Hao Tian, Wenjing Gong, Bing Zhou, Heng Cai, Zhengzhong Tu, Andrew Klein.<br>
       <em>arXiv</em>, 2026. <a class="paper-venue-url" href="https://arxiv.org/abs/2612.00626" target="_blank" rel="noopener">https://arxiv.org/abs/2612.00626</a>
 
       <div class="paper-links">
