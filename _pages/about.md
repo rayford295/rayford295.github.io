@@ -2162,7 +2162,7 @@ redirect_from:
     </li>
     <li>
       <em>Social Media Outreach Representative</em>,
-      <a href="https://www.tandfonline.com/journals/tagi20" target="_blank" rel="noopener" style="text-decoration: underline;"><em>Annals of GIS</em></a>, 2025 – now
+      <a href="https://www.tandfonline.com/journals/tagi20" target="_blank" rel="noopener" style="text-decoration: underline;"><em>Annals of GIS</em></a>, 2025 – 2027
     </li>
     <li>
       <em>Communications Fellow</em>,
