@@ -1,19 +1,19 @@
 /* ==========================================================================
    INK THEME
-   Carries the homepage palette (ink navy, teal, gold on white) into the
-   inner pages. Light mode only; dark mode keeps _dark-mode.scss. The homepage
-   styles itself in _layouts/homepage.html, so it is excluded.
+   Black, white and red for the inner pages. Light mode only; dark mode keeps
+   _dark-mode.scss. The homepage styles itself in _layouts/homepage.html with
+   the same values, so it is excluded.
+   Links are black with a red underline. Red text is kept for awards and a
+   few labels, so that those stand out.
    ========================================================================== */
 
-$ink: #14283d;
-$ink-2: #243b53;
-$ink-text: #2f3640;
-$ink-muted: #66707b;
-$ink-teal: #1b6682;
-$ink-teal-hover: #0b6e8a;
-$ink-gold: #b08a45;
+$ink: #111111;
+$ink-2: #222222;
+$ink-text: #222222;
+$ink-muted: #666666;
+$ink-red: #c8201b;
 $ink-paper: #ffffff;
-$ink-line: rgba(38, 69, 99, 0.14);
+$ink-line: rgba(0, 0, 0, 0.12);
 
 /* White under short pages too, not a white strip below the body. */
 html:not([data-theme="dark"]) {
@@ -39,12 +39,12 @@ html:not([data-theme="dark"]) body:not(.homepage-minimal) {
     color: $ink-2;
 
     &:hover {
-      color: $ink-teal-hover;
+      color: $ink-red;
     }
 
     &:before {
       height: 2px;
-      background: linear-gradient(90deg, #78b8cd, $ink-gold);
+      background: $ink-red;
     }
   }
 
@@ -57,33 +57,33 @@ html:not([data-theme="dark"]) body:not(.homepage-minimal) {
     }
   }
 
-  /* Links: teal with a light underline that firms up on hover.
+  /* Links: black with a red underline, red on hover.
      Publication buttons keep their own colours. */
   .page__content a:not(.paper-link):not(.publication-filter):not(.paper-venue-url) {
-    color: $ink-teal;
+    color: $ink;
     text-decoration: underline;
-    text-decoration-color: rgba(27, 102, 130, 0.3);
+    text-decoration-color: $ink-red;
     text-decoration-thickness: 1px;
     text-underline-offset: 0.18em;
     transition: color 0.15s ease, text-decoration-color 0.15s ease;
 
     &:hover,
     &:focus-visible {
-      color: $ink-teal-hover;
+      color: $ink-red;
       text-decoration-color: currentColor;
     }
   }
 
   .page__content blockquote {
-    border-left-color: $ink-gold;
-    background: rgba(201, 159, 83, 0.06);
+    border-left-color: $ink-red;
+    background: rgba(0, 0, 0, 0.03);
     color: $ink-2;
   }
 
   /* Sidebar profile. */
   .author__avatar img {
     border: 3px solid #fff;
-    box-shadow: 0 0.5rem 1.6rem rgba(37, 56, 78, 0.16), 0 0 0 1px $ink-line;
+    box-shadow: 0 0.5rem 1.6rem rgba(0, 0, 0, 0.16), 0 0 0 1px $ink-line;
   }
 
   .author__name {
@@ -99,18 +99,18 @@ html:not([data-theme="dark"]) body:not(.homepage-minimal) {
     color: $ink-2;
 
     &:hover {
-      color: $ink-teal-hover;
+      color: $ink-red;
     }
   }
 
   /* News cards. */
   .news-item {
-    border-left-color: $ink-teal;
-    box-shadow: 0 3px 10px rgba(37, 56, 78, 0.08);
+    border-left-color: $ink-red;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
   }
 
   .news-date {
-    color: $ink-teal;
+    color: $ink-red;
   }
 
   .news-text {
@@ -119,17 +119,17 @@ html:not([data-theme="dark"]) body:not(.homepage-minimal) {
 
   /* Publication filters follow the homepage's primary button colour. */
   .publication-filter:not(.publication-filter--phd):not(.publication-filter--ms) {
-    border-color: rgba(38, 69, 99, 0.24);
+    border-color: rgba(0, 0, 0, 0.2);
     color: $ink-2;
 
     &:hover {
-      border-color: $ink-teal;
-      color: $ink-teal;
+      border-color: $ink-red;
+      color: $ink-red;
     }
 
     &.is-active {
-      border-color: #1d4563;
-      background: #1d4563;
+      border-color: #111111;
+      background: #111111;
       color: #fff;
     }
   }
@@ -219,47 +219,54 @@ html:not([data-theme="dark"]) body:not(.homepage-minimal) {
 }
 
 /* Entries without a tone class (all of them today) get the ink palette:
-   Paper filled navy, every other button outlined. A tone-journal /
+   Paper filled black, every other button outlined. A tone-journal /
    tone-conf / tone-book class on .paper-box still takes precedence. */
 .paper-box:not(.tone-journal):not(.tone-conf):not(.tone-book) {
-  --tone-bg: #1d4563;
-  --tone-bg-hover: #123e5a;
-  --tone-border: rgba(38, 69, 99, 0.32);
+  --tone-bg: #111111;
+  --tone-bg-hover: #333333;
+  --tone-border: rgba(0, 0, 0, 0.22);
   --tone-fg: #fff;
 
   .link-paper {
-    border-color: #1d4563;
+    border-color: #111111;
   }
 
   .link-doi,
-  .link-code {
+  .link-code,
+  .link-blog,
+  .link-wechat {
     border-color: var(--tone-border);
     background: transparent;
-    color: #1d4563;
+    color: #111111;
   }
 }
 
 html:not([data-theme="dark"]) body:not(.homepage-minimal) {
   .link-doi:hover,
-  .link-code:hover {
-    border-color: $ink-teal;
-    background: rgba(27, 102, 130, 0.06);
-    color: $ink-teal;
+  .link-code:hover,
+  .link-blog:hover,
+  .link-wechat:hover {
+    border-color: $ink-red;
+    background: rgba(200, 32, 27, 0.04);
+    color: $ink-red;
   }
 }
 
 [data-theme="dark"] {
   .paper-box:not(.tone-journal):not(.tone-conf):not(.tone-book) {
-    --tone-bg: #2b5c80;
-    --tone-bg-hover: #346c95;
+    --tone-bg: #e8e8e8;
+    --tone-bg-hover: #ffffff;
 
     .link-paper {
-      border-color: #2b5c80;
-      color: #fff;
+      border-color: #e8e8e8;
+      color: #111111;
     }
 
     .link-doi,
-    .link-code {
+    .link-code,
+    .link-blog,
+    .link-wechat {
+      background: transparent;
       border-color: #4b5563;
       color: #c9d1d9;
     }

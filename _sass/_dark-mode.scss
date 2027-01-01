@@ -21,10 +21,18 @@
 
   /* Links */
   a {
-    color: #7eb8f7;
-    &:visited { color: #a78bfa; }
-    &:hover   { color: #a8d4ff; }
+    color: #f0f4f8;
+    text-decoration-color: #ff8a80;
+    &:visited { color: #f0f4f8; }
+    &:hover   { color: #ff8a80; }
   }
+
+  /* The job-market box stays white, so its link stays black. */
+  .job-market a { color: #111111; }
+
+  /* Captions under the conference and society logos. */
+  .page__content .conference-logo-caption,
+  .page__content .society-logo-caption { color: #c9d1d9; }
 
   /* Masthead / Nav */
   .masthead {
@@ -62,7 +70,7 @@
   .author__name  { color: #f0f4f8; }
   .author__bio   { color: #8b95a1; }
   .author__urls  { border-top-color: #2a2d3a; }
-  .author__urls a { color: #7eb8f7; }
+  .author__urls a { color: #dde1e7; }
   /* Black in light mode, so they vanish on the dark page. */
   .author__urls.social-icons .fa-github,
   .author__urls.social-icons .fa-map-marker { color: #c9d1d9; }
@@ -117,17 +125,17 @@
   /* News items */
   .news-item {
     background: #1e2130;
-    border-left-color: #4a9eff;
+    border-left-color: #ff8a80;
     box-shadow: 0 3px 8px rgba(0,0,0,0.3);
   }
-  .news-date { color: #4a9eff; }
+  .news-date { color: #ff8a80; }
   .news-text  { color: #dde1e7; }
 
   /* Footer */
   .page__footer {
     background: #15181f;
     color: #8b95a1;
-    a { color: #7eb8f7; }
+    a { color: #dde1e7; }
   }
   .page__footer-copyright { color: #8b95a1; }
 
