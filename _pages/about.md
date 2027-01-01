@@ -794,20 +794,20 @@ redirect_from:
   <div class="news-date">Nov 2026</div>
   <div class="news-text">
     Three of my submissions were selected as <strong>finalists</strong> at
-    <a href="https://gisday.tamu.edu/" target="_blank" rel="noopener"><strong>Texas A&amp;M GIS Day 2026</strong></a>:
-    the oral presentation and the poster <strong>“RAY (Resilience Assistant for You): An Accountable GeoAI Agent for Place-Based Disaster Intelligence”</strong>
+    <a href="https://gisday.tamu.edu/" target="_blank" rel="noopener">Texas A&amp;M GIS Day 2026</a>:
+    the oral presentation and the poster “RAY (Resilience Assistant for You): An Accountable GeoAI Agent for Place-Based Disaster Intelligence”
     in the Graduate Student Research and Student Poster competitions, and the poster
-    <strong>“GATES: A Geothermal Acceptance Tracking and Evaluation System Using Multi-Source Social Sensing”</strong>
-    in the Student Poster competition. Presenting on <strong>November 17, 2026</strong>, Memorial Student Center, College Station, Texas.
+    “GATES: A Geothermal Acceptance Tracking and Evaluation System Using Multi-Source Social Sensing”
+    in the Student Poster competition. Presenting on November 17, 2026, Memorial Student Center, College Station, Texas.
   </div>
 </div>
 
 <div class="news-item">
   <div class="news-date">Nov 2026</div>
   <div class="news-text">
-    On <strong>November 13, 2026</strong>, I passed my <strong>dissertation proposal defense</strong>,
-    <strong>“Advancing GeoAI for Disaster Resilience: From Damage Assessment to Insightful Decision Support”</strong>,
-    and am now officially a <strong>Ph.D. candidate</strong>.
+    On November 13, 2026, I passed my <strong>dissertation proposal defense</strong>,
+    “Advancing GeoAI for Disaster Resilience: From Damage Assessment to Insightful Decision Support”,
+    and am now officially a Ph.D. candidate.
     Many thanks to my committee: Dr. Lei Zou (Chair), Dr. Heng Cai, Dr. Andrew Klein, and Dr. Zhengzhong Tu.
   </div>
 </div>
@@ -834,15 +834,15 @@ redirect_from:
   <div class="news-date">Oct 2026</div>
   <div class="news-text">
     Serving as the <strong>Student Co-Lead</strong> of the
-    <a href="https://gisersym.github.io/2027/" target="_blank" rel="noopener"><strong>AAG Symposium on GIScience for Human Experience and Responsibility (GISER 2027)</strong></a>,
-    held at the <strong>AAG Annual Meeting 2027</strong> in New York, NY, <strong>February 8–12, 2027</strong>.
+    <a href="https://gisersym.github.io/2027/" target="_blank" rel="noopener">AAG Symposium on GIScience for Human Experience and Responsibility (GISER 2027)</a>,
+    held at the AAG Annual Meeting 2027 in New York, NY, February 8–12, 2027.
   </div>
 </div>
 
 <div class="news-item">
   <div class="news-date">Oct 2026</div>
   <div class="news-text">
-    Selected for a <strong>$500 Travel Award</strong> to attend the <strong>34th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL 2026)</strong>.
+    Selected for a <strong>$500 Travel Award</strong> to attend the 34th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL 2026).
   </div>
 </div>
 
@@ -866,7 +866,7 @@ redirect_from:
   <div class="news-date">Sep 2026</div>
   <div class="news-text">
     My paper <strong>“When Satellite and Street Views Disagree: Cross-View Complementarity in Disaster Damage Assessment”</strong>
-    (with Lei Zou) has been accepted to the <a href="https://geosearch-workshop.github.io/geosearch2026/" target="_blank" rel="noopener"><strong>GeoSearch’26 Workshop</strong></a>.
+    (with Lei Zou) has been accepted to the <a href="https://geosearch-workshop.github.io/geosearch2026/" target="_blank" rel="noopener">GeoSearch’26 Workshop</a>.
   </div>
 </div>
 
@@ -874,7 +874,7 @@ redirect_from:
   <div class="news-date">Sep 2026</div>
   <div class="news-text">
     Honored to serve as the <strong>Student Director</strong> on the newly elected Board of Directors of the
-    <a href="https://www.aag.org/groups/geographic-information-science-and-systems/" target="_blank" rel="noopener"><strong>AAG Geographic Information Science and Systems (GISS) Specialty Group</strong></a>.
+    <a href="https://www.aag.org/groups/geographic-information-science-and-systems/" target="_blank" rel="noopener">AAG Geographic Information Science and Systems (GISS) Specialty Group</a>.
   </div>
 </div>
 
@@ -882,8 +882,8 @@ redirect_from:
   <div class="news-date">Sep 2026</div>
   <div class="news-text">
     Our abstract <strong>“GATES: A Geothermal Acceptance Tracking and Evaluation System Using Multi-Source Social Sensing”</strong>
-    has been accepted for an oral/poster presentation at the <strong>10th Annual Texas A&amp;M Conference on Energy</strong>
-    in College Station, Texas, on <strong>September 25, 2026</strong>.
+    has been accepted for an oral/poster presentation at the 10th Annual Texas A&amp;M Conference on Energy
+    in College Station, Texas, on September 25, 2026.
   </div>
 </div>
 
@@ -891,10 +891,10 @@ redirect_from:
   <div class="news-date">Sep 2026</div>
   <div class="news-text">
     Our poster <strong>“Optimizing HPC Performance for CDC-Based Storage and Reconstruction of High-Resolution Imagery”</strong>
-    has been accepted to the <a href="https://sc26.supercomputing.org/program/posters" target="_blank" rel="noopener"><strong>SC26 Poster Session</strong></a>
+    has been accepted to the <a href="https://sc26.supercomputing.org/program/posters" target="_blank" rel="noopener">SC26 Poster Session</a>
     (Chicago, November 2026), from my time as a Student Researcher at the
-    <a href="https://idrt.tamu.edu/" target="_blank" rel="noopener"><strong>Institute for a Disaster Resilient Texas (IDRT), Texas A&amp;M University</strong></a>.
-    It will be on display on <strong>Tuesday, November 17, 2026</strong> (10:00 AM&ndash;5:00 PM CST, North Pre-Function)
+    <a href="https://idrt.tamu.edu/" target="_blank" rel="noopener">Institute for a Disaster Resilient Texas (IDRT), Texas A&amp;M University</a>.
+    It will be on display on Tuesday, November 17, 2026 (10:00 AM&ndash;5:00 PM CST, North Pre-Function)
     [<a href="https://sc26.conference-program.com/presentation/?id=rpost101&amp;sess=sess313" target="_blank" rel="noopener">Program</a>]
     [<a href="https://rayford295.github.io/drone-compression-hpc/" target="_blank" rel="noopener">Project Page</a>].
   </div>
@@ -904,9 +904,9 @@ redirect_from:
   <div class="news-date">Sep 2026</div>
   <div class="news-text">
     Honored to serve on the <strong>Program Committee</strong> of
-    <a href="https://geosearch-workshop.github.io/geosearch2026/" target="_blank" rel="noopener"><strong>GeoSearch 2026</strong></a>,
-    the <strong>5th ACM SIGSPATIAL International Workshop on Searching and Mining Large Collections of Geospatial Data</strong>,
-    held in conjunction with <strong>ACM SIGSPATIAL 2026</strong> on <strong>November 3, 2026</strong>.
+    <a href="https://geosearch-workshop.github.io/geosearch2026/" target="_blank" rel="noopener">GeoSearch 2026</a>,
+    the 5th ACM SIGSPATIAL International Workshop on Searching and Mining Large Collections of Geospatial Data,
+    held in conjunction with ACM SIGSPATIAL 2026 on November 3, 2026.
   </div>
 </div>
 
@@ -914,7 +914,7 @@ redirect_from:
   <div class="news-date">Aug 2026</div>
   <div class="news-text">
     Honored to be selected as a <strong>Communications Fellow</strong> for the
-    <a href="/assets/GeoSAT_Certificate_Yifan_Yang.pdf" target="_blank" rel="noopener"><strong>GeoSAT Student Fellowship Program</strong></a>
+    <a href="/assets/GeoSAT_Certificate_Yifan_Yang.pdf" target="_blank" rel="noopener">GeoSAT Student Fellowship Program</a>
     for the 2026–2027 academic year.
   </div>
 </div>
@@ -922,8 +922,8 @@ redirect_from:
 <div class="news-item">
   <div class="news-date">Aug 2026</div>
   <div class="news-text">
-    Honored to receive the <strong>2026 Geography Graduate Student Enhancement Scholarship</strong> from the <strong>Department of Geography, Texas A&amp;M University</strong>,
-    with <strong>$1,111</strong> in scholarship support. I am grateful to the department for supporting my graduate research and academic development.
+    Honored to receive the <strong>2026 Geography Graduate Student Enhancement Scholarship</strong> from the Department of Geography, Texas A&amp;M University,
+    with $1,111 in scholarship support. I am grateful to the department for supporting my graduate research and academic development.
   </div>
 </div>
 
@@ -931,7 +931,7 @@ redirect_from:
   <div class="news-date">Aug 2026</div>
   <div class="news-text">
     Thrilled to share that our paper <strong>“RAPID: A Reproducible Multi-Agent Pipeline for Interpretable Disaster Damage Assessment from Satellite and Street-View Imagery”</strong>
-    has been accepted as a <a href="https://sigspatial2026.sigspatial.org/application-accepted/" target="_blank" rel="noopener"><strong>full Applications Track paper</strong></a> at the <strong>34th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL 2026)</strong> after a highly competitive review process. Huge thanks to my collaborators, mentors, and the SIGSPATIAL reviewers.
+    has been accepted as a <a href="https://sigspatial2026.sigspatial.org/application-accepted/" target="_blank" rel="noopener">full Applications Track paper</a> at the 34th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL 2026) after a highly competitive review process. Huge thanks to my collaborators, mentors, and the SIGSPATIAL reviewers.
   </div>
 </div>
 
@@ -939,7 +939,7 @@ redirect_from:
   <div class="news-date">Aug 2026</div>
   <div class="news-text">
     Excited to share that our short paper <strong>“BEACON: Behavioral and Semantic Enrichment of AlphaEarth Embeddings through Tri-Modal Contrastive Learning”</strong>
-    has been accepted as a <a href="https://sigspatial2026.sigspatial.org/short-paper-accepted/" target="_blank" rel="noopener"><strong>short paper</strong></a> at <strong>ACM SIGSPATIAL 2026</strong>.
+    has been accepted as a <a href="https://sigspatial2026.sigspatial.org/short-paper-accepted/" target="_blank" rel="noopener">short paper</a> at ACM SIGSPATIAL 2026.
     Congratulations to Hao Tian and Heng Cai, and many thanks to the SIGSPATIAL reviewers.
   </div>
 </div>
@@ -948,7 +948,7 @@ redirect_from:
   <div class="news-date">Jul 2026</div>
   <div class="news-text">
     Honored to receive the <a href="https://cartogis.org/awards/students/" target="_blank" rel="noopener"><strong>2026 Cartography and Geographic Information Society (CaGIS) Doctoral Scholarship Award</strong></a>
-    with <strong>$1,000</strong> in scholarship support. I am grateful to the CaGIS Scholarship Committee for recognizing my
+    with $1,000 in scholarship support. I am grateful to the CaGIS Scholarship Committee for recognizing my
     academic achievements and research contributions to cartography and geographic information science.
   </div>
 </div>
@@ -957,23 +957,23 @@ redirect_from:
   <div class="news-date">Jul 2026</div>
   <div class="news-text">
     The <a href="https://cartogis.org/conferences/cagis2026/program/" target="_blank" rel="noopener">
-      <strong>CaGIS 2026 Conference program</strong>
+      CaGIS 2026 Conference program
     </a>
     lists our paper <strong>“RAPIDMap: Rapid multi-Agent Pipeline for Interpretable Disaster Mapping from Satellite and Street-view Imagery”</strong>
-    in <strong>Session 1B: GeoAI, Disaster Mapping, and Hydrography (Research)</strong>,
-    scheduled for <strong>Tuesday, September 8, 2026, 2:00 pm</strong> in <strong>Rooms 352/353</strong>.
+    in Session 1B: GeoAI, Disaster Mapping, and Hydrography (Research),
+    scheduled for Tuesday, September 8, 2026, 2:00 pm in Rooms 352/353.
   </div>
 </div>
 
 <div class="news-item">
   <div class="news-date">Jun 2026</div>
   <div class="news-text">
-    On <strong>June 24, 2026</strong>, I passed my <strong>preliminary examination</strong>.
+    On June 24, 2026, I passed my <strong>preliminary examination</strong>.
     The date made the milestone especially meaningful: it is both Lionel Messi's birthday and
     <a href="https://artsci.tamu.edu/geography/contact/profiles/heng-cai.html" target="_blank" rel="noopener">
-      <strong>Dr. Heng Cai</strong>
+      Dr. Heng Cai
     </a>'s birthday. In the most Ph.D. way possible, I advanced from Ph.D. student to, somehow,
-    still <strong>Ph.D. student</strong>.
+    still Ph.D. student.
   </div>
 </div>
 
@@ -984,21 +984,21 @@ redirect_from:
       <strong>2026 Symposium on Spatiotemporal Data Science</strong>
     </a>
     (August 7–8, 2026, Virginia Tech Academic Building One, Alexandria, VA): organizing the session
-    <strong>“Spatiotemporal AI for Urban and Environmental Intelligence: Sensing, Inference, and Human-Centered Applications,”</strong>
+    “Spatiotemporal AI for Urban and Environmental Intelligence: Sensing, Inference, and Human-Centered Applications,”
     and presenting an accepted onsite oral talk,
-    <strong>“Satellite-to-Street: Synthesizing Post-Disaster Views from Satellite Imagery via Generative Vision Models.”</strong>
+    “Satellite-to-Street: Synthesizing Post-Disaster Views from Satellite Imagery via Generative Vision Models.”
   </div>
 </div>
 
 <div class="news-item">
   <div class="news-date">May 2026</div>
   <div class="news-text">
-    The <strong>IGARSS 2026</strong> technical program scheduled our paper
+    The IGARSS 2026 technical program scheduled our paper
     <a href="https://2026.ieeeigarss.org/view_paper.php?PaperNum=2585&amp;SessionID=1704" target="_blank" rel="noopener">
       <strong>“Satellite-to-Street: Synthesizing Post-Disaster Views from Satellite Imagery via Generative Vision Models”</strong>
     </a>
-    as <strong>Paper TH3.R6.4</strong> in Session <strong>TH3.R6</strong>,
-    with presentation time <strong>Thursday, August 13, 2026, 14:30–14:45</strong>
+    as Paper TH3.R6.4 in Session TH3.R6,
+    with presentation time Thursday, August 13, 2026, 14:30–14:45
     in Washington, D.C.
   </div>
 </div>
@@ -1008,9 +1008,9 @@ redirect_from:
   <div class="news-text">
     Received the <strong>Selected Travel Award</strong> for attending
     <a href="https://i-guide.io/summer-school/summer-school-2026/" target="_blank" rel="noopener">
-      <strong>I-GUIDE Summer School 2026: Spatial AI &amp; Convergence Science</strong>
+      I-GUIDE Summer School 2026: Spatial AI &amp; Convergence Science
     </a>
-    at the <strong>University of Illinois, Urbana-Champaign</strong> (July 13–17, 2026),
+    at the University of Illinois, Urbana-Champaign (July 13–17, 2026),
     an NSF-supported summer school.
   </div>
 </div>
@@ -1018,14 +1018,14 @@ redirect_from:
 <div class="news-item">
   <div class="news-date">Apr 2026</div>
   <div class="news-text">
-    Received an <strong>IEEE GRSS Travel Grant</strong> to support my attendance and paper presentation at <strong>IGARSS 2026</strong> in Washington, D.C., with <strong>US $500</strong> in conference travel funding.
+    Received an <strong>IEEE GRSS Travel Grant</strong> to support my attendance and paper presentation at IGARSS 2026 in Washington, D.C., with US $500 in conference travel funding.
   </div>
 </div>
 
 <div class="news-item">
   <div class="news-date">Apr 2026</div>
   <div class="news-text">
-    Featured by <strong>Mosaic</strong> in the article 
+    Featured by Mosaic in the article 
     <a href="https://www.mosaic51.com/featured/how-texas-am-is-pioneering-damage-assessment-using-mosaic-imagery-from-hurricane-milton/" target="_blank" rel="noopener">
       <strong>“How Texas A&amp;M is Pioneering Damage Assessment Using Mosaic Imagery from Hurricane Milton”</strong>
     </a>, 
@@ -1037,7 +1037,7 @@ redirect_from:
   <div class="news-date">Mar 2026</div>
   <div class="news-text">
     Our paper <strong>“Satellite-to-Street: Synthesizing Post-Disaster Views from Satellite Imagery via Generative Vision Models”</strong> 
-    has been <strong>accepted</strong> for presentation at <strong>IGARSS 2026</strong>.
+    has been accepted for presentation at IGARSS 2026.
   </div>
 </div>
 
@@ -1045,8 +1045,8 @@ redirect_from:
   <div class="news-date">Mar 2026</div>
   <div class="news-text">
     Received the <strong>2026 AAG-IGIF Scholarship Award</strong> from the 
-    <strong>AAG International Geographic Information Fund (IGIF)</strong>, and was awarded 
-    <strong>2nd Place</strong> in the <strong>2026 AAG-GISSG Student Honors Paper Competition</strong>, 
+    AAG International Geographic Information Fund (IGIF), and was awarded 
+    <strong>2nd Place</strong> in the 2026 AAG-GISSG Student Honors Paper Competition, 
     recognizing contributions to AI for disaster assessment and spatial reasoning.
   </div>
 </div>
@@ -1055,7 +1055,7 @@ redirect_from:
      <div class="news-date">Mar 2026</div>
      <div class="news-text">
     Invited by <strong>Niantic Spatial</strong> to visit its San Francisco office for an 
-    academic exchange on <strong>multimodal AI, spatial reasoning, and disaster analytics</strong>,
+    academic exchange on multimodal AI, spatial reasoning, and disaster analytics,
     with discussions focused on bridging academic research and large-scale spatial systems in industry.
     <a href="/images/niantic.png" target="_blank" rel="noopener">[Invitation Letter]</a>
       </div>
