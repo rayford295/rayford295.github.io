@@ -18,20 +18,78 @@ layout: compress
         position: relative;
         isolation: isolate;
         min-height: 100svh;
-        color: #1a1a1a;
-        /* The grey layer takes most of the colour out of the drawing. */
+        color: #14283d;
         background:
-          linear-gradient(rgba(128, 128, 128, 0.8), rgba(128, 128, 128, 0.8)),
+          linear-gradient(180deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.18) 100%),
           url("/images/homepage-geoai-wallpaper-ai-reading.png") center / cover no-repeat fixed;
-        background-blend-mode: saturation, normal;
+      }
+
+      body.homepage-minimal::before {
+        position: fixed;
+        z-index: 0;
+        inset: -14%;
+        background:
+          radial-gradient(ellipse at 18% 72%, rgba(187, 222, 235, 0.22), transparent 35%);
+        content: "";
+        opacity: 0.72;
+        pointer-events: none;
+        transform: translate3d(-1%, 0.8%, 0) scale(1.02);
+        animation: homepage-aura-drift 18s ease-in-out infinite alternate;
+      }
+
+      .homepage-ribbons {
+        position: fixed;
+        z-index: 0;
+        inset: 0;
+        overflow: hidden;
+        pointer-events: none;
+      }
+
+      .homepage-ribbon {
+        position: absolute;
+        display: block;
+        height: 1rem;
+        border-radius: 999px;
+        opacity: 0.38;
+        filter: saturate(0.55);
+        will-change: transform;
+      }
+
+      .homepage-ribbon--blue {
+        bottom: 10vh;
+        left: -13rem;
+        width: min(58rem, 62vw);
+        background: linear-gradient(90deg, transparent, rgba(60, 118, 161, 0.68) 33%, rgba(109, 171, 197, 0.76) 57%, transparent);
+        transform: rotate(-17deg);
+        animation: homepage-ribbon-blue 12s ease-in-out infinite alternate;
+      }
+
+      .homepage-ribbon--gold {
+        top: 15vh;
+        right: -17rem;
+        width: min(49rem, 54vw);
+        height: 0.78rem;
+        background: linear-gradient(90deg, transparent, rgba(201, 159, 83, 0.68) 34%, rgba(232, 196, 125, 0.74) 57%, transparent);
+        transform: rotate(-31deg);
+        animation: homepage-ribbon-gold 15s ease-in-out infinite alternate;
+      }
+
+      .homepage-ribbon--cyan {
+        top: 23vh;
+        left: -19rem;
+        width: min(45rem, 52vw);
+        height: 0.7rem;
+        background: linear-gradient(90deg, transparent, rgba(111, 192, 208, 0.58) 38%, rgba(177, 224, 229, 0.68) 58%, transparent);
+        transform: rotate(21deg);
+        animation: homepage-ribbon-cyan 18s ease-in-out infinite alternate;
       }
 
       .homepage-minimal .masthead {
         position: absolute;
         z-index: 10;
         width: 100%;
-        border-bottom: 1px solid rgba(0, 0, 0, 0.14);
-        background: rgba(255, 255, 255, 0.64);
+        border-bottom: 1px solid rgba(38, 69, 99, 0.14);
+        background: rgba(255, 254, 250, 0.64);
         box-shadow: none;
         backdrop-filter: blur(12px);
       }
@@ -40,28 +98,28 @@ layout: compress
       .homepage-minimal .greedy-nav a,
       .homepage-minimal .masthead__menu-item a {
         background: transparent;
-        color: #1a1a1a;
+        color: #243b53;
       }
 
       .homepage-minimal .greedy-nav a:hover {
-        color: #a02c2c;
+        color: #0b6e8a;
       }
 
       .homepage-minimal .greedy-nav__toggle {
-        border-color: rgba(0, 0, 0, 0.25);
+        border-color: rgba(38, 69, 99, 0.25);
         background: rgba(255, 255, 255, 0.58);
-        color: #1a1a1a;
+        color: #243b53;
       }
 
       .homepage-minimal .hidden-links {
-        border: 1px solid rgba(0, 0, 0, 0.14);
-        background: rgba(255, 255, 255, 0.97);
-        box-shadow: 0 0.8rem 2.5rem rgba(0, 0, 0, 0.14);
+        border: 1px solid rgba(38, 69, 99, 0.14);
+        background: rgba(255, 254, 250, 0.97);
+        box-shadow: 0 0.8rem 2.5rem rgba(37, 56, 78, 0.14);
         backdrop-filter: blur(16px);
       }
 
       .homepage-minimal .hidden-links a {
-        color: #1a1a1a;
+        color: #243b53;
       }
 
       .homepage-minimal__main {
@@ -84,14 +142,14 @@ layout: compress
       }
 
       .homepage-minimal__time {
-        color: #1a1a1a;
+        color: #14283d;
         text-align: center;
       }
 
       .homepage-minimal__time-location,
       .homepage-minimal__time-date {
         margin: 0;
-        color: #6e6e6e;
+        color: #66707b;
         font-size: clamp(0.66rem, 1.2vw, 0.78rem);
         font-weight: 700;
         letter-spacing: 0.16em;
@@ -105,8 +163,8 @@ layout: compress
         height: 0.48rem;
         margin: 0 0.5rem 0.06rem 0;
         border-radius: 50%;
-        background: #7a1f1f;
-        box-shadow: 0 0 0 0.24rem rgba(122, 31, 31, 0.14);
+        background: #1b6682;
+        box-shadow: 0 0 0 0.24rem rgba(119, 182, 203, 0.14);
         content: "";
         animation: homepage-clock-pulse 2.4s ease-in-out infinite;
       }
@@ -114,21 +172,21 @@ layout: compress
       .homepage-minimal__time-value {
         display: block;
         margin: 0.3rem 0 0.28rem;
-        background: #1a1a1a;
+        background: #14283d;
         background-clip: text;
-        color: #1a1a1a;
+        color: #14283d;
         font-size: clamp(3.7rem, 9.8vw, 8.7rem);
         font-variant-numeric: tabular-nums;
         font-weight: 700;
         letter-spacing: -0.082em;
         line-height: 0.98;
-        text-shadow: 0 0.7rem 2.2rem rgba(0, 0, 0, 0.16);
+        text-shadow: 0 0.7rem 2.2rem rgba(86, 117, 142, 0.16);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
       }
 
       .homepage-minimal__time-date {
-        color: #6e6e6e;
+        color: #66707b;
         letter-spacing: 0.1em;
       }
 
@@ -138,12 +196,12 @@ layout: compress
         width: clamp(1.5rem, 4vw, 3.5rem);
         height: 1px;
         margin: 0 0.7rem 0.22rem;
-        background: linear-gradient(90deg, transparent, rgba(0, 0, 0, 0.35));
+        background: linear-gradient(90deg, transparent, rgba(72, 124, 150, 0.56));
         content: "";
       }
 
       .homepage-minimal__time-date::after {
-        background: linear-gradient(90deg, rgba(0, 0, 0, 0.35), transparent);
+        background: linear-gradient(90deg, rgba(202, 162, 91, 0.56), transparent);
       }
 
       .homepage-minimal__world-clocks {
@@ -162,7 +220,7 @@ layout: compress
       .homepage-minimal__world-clock-city {
         min-height: 1.5em;
         margin: 0 0 0.4rem;
-        color: #6e6e6e;
+        color: #66707b;
         font-size: clamp(0.56rem, 0.9vw, 0.67rem);
         font-weight: 700;
         letter-spacing: 0.075em;
@@ -175,10 +233,10 @@ layout: compress
         width: clamp(3.65rem, 5.2vw, 4.55rem);
         aspect-ratio: 1;
         margin: 0 auto;
-        border: 1px solid rgba(0, 0, 0, 0.48);
+        border: 1px solid rgba(35, 71, 98, 0.48);
         border-radius: 50%;
-        background: repeating-conic-gradient(from -2deg, rgba(0, 0, 0, 0.54) 0deg 1.2deg, transparent 1.2deg 6deg);
-        box-shadow: 0 0.45rem 1rem rgba(0, 0, 0, 0.12), inset 0 0 0 0.18rem rgba(255, 255, 255, 0.76);
+        background: repeating-conic-gradient(from -2deg, rgba(34, 73, 101, 0.54) 0deg 1.2deg, transparent 1.2deg 6deg);
+        box-shadow: 0 0.45rem 1rem rgba(43, 73, 99, 0.12), inset 0 0 0 0.18rem rgba(255, 255, 255, 0.76);
       }
 
       .homepage-minimal__world-clock-face::before {
@@ -197,7 +255,7 @@ layout: compress
         width: 0.34rem;
         height: 0.34rem;
         border-radius: 50%;
-        background: #1a1a1a;
+        background: #1e4f6d;
         box-shadow: 0 0 0 0.13rem rgba(255, 255, 255, 0.8);
         content: "";
         transform: translate(-50%, -50%);
@@ -215,25 +273,25 @@ layout: compress
       .homepage-minimal__world-clock-hand--hour {
         width: 0.16rem;
         height: 27%;
-        background: #1a1a1a;
+        background: #1c3f5a;
       }
 
       .homepage-minimal__world-clock-hand--minute {
         width: 0.12rem;
         height: 36%;
-        background: #1a1a1a;
+        background: #1c3f5a;
       }
 
       .homepage-minimal__world-clock-hand--second {
         width: 1px;
         height: 39%;
-        background: #7a1f1f;
+        background: #b08a45;
       }
 
       .homepage-minimal__world-clock-digital {
         display: block;
         margin-top: 0.42rem;
-        color: #6e6e6e;
+        color: #66707b;
         font-size: clamp(0.58rem, 0.95vw, 0.7rem);
         font-variant-numeric: tabular-nums;
         font-weight: 700;
@@ -246,10 +304,10 @@ layout: compress
         overflow: hidden;
         width: min(100%, 33rem);
         padding: clamp(1.5rem, 4vw, 2.35rem);
-        border: 1px solid rgba(0, 0, 0, 0.18);
+        border: 1px solid rgba(38, 69, 99, 0.18);
         border-radius: 1.1rem;
-        background: rgba(255, 255, 255, 0.88);
-        box-shadow: 0 1.2rem 4rem rgba(0, 0, 0, 0.14);
+        background: rgba(255, 255, 255, 0.9);
+        box-shadow: 0 1.2rem 4rem rgba(37, 56, 78, 0.14);
         text-align: center;
         backdrop-filter: blur(16px);
       }
@@ -261,7 +319,7 @@ layout: compress
         width: 7.5rem;
         height: 0.18rem;
         border-radius: 0 0 999px 999px;
-        background: #500000;
+        background: #b08a45;
         content: "";
         transform: translateX(-50%);
       }
@@ -272,7 +330,7 @@ layout: compress
         justify-content: center;
         gap: 0.42rem;
         margin: 0 0 0.85rem;
-        color: #6e6e6e;
+        color: #66707b;
         font-size: 0.69rem;
         font-weight: 700;
         letter-spacing: 0.1em;
@@ -285,7 +343,7 @@ layout: compress
         min-width: 7.6rem;
         height: 1.35em;
         overflow: hidden;
-        color: #7a1f1f;
+        color: #1b6682;
         letter-spacing: 0.05em;
         text-align: left;
       }
@@ -304,7 +362,7 @@ layout: compress
 
       .homepage-minimal__name {
         margin: 0;
-        color: #1a1a1a;
+        color: #14283d;
         font-size: clamp(1.55rem, 4.6vw, 2.45rem);
         font-weight: 700;
         letter-spacing: -0.05em;
@@ -319,12 +377,12 @@ layout: compress
         border: 3px solid rgba(255, 255, 255, 0.95);
         border-radius: 50%;
         object-fit: cover;
-        box-shadow: 0 0.5rem 1.6rem rgba(0, 0, 0, 0.18), 0 0 0 1px rgba(0, 0, 0, 0.16);
+        box-shadow: 0 0.5rem 1.6rem rgba(37, 56, 78, 0.18), 0 0 0 1px rgba(38, 69, 99, 0.16);
       }
 
       .homepage-minimal__role {
         margin: 0.45rem 0 0;
-        color: #7a1f1f;
+        color: #1b6682;
         font-size: 0.9rem;
         font-weight: 600;
         letter-spacing: 0.01em;
@@ -337,7 +395,7 @@ layout: compress
       .homepage-minimal__research {
         max-width: 26rem;
         margin: 0.75rem auto 0;
-        color: #1a1a1a;
+        color: #14283d;
         font-size: clamp(0.98rem, 2.1vw, 1.08rem);
         font-weight: 500;
         line-height: 1.5;
@@ -345,7 +403,7 @@ layout: compress
 
       .homepage-minimal__tagline {
         margin: 0.55rem auto 0;
-        color: #6e6e6e;
+        color: #66707b;
         font-size: 0.86rem;
         font-style: italic;
         font-weight: 400;
@@ -369,15 +427,15 @@ layout: compress
       }
 
       .homepage-minimal__links a.is-primary {
-        border-color: #500000;
-        background: #500000;
+        border-color: #1d4563;
+        background: #1d4563;
         color: #fff;
       }
 
       .homepage-minimal__links a.is-primary:hover,
       .homepage-minimal__links a.is-primary:focus-visible {
-        border-color: #6d1212;
-        background: #6d1212;
+        border-color: #123e5a;
+        background: #123e5a;
         color: #fff;
       }
 
@@ -411,10 +469,10 @@ layout: compress
         min-width: 0;
         padding: 0.58rem 0.7rem;
         white-space: nowrap;
-        border: 1px solid rgba(0, 0, 0, 0.24);
+        border: 1px solid rgba(38, 69, 99, 0.24);
         border-radius: 999px;
         background: rgba(255, 255, 255, 0.68);
-        color: #1a1a1a;
+        color: #1d4563;
         font-size: 0.9rem;
         font-weight: 600;
         text-decoration: none;
@@ -431,14 +489,14 @@ layout: compress
       .homepage-minimal__updated-btn:hover,
       .homepage-minimal__updated-btn:focus-visible {
         transform: translateY(-1px);
-        border-color: rgba(122, 31, 31, 0.5);
-        background: #faf6f5;
-        color: #500000;
+        border-color: rgba(18, 117, 145, 0.6);
+        background: rgba(222, 244, 246, 0.85);
+        color: #123e5a;
       }
 
       .homepage-minimal__updated {
         margin: 1.1rem 0 0;
-        color: #767676;
+        color: #6f7a85;
         font-size: 0.72rem;
         letter-spacing: 0.06em;
         text-align: center;
@@ -455,7 +513,7 @@ layout: compress
         gap: 0.5rem;
         width: min(calc(100% - 2rem), 42rem);
         margin: 0;
-        color: #6e6e6e;
+        color: #66707b;
         font-size: clamp(0.68rem, 1.25vw, 0.78rem);
         letter-spacing: 0.025em;
         line-height: 1.45;
@@ -464,23 +522,48 @@ layout: compress
       }
 
       .homepage-minimal__contact-label {
-        color: #7a1f1f;
+        color: #1b6682;
         font-weight: 700;
       }
 
       .homepage-minimal__contact a {
         color: inherit;
-        text-decoration-color: rgba(122, 31, 31, 0.35);
+        text-decoration-color: rgba(46, 96, 123, 0.35);
         text-underline-offset: 0.14em;
       }
 
       .homepage-minimal__contact a:hover,
       .homepage-minimal__contact a:focus-visible {
-        color: #a02c2c;
+        color: #0b6e8a;
       }
 
       .homepage-minimal__contact-divider {
-        color: #a8a8a8;
+        color: #b59a65;
+      }
+
+      @keyframes homepage-aura-drift {
+        from {
+          transform: translate3d(-1%, 0.8%, 0) scale(1.02);
+        }
+
+        to {
+          transform: translate3d(1.4%, -1%, 0) scale(1.06);
+        }
+      }
+
+      @keyframes homepage-ribbon-blue {
+        from { transform: rotate(-17deg) translate3d(-1.2rem, 0, 0); }
+        to { transform: rotate(-15deg) translate3d(4.8rem, -1.4rem, 0); }
+      }
+
+      @keyframes homepage-ribbon-gold {
+        from { transform: rotate(-31deg) translate3d(0, 0, 0); }
+        to { transform: rotate(-28deg) translate3d(-4.2rem, 1.4rem, 0); }
+      }
+
+      @keyframes homepage-ribbon-cyan {
+        from { transform: rotate(21deg) translate3d(0, 0, 0); }
+        to { transform: rotate(18deg) translate3d(3.6rem, 1.2rem, 0); }
       }
 
       @keyframes homepage-title-cycle {
@@ -491,14 +574,20 @@ layout: compress
       }
 
       @keyframes homepage-clock-pulse {
-        0%, 100% { box-shadow: 0 0 0 0.24rem rgba(122, 31, 31, 0.14); }
-        50% { box-shadow: 0 0 0 0.42rem rgba(122, 31, 31, 0.05); }
+        0%, 100% { box-shadow: 0 0 0 0.24rem rgba(119, 182, 203, 0.14); }
+        50% { box-shadow: 0 0 0 0.42rem rgba(119, 182, 203, 0.05); }
       }
 
       @media (prefers-reduced-motion: reduce) {
+        body.homepage-minimal::before,
+        .homepage-ribbon,
         .homepage-minimal__title-cycle-words,
         .homepage-minimal__time-location::before {
           animation: none;
+        }
+
+        body.homepage-minimal::before {
+          transform: none;
         }
       }
 
@@ -552,11 +641,17 @@ layout: compress
 
       /* The homepage has a light design only. _dark-mode.scss would turn
          these pale on the white drawing, so hold them dark in both themes. */
-      [data-theme="dark"] .homepage-minimal .homepage-minimal__name,
+      [data-theme="dark"] .homepage-minimal .homepage-minimal__name {
+        color: #14283d;
+      }
+
       [data-theme="dark"] .homepage-minimal .greedy-nav .visible-links a,
-      [data-theme="dark"] .homepage-minimal .greedy-nav .hidden-links a,
+      [data-theme="dark"] .homepage-minimal .greedy-nav .hidden-links a {
+        color: #243b53;
+      }
+
       [data-theme="dark"] .homepage-minimal .homepage-minimal__links a:not(.is-primary) {
-        color: #1a1a1a;
+        color: #1d4563;
       }
 
       [data-theme="dark"] .homepage-minimal .homepage-minimal__links a.is-primary {
@@ -575,6 +670,11 @@ layout: compress
 
   <body class="homepage-minimal">
     {% include browser-upgrade.html %}
+    <div class="homepage-ribbons" aria-hidden="true">
+      <span class="homepage-ribbon homepage-ribbon--blue"></span>
+      <span class="homepage-ribbon homepage-ribbon--gold"></span>
+      <span class="homepage-ribbon homepage-ribbon--cyan"></span>
+    </div>
     {% include masthead.html %}
 
     <main class="homepage-minimal__main" aria-labelledby="homepage-title">
@@ -760,9 +860,9 @@ layout: compress
   #hp-world { position: absolute; left: 50%; top: 50%; z-index: -1; pointer-events: none; transform: translate(-50%, -50%); }
   .homepage-minimal__world-clock { cursor: default; transition: transform .3s cubic-bezier(.2,.8,.2,1); }
   .homepage-minimal__world-clock.is-on { transform: translateY(-4px) scale(1.06); }
-  .homepage-minimal__world-clock.is-on .homepage-minimal__world-clock-city { color: #7a1f1f; }
+  .homepage-minimal__world-clock.is-on .homepage-minimal__world-clock-city { color: #9a6a1f; }
   .homepage-minimal__panel { transition: transform .4s cubic-bezier(.2,.8,.2,1), box-shadow .4s; }
-  .homepage-minimal__panel:hover { transform: translateY(-3px); box-shadow: 0 30px 70px -28px rgba(0, 0, 0, .3); }
+  .homepage-minimal__panel:hover { transform: translateY(-3px); box-shadow: 0 30px 70px -28px rgba(20, 40, 61, .35); }
 </style>
 <script>
 (function () {
@@ -788,6 +888,7 @@ layout: compress
     var hrs = now.getUTCHours() + now.getUTCMinutes() / 60;
     return [dec, (12 - hrs) * 15 * Math.PI / 180];
   }
+  function dark() { return false; } // light design only
   function arc(a, b, p) {
     var A = P(a), B = P(b), mx = (A[0] + B[0]) / 2, my = Math.min(A[1], B[1]) - Math.abs(B[0] - A[0]) * .22;
     ctx.beginPath(); ctx.moveTo(A[0], A[1]);
@@ -797,23 +898,23 @@ layout: compress
   }
   function frame(now) {
     ctx.clearRect(0, 0, W, H);
-    var sd = sun(new Date()), dec = sd[0], ls = sd[1], r = Math.max(1, s * 0.9);
+    var sd = sun(new Date()), dec = sd[0], ls = sd[1], dk = dark(), r = Math.max(1, s * 0.9);
     for (var i = 0; i < land.length; i++) {
       var lo = land[i][0] * Math.PI / 180, la = land[i][1] * Math.PI / 180;
       var cz = Math.sin(la) * Math.sin(dec) + Math.cos(la) * Math.cos(dec) * Math.cos(lo - ls), q = P(land[i]);
-      ctx.fillStyle = cz > 0 ? 'rgba(122,31,31,' + (.14 + cz * .2) + ')' : 'rgba(0,0,0,.18)';
+      ctx.fillStyle = cz > 0 ? (dk ? 'rgba(201,159,83,' + (.25 + cz * .35) + ')' : 'rgba(27,102,130,' + (.16 + cz * .22) + ')') : (dk ? 'rgba(120,150,180,.18)' : 'rgba(20,40,61,.2)');
       ctx.fillRect(q[0] - r / 2, q[1] - r / 2, r, r);
     }
     var el = clocks[active], ll = el && CITY[el.querySelector('.homepage-minimal__world-clock-city').textContent.trim()];
     var ph = ((now - t0) % 3200) / 3200;
     if (ll) {
-      ctx.strokeStyle = 'rgba(122,31,31,.85)'; ctx.lineWidth = 1.6; ctx.setLineDash([4, 4]);
+      ctx.strokeStyle = 'rgba(201,159,83,.85)'; ctx.lineWidth = 1.6; ctx.setLineDash([4, 4]);
       if (ll !== HOME) arc(HOME, ll, reduce ? 1 : ph * 1.6);
       ctx.setLineDash([]);
-      var c = P(ll); ctx.fillStyle = '#7a1f1f'; ctx.beginPath(); ctx.arc(c[0], c[1], 3.6, 0, 7); ctx.fill();
-      for (var k = 0; k < 2; k++) { var p = (ph + k * .5) % 1; ctx.strokeStyle = 'rgba(122,31,31,' + (1 - p) * .8 + ')'; ctx.lineWidth = 1.3; ctx.beginPath(); ctx.arc(c[0], c[1], 4 + p * 22, 0, 7); ctx.stroke(); }
+      var c = P(ll); ctx.fillStyle = '#c99f53'; ctx.beginPath(); ctx.arc(c[0], c[1], 3.6, 0, 7); ctx.fill();
+      for (var k = 0; k < 2; k++) { var p = (ph + k * .5) % 1; ctx.strokeStyle = 'rgba(201,159,83,' + (1 - p) * .8 + ')'; ctx.lineWidth = 1.3; ctx.beginPath(); ctx.arc(c[0], c[1], 4 + p * 22, 0, 7); ctx.stroke(); }
     }
-    var h = P(HOME); ctx.fillStyle = '#500000'; ctx.beginPath(); ctx.arc(h[0], h[1], 3.2, 0, 7); ctx.fill();
+    var h = P(HOME); ctx.fillStyle = dk ? '#78b8cd' : '#1b6682'; ctx.beginPath(); ctx.arc(h[0], h[1], 3.2, 0, 7); ctx.fill();
     if (!reduce) raf = requestAnimationFrame(frame);
   }
   function setActive(i) { active = i; t0 = performance.now(); clocks.forEach(function (c, j) { c.classList.toggle('is-on', j === i); }); if (reduce) frame(0); }
