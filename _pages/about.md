@@ -195,6 +195,19 @@ redirect_from:
       margin-bottom: 0;
     }
 
+    /* Bold is for the event and the site owner's name only; links stay regular. */
+    #presentation .presentation-items strong {
+      font-weight: 600;
+    }
+    #presentation .presentation-items a {
+      font-weight: 400;
+    }
+    #presentation .presentation-items > li > a:not(:hover):not(:focus-visible) {
+      color: #6b6b6b;
+    }
+    html[data-theme="dark"] #presentation .presentation-items > li > a:not(:hover):not(:focus-visible) {
+      color: #a3a3a3;
+    }
     #presentation .presentation-subitems {
       list-style: square;
       margin: 0.35rem 0 0;
@@ -1687,7 +1700,7 @@ redirect_from:
           <ul class="presentation-subitems">
             <li>
               <em>Conference Presentation</em> —
-              <strong>Lei Zou, Bing Zhou, and Yifan Yang</strong>:
+              Lei Zou, Bing Zhou, and <strong>Yifan Yang</strong>:
               Responsible GeoAI: Thoughtful Integration of GIScience and AI in the Real World
               (<a href="{{ '/assets/Responsible-GeoAI-Ghent-2026.pdf' | relative_url }}" target="_blank" rel="noopener">📄 PDF</a>).
             </li>
@@ -1713,7 +1726,7 @@ redirect_from:
           <ul class="presentation-subitems">
             <li>
               <em>Leveraging AI, LLMs, and Geospatial Technologies for Rapid and Explainable Post-Disaster Damage Intelligence</em> —
-              <strong>Yifan Yang, Lei Zou, and Wendy Jepson</strong>:
+              <strong>Yifan Yang</strong>, Lei Zou, and Wendy Jepson:
               Satellite-to-Street: Synthesizing Post-Disaster Views from Satellite Imagery via Generative Vision Models
               (<a href="https://2026.ieeeigarss.org/view_paper.php?PaperNum=2585&amp;SessionID=1704" target="_blank" rel="noopener">Paper TH3.R6.4</a>).
             </li>
@@ -1726,7 +1739,7 @@ redirect_from:
           <ul class="presentation-subitems">
             <li>
               <em>Session 1B: GeoAI, Disaster Mapping, and Hydrography (Research)</em> —
-              <strong>Yifan Yang and Lei Zou</strong>:
+              <strong>Yifan Yang</strong> and Lei Zou:
               RAPIDMap: Rapid multi-Agent Pipeline for Interpretable Disaster Mapping from Satellite and Street-view Imagery.
               Tuesday, September 8, 2026, 2:00 pm, Rooms 352/353.
             </li>
@@ -1738,7 +1751,7 @@ redirect_from:
           <ul class="presentation-subitems">
             <li>
               <em>Invited Webinar Talk</em> —
-              <strong>Yifan Yang, Kristina Fillman, Nowshin Nawar, Ravi Thapaliya, and Fangzheng Lyu</strong>:
+              <strong>Yifan Yang</strong>, Kristina Fillman, Nowshin Nawar, Ravi Thapaliya, and Fangzheng Lyu:
               Detecting and Correcting Spatial Bias in VGI Using Remote Sensing
               (<a href="https://github.com/rayford295/vgi-spatial-bias" target="_blank" rel="noopener">GitHub</a>).
               Wednesday, September 23, 2026, 11:00 am CT.
@@ -1751,7 +1764,7 @@ redirect_from:
           <ul class="presentation-subitems">
             <li>
               <em>Oral Presentation, Data Science and Statistical Learning Session</em> —
-              <strong>Yifan Yang, Lei Zou, Ting Chen, Christian Brannstrom, Xiaowei Chen, Randy Harsuko, Nori Nakata, Michael Gross, Jolante van Wijk, and Saeed Montazeri</strong>:
+              <strong>Yifan Yang</strong>, Lei Zou, Ting Chen, Christian Brannstrom, Xiaowei Chen, Randy Harsuko, Nori Nakata, Michael Gross, Jolante van Wijk, and Saeed Montazeri:
               GATES: A Geothermal Acceptance Tracking and Evaluation System Using Multi-Source Social Sensing
               (<a href="{{ '/assets/GATES-TAMU-Conference-on-Energy-2026.pdf' | relative_url }}" target="_blank" rel="noopener">📄 PDF</a>).
               Friday, September 25, 2026, 10:15 am, MSC 2502.
@@ -1772,7 +1785,7 @@ redirect_from:
             </li>
             <li>
               <em>Applications Track, Application 2: Disaster &amp; Flood</em> —
-              <strong>Yang, Yifan, Wenjing Gong, Kaili Zhang, Lei Zou, Zhengzhong Tu, Hao Li, Zongrong Li, and Xinyue Ye</strong>:
+              <strong>Yang, Yifan</strong>, Wenjing Gong, Kaili Zhang, Lei Zou, Zhengzhong Tu, Hao Li, Zongrong Li, and Xinyue Ye:
               <a href="https://doi.org/10.1145/3841645.3843346" target="_blank" rel="noopener">RAPID: A Reproducible Multi-Agent Pipeline for Interpretable Disaster Damage Assessment from Satellite and Street-View Imagery</a>.
               Wednesday, November 4, 2026, 4:00–5:30 pm.
             </li>
@@ -1785,7 +1798,7 @@ redirect_from:
           <ul class="presentation-subitems">
             <li>
               <em>Research Poster, Posters Display</em> —
-              <strong>Jooho Kim, Yifan Yang, Anish Shakya, and Jacob Kelly</strong>:
+              Jooho Kim, <strong>Yifan Yang</strong>, Anish Shakya, and Jacob Kelly:
               Optimizing HPC Performance for CDC-Based Storage and Reconstruction of High-Resolution Imagery
               (<a href="https://rayford295.github.io/drone-compression-hpc/" target="_blank" rel="noopener">Project Page</a>).
               Tuesday, November 17, 2026, 10:00 am–5:00 pm, North Pre-Function, McCormick Place.
@@ -1835,7 +1848,7 @@ redirect_from:
           <ul class="presentation-subitems">
             <li>
               <em>Oral Presentation</em> —
-              <strong>Yifan Yang, Wenjing Gong, and Kaili Zhang</strong>:
+              <strong>Yifan Yang</strong>, Wenjing Gong, and Kaili Zhang:
               DisasterVLP: Perceiving Multidimensional Disaster Damages from Street-View Images Using Visual-Language Models.
             </li>
           </ul>
@@ -1846,7 +1859,7 @@ redirect_from:
           <ul class="presentation-subitems">
             <li>
               <em>GeoAnalytics for Sustainable and Livable Cities</em>, ICC pre-conference symposium, Vancouver, Canada, August 17, 2025 —
-              <strong>Yifan Yang and Lei Zou</strong>: DisasterVLP: A Vision-Language Pretrained Framework for Multidimensional Disaster Damage Assessment Using Street-View Images
+              <strong>Yifan Yang</strong> and Lei Zou: DisasterVLP: A Vision-Language Pretrained Framework for Multidimensional Disaster Damage Assessment Using Street-View Images
               (<a href="https://asiacarto.org/ica2025/" target="_blank" rel="noopener">Symposium Page</a>).
             </li>
             <li>
