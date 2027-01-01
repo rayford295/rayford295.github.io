@@ -122,7 +122,7 @@ redirect_from:
 
     .experience-organization a:hover,
     .experience-organization a:focus-visible {
-      text-decoration: underline;
+      color: #c8201b;
     }
 
     [data-theme="dark"] .experience-timeline::before {
@@ -699,7 +699,7 @@ redirect_from:
 <style>
   .ri-list { margin: 0 0 26px; padding-left: 1.4em; }
   .ri-list li { margin-bottom: 10px; line-height: 1.65; }
-  .ri-list strong { color: inherit; text-decoration-color: #c8201b !important; font-style: italic; text-decoration: underline; text-underline-offset: 3px; }
+  .ri-list strong { color: inherit; font-style: italic; }
 </style>
 <ul class="ri-list">
   <li>
@@ -2426,7 +2426,7 @@ redirect_from:
   <style>
     #media-coverage .experience-role a { color: inherit; text-decoration: none !important; border-bottom: 0; }
     #media-coverage .experience-role a:hover,
-    #media-coverage .experience-role a:focus-visible { color: #c8201b; text-decoration: underline !important; }
+    #media-coverage .experience-role a:focus-visible { color: #c8201b; }
     html[data-theme="dark"] #media-coverage .experience-role a:hover { color: #ff8a80; }
   </style>
 </section>

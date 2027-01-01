@@ -3,7 +3,7 @@
    Black, white and red for the inner pages. Light mode only; dark mode keeps
    _dark-mode.scss. The homepage styles itself in _layouts/homepage.html with
    the same values, so it is excluded.
-   Links are black with a red underline. Red text is kept for awards and a
+   Links are semibold black without underlines, red on hover. Red text is kept for awards and a
    few labels, so that those stand out.
    ========================================================================== */
 
@@ -57,20 +57,16 @@ html:not([data-theme="dark"]) body:not(.homepage-minimal) {
     }
   }
 
-  /* Links: black with a red underline, red on hover.
+  /* Links: semibold black, no underline, red on hover.
      Publication buttons keep their own colours. */
   .page__content a:not(.paper-link):not(.publication-filter):not(.paper-venue-url) {
     color: $ink;
-    text-decoration: underline;
-    text-decoration-color: $ink-red;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 0.18em;
-    transition: color 0.15s ease, text-decoration-color 0.15s ease;
+    font-weight: 600;
+    transition: color 0.15s ease;
 
     &:hover,
     &:focus-visible {
       color: $ink-red;
-      text-decoration-color: currentColor;
     }
   }
 
@@ -202,8 +198,7 @@ html:not([data-theme="dark"]) body:not(.homepage-minimal) {
 
     &:hover,
     &:focus-visible {
-      text-decoration: underline !important;
-      text-underline-offset: 0.18em;
+      color: #c8201b;
     }
   }
 }
