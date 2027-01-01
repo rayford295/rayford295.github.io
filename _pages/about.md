@@ -1440,8 +1440,7 @@ redirect_from:
 <style>
   .paper-box-text a.doi-inline,
   .paper-box-text a.doi-inline:hover { color: inherit; text-decoration: none; }
-  .paper-box-text .paper-honor { color: #8f6a26; font-weight: 600; }
-  html[data-theme="dark"] .paper-box-text .paper-honor { color: #d3a557; }
+  .paper-box-text .paper-honor { color: #e0201b; font-weight: 600; }
 </style>
 <div class="paper-box" data-publication-year="2026" data-stage="phd">
   <div class="paper-box-image">
