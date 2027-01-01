@@ -21,9 +21,9 @@
 
   /* Links */
   a {
-    color: #7eb8f7;
-    &:visited { color: #a78bfa; }
-    &:hover   { color: #a8d4ff; }
+    color: #e5a6a6;
+    &:visited { color: #cf9a9a; }
+    &:hover   { color: #f0c9c9; }
   }
 
   /* Masthead / Nav */
@@ -62,7 +62,8 @@
   .author__name  { color: #f0f4f8; }
   .author__bio   { color: #8b95a1; }
   .author__urls  { border-top-color: #2a2d3a; }
-  .author__urls a { color: #7eb8f7; }
+  .author__urls a { color: #e5a6a6; }
+  .author__urls.social-icons i { color: #8b95a1; }
 
   /* Page content */
   .page__content {
@@ -114,17 +115,17 @@
   /* News items */
   .news-item {
     background: #1e2130;
-    border-left-color: #4a9eff;
+    border-left-color: #e5a6a6;
     box-shadow: 0 3px 8px rgba(0,0,0,0.3);
   }
-  .news-date { color: #4a9eff; }
+  .news-date { color: #e5a6a6; }
   .news-text  { color: #dde1e7; }
 
   /* Footer */
   .page__footer {
     background: #15181f;
     color: #8b95a1;
-    a { color: #7eb8f7; }
+    a { color: #e5a6a6; }
   }
   .page__footer-copyright { color: #8b95a1; }
 

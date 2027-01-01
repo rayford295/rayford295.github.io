@@ -110,7 +110,7 @@ redirect_from:
 
     .experience-organization {
       margin: 0.15rem 0 0;
-      color: #1684dc;
+      color: #7a1f1f;
       font-size: 0.96em;
       font-weight: 600;
     }
@@ -274,7 +274,7 @@ redirect_from:
 
     #presentation .conference-logo-link:hover .conference-logo-frame,
     #presentation .conference-logo-link:focus .conference-logo-frame {
-      border-color: #91a8c0;
+      border-color: #b5aeac;
       transform: translateY(-2px);
     }
 
@@ -339,7 +339,7 @@ redirect_from:
 
     #professional-societies .society-logo-link:hover .society-logo-frame,
     #professional-societies .society-logo-link:focus .society-logo-frame {
-      border-color: #91a8c0;
+      border-color: #b5aeac;
       transform: translateY(-2px);
     }
 
@@ -371,8 +371,8 @@ redirect_from:
     }
 
     .industry-card {
-      background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
-      border: 1px solid #dbe7f3;
+      background: linear-gradient(180deg, #ffffff 0%, #fdfbfb 100%);
+      border: 1px solid #e6dad8;
       border-radius: 14px;
       padding: 16px 18px;
       box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
@@ -384,8 +384,8 @@ redirect_from:
       font-weight: 700;
       letter-spacing: 0.04em;
       text-transform: uppercase;
-      color: #1d4ed8;
-      background: #e0edff;
+      color: #7a1f1f;
+      background: #f5eceb;
       border-radius: 999px;
       padding: 4px 10px;
       margin-bottom: 10px;
@@ -418,7 +418,7 @@ redirect_from:
       text-decoration: none;
       font-size: 0.86em;
       font-weight: 600;
-      color: #0f3d91;
+      color: #500000;
       background: #ffffff;
       border: 1px solid #cbd5e1;
       border-radius: 999px;
@@ -427,9 +427,9 @@ redirect_from:
     }
 
     .industry-links a:hover {
-      background: #eff6ff;
-      border-color: #93c5fd;
-      color: #1d4ed8;
+      background: #faf6f5;
+      border-color: #cfa9a6;
+      color: #7a1f1f;
     }
 
     .writing-grid {
@@ -440,7 +440,7 @@ redirect_from:
     }
 
     .writing-card {
-      background: linear-gradient(180deg, #ffffff 0%, #fcfcff 100%);
+      background: linear-gradient(180deg, #ffffff 0%, #fdfbfb 100%);
       border: 1px solid #e5e7eb;
       border-radius: 14px;
       padding: 18px 20px;
@@ -448,8 +448,8 @@ redirect_from:
     }
 
     .writing-card-featured {
-      border-color: #d8dffe;
-      background: linear-gradient(180deg, #ffffff 0%, #f7f9ff 100%);
+      border-color: #e6dad8;
+      background: linear-gradient(180deg, #ffffff 0%, #fdfbfb 100%);
     }
 
     .writing-kicker {
@@ -458,8 +458,8 @@ redirect_from:
       font-weight: 700;
       letter-spacing: 0.04em;
       text-transform: uppercase;
-      color: #4338ca;
-      background: #eef2ff;
+      color: #7a1f1f;
+      background: #f5eceb;
       border-radius: 999px;
       padding: 4px 10px;
       margin-bottom: 10px;
@@ -498,18 +498,18 @@ redirect_from:
       text-decoration: none;
       font-size: 0.86em;
       font-weight: 600;
-      color: #312e81;
+      color: #500000;
       background: #ffffff;
-      border: 1px solid #c7d2fe;
+      border: 1px solid #e6dad8;
       border-radius: 999px;
       padding: 6px 11px;
       transition: all 0.18s ease;
     }
 
     .writing-links a:hover {
-      background: #eef2ff;
-      border-color: #a5b4fc;
-      color: #4338ca;
+      background: #f5eceb;
+      border-color: #cfa9a6;
+      color: #7a1f1f;
     }
 
     /* Keep the visitor-map fallback inline so stale cached CSS still renders it. */
@@ -593,13 +593,13 @@ redirect_from:
       width: 116px;
       max-width: 34%;
       height: auto;
-      fill: #dbeafe;
-      stroke: #3b82f6;
+      fill: #ecdcda;
+      stroke: #7a1f1f;
       stroke-width: 3;
     }
 
     .visitor-map-fallback__map circle {
-      fill: #ef4444;
+      fill: #500000;
       stroke: #ffffff;
       stroke-width: 2;
     }
@@ -633,14 +633,14 @@ redirect_from:
 </head>
 
 <section id="about-me">
-  <div class="job-market" style="border: 1px solid rgba(38,69,99,0.14); border-radius: 10px; background: #ffffff; box-shadow: 0 0.4rem 1.2rem rgba(37,56,78,0.08); padding: 14px 18px; margin: 0 0 1.4em; line-height: 1.6; color: #2a3d50;">
-    <strong style="color: #1b6682; font-size: 1.05em;">Open to opportunities · Fall 2027</strong><br>
+  <div class="job-market" style="border: 1px solid rgba(0,0,0,0.12); border-radius: 10px; background: #ffffff; box-shadow: 0 0.4rem 1.2rem rgba(0,0,0,0.06); padding: 14px 18px; margin: 0 0 1.4em; line-height: 1.6; color: #333333;">
+    <strong style="color: #7a1f1f; font-size: 1.05em;">Open to opportunities · Fall 2027</strong><br>
     I am seeking <strong>postdoctoral fellowships</strong> and <strong>industry R&amp;D roles</strong> in AI for Science, multimodal AI, and agentic systems, starting Fall 2027.
     My expertise spans multi-agent systems, vision-language models, and high-performance computing.
     Please feel free to reach out at <a href="mailto:yyf990925@gmail.com">yyf990925@gmail.com</a>.
   </div>
 
-  <h2>🗨 About Me</h2>
+  <h2>About Me</h2>
 
   <div>
 <p>
@@ -699,8 +699,8 @@ redirect_from:
 <style>
   .ri-list { margin: 0 0 26px; padding-left: 1.4em; }
   .ri-list li { margin-bottom: 10px; line-height: 1.65; }
-  .ri-list strong { color: #005fa3; font-style: italic; text-decoration: underline; text-underline-offset: 3px; }
-  html[data-theme="dark"] .ri-list strong { color: #7cb8e8; }
+  .ri-list strong { color: #7a1f1f; font-style: italic; text-decoration: underline; text-underline-offset: 3px; }
+  html[data-theme="dark"] .ri-list strong { color: #e5a6a6; }
 </style>
 <ul class="ri-list">
   <li>
@@ -735,28 +735,28 @@ redirect_from:
 <p style="margin-bottom: 10px;"><strong>Keywords:</strong></p>
 <div style="display:flex; flex-wrap:wrap; gap:10px; margin-bottom:10px;">
   <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:ai4science" target="_blank" rel="noopener" style="text-decoration:none;" title="Google Scholar label">
-    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#eef4fb; color:#005fa3; border:1px solid #cfe0f1; font-size:0.92em; font-weight:500;">AI for Science</span>
+    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#faf6f5; color:#7a1f1f; border:1px solid #e6dad8; font-size:0.92em; font-weight:500;">AI for Science</span>
   </a>
   <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:generative_ai" target="_blank" rel="noopener" style="text-decoration:none;" title="Google Scholar label">
-    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#eef4fb; color:#005fa3; border:1px solid #cfe0f1; font-size:0.92em; font-weight:500;">Generative AI</span>
+    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#faf6f5; color:#7a1f1f; border:1px solid #e6dad8; font-size:0.92em; font-weight:500;">Generative AI</span>
   </a>
   <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:agentic_ai" target="_blank" rel="noopener" style="text-decoration:none;" title="Google Scholar label">
-    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#eef4fb; color:#005fa3; border:1px solid #cfe0f1; font-size:0.92em; font-weight:500;">Agentic AI</span>
+    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#faf6f5; color:#7a1f1f; border:1px solid #e6dad8; font-size:0.92em; font-weight:500;">Agentic AI</span>
   </a>
   <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:multimodal_learning" target="_blank" rel="noopener" style="text-decoration:none;" title="Google Scholar label">
-    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#eef4fb; color:#005fa3; border:1px solid #cfe0f1; font-size:0.92em; font-weight:500;">Multimodal Learning</span>
+    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#faf6f5; color:#7a1f1f; border:1px solid #e6dad8; font-size:0.92em; font-weight:500;">Multimodal Learning</span>
   </a>
   <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:responsible_ai" target="_blank" rel="noopener" style="text-decoration:none;" title="Google Scholar label">
-    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#eef4fb; color:#005fa3; border:1px solid #cfe0f1; font-size:0.92em; font-weight:500;">Responsible AI</span>
+    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#faf6f5; color:#7a1f1f; border:1px solid #e6dad8; font-size:0.92em; font-weight:500;">Responsible AI</span>
   </a>
   <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:disaster_resilience" target="_blank" rel="noopener" style="text-decoration:none;" title="Google Scholar label">
-    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#eef4fb; color:#005fa3; border:1px solid #cfe0f1; font-size:0.92em; font-weight:500;">Disaster Resilience</span>
+    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#faf6f5; color:#7a1f1f; border:1px solid #e6dad8; font-size:0.92em; font-weight:500;">Disaster Resilience</span>
   </a>
   <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:geoai" target="_blank" rel="noopener" style="text-decoration:none;" title="Google Scholar label">
-    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#eef4fb; color:#005fa3; border:1px solid #cfe0f1; font-size:0.92em; font-weight:500;">GeoAI</span>
+    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#faf6f5; color:#7a1f1f; border:1px solid #e6dad8; font-size:0.92em; font-weight:500;">GeoAI</span>
   </a>
   <a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:giscience" target="_blank" rel="noopener" style="text-decoration:none;" title="Google Scholar label">
-    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#eef4fb; color:#005fa3; border:1px solid #cfe0f1; font-size:0.92em; font-weight:500;">GIScience</span>
+    <span style="display:inline-block; padding:5px 14px; border-radius:999px; background:#faf6f5; color:#7a1f1f; border:1px solid #e6dad8; font-size:0.92em; font-weight:500;">GIScience</span>
   </a>
 </div>
 
@@ -768,7 +768,7 @@ redirect_from:
 </section>
 
 <section id="news">
-  <h2>📰 News</h2>
+  <h2>News</h2>
 
   <div class="news-container">
 
@@ -1077,7 +1077,7 @@ redirect_from:
 </section>
 
 <section id="educations">
-  <h2>📖 Educations</h2>
+  <h2>Educations</h2>
 
   <div class="experience-timeline" aria-label="Education history">
     <article class="experience-entry">
@@ -1119,7 +1119,7 @@ redirect_from:
 </section>
 
 <section id="experiences">
-  <h2>💻 Experiences</h2>
+  <h2>Experiences</h2>
 
   <div class="experience-timeline" aria-label="Experience history">
     <article class="experience-entry">
@@ -1211,7 +1211,7 @@ redirect_from:
 </section>
 
 <section id="teaching">
-  <h2>🖥 Teaching</h2>
+  <h2>Teaching</h2>
 
   <div class="experience-timeline" aria-label="Teaching history">
     <article class="experience-entry">
@@ -1251,7 +1251,7 @@ redirect_from:
 </section>
 
 <section id="publications">
-  <h2>📕 Selected Publications</h2>
+  <h2>Selected Publications</h2>
   <p style="font-size: 0.95em; color: #6b7280; margin-top: -6px; margin-bottom: 18px;">
     <em>I do not really have a single representative work; I love all of my papers as first or corresponding author equally, because each of them records a part of my growth.</em>
     For a complete list of my publications, please visit my
@@ -1440,7 +1440,8 @@ redirect_from:
 <style>
   .paper-box-text a.doi-inline,
   .paper-box-text a.doi-inline:hover { color: inherit; text-decoration: none; }
-  .paper-box-text .paper-honor { color: #e0201b; font-weight: 600; }
+  .paper-box-text .paper-honor { color: #500000; font-weight: 600; }
+  html[data-theme="dark"] .paper-box-text .paper-honor { color: #e5a6a6; }
 </style>
 <div class="paper-box" data-publication-year="2026" data-stage="phd">
   <div class="paper-box-image">
@@ -1644,7 +1645,7 @@ redirect_from:
 
 
 <section id="presentation">
-  <h2>🏘 Presentation</h2>
+  <h2>Presentation</h2>
   <div class="presentation-scroll" tabindex="0" aria-label="Scrollable presentation history">
     <ul class="presentation-timeline">
     <li class="presentation-year">
@@ -1970,7 +1971,7 @@ redirect_from:
   overflow-y: auto;
   padding-right: 0.9rem;
   scrollbar-width: thin;
-  scrollbar-color: #9db2c8 transparent;
+  scrollbar-color: #b5aeac transparent;
 }
 
 #partial-honors .honors-scroll::-webkit-scrollbar {
@@ -1979,7 +1980,7 @@ redirect_from:
 
 #partial-honors .honors-scroll::-webkit-scrollbar-thumb {
   border-radius: 999px;
-  background: #9db2c8;
+  background: #b5aeac;
 }
 
 #partial-honors .honors-scroll::-webkit-scrollbar-track {
@@ -1997,7 +1998,7 @@ redirect_from:
 #partial-honors .honor-year {
   margin: 0;
   padding-top: 0.1rem;
-  color: #236fa5;
+  color: #7a1f1f;
   font-size: 1.12em;
   font-weight: 750;
   line-height: 1.3;
@@ -2028,7 +2029,7 @@ redirect_from:
   left: -1.48rem;
   width: 0.55rem;
   height: 0.55rem;
-  border: 2px solid #4e93c4;
+  border: 2px solid #7a1f1f;
   border-radius: 50%;
   background: #fff;
   content: "";
@@ -2039,11 +2040,11 @@ redirect_from:
   border-bottom: 0;
 }
 
-[data-theme="dark"] #partial-honors .honor-year { color: #7eb8f7; }
+[data-theme="dark"] #partial-honors .honor-year { color: #e5a6a6; }
 [data-theme="dark"] #partial-honors .honor-list { border-left-color: #303746; }
 [data-theme="dark"] #partial-honors .honor-list li { border-bottom-color: #2a2d3a; }
 [data-theme="dark"] #partial-honors .honor-list li::before {
-  border-color: #7eb8f7;
+  border-color: #e5a6a6;
   background: #0f1117;
 }
 
@@ -2063,7 +2064,7 @@ redirect_from:
 </style>
 
 <section id="partial-honors">
-  <h2>👑 Partial Honors</h2>
+  <h2>Partial Honors</h2>
 
   <div class="honors-scroll" tabindex="0" aria-label="Scrollable selected honors">
   <div class="honors-timeline" aria-label="Selected honors and awards">
@@ -2145,7 +2146,7 @@ redirect_from:
 </section>
 
 <section id="professional-activities-and-service">
-  <h2>👔 Professional Activities and Service</h2>
+  <h2>Professional Activities and Service</h2>
     <ul>
     <li>
       <em>Student Director, <a href="https://www.aag.org/groups/geographic-information-science-and-systems/" target="_blank" rel="noopener">Geographic Information Science and Systems (GISS) Specialty Group</a></em>,
@@ -2241,7 +2242,7 @@ redirect_from:
 </section>
 
 <section id="professional-societies">
-  <h2>👥 Professional Societies</h2>
+  <h2>Professional Societies</h2>
   <ul>
     <li>
       ACM Special Interest Group on Spatial Information (ACM SIGSPATIAL)
@@ -2307,7 +2308,7 @@ redirect_from:
 </section>
 
 <section id="industry-engagement">
-  <h2>🏢 Industry Engagement</h2>
+  <h2>Industry Engagement</h2>
 
   <div class="experience-timeline" aria-label="Industry engagement">
     <article class="experience-entry">
@@ -2360,7 +2361,7 @@ redirect_from:
 
 
 <section id="media-coverage">
-  <h2>📺 Media Coverage</h2>
+  <h2>Media Coverage</h2>
 
   <div class="experience-timeline" aria-label="Media coverage">
     <article class="experience-entry">
@@ -2427,13 +2428,13 @@ redirect_from:
   <style>
     #media-coverage .experience-role a { color: inherit; text-decoration: none !important; border-bottom: 0; }
     #media-coverage .experience-role a:hover,
-    #media-coverage .experience-role a:focus-visible { color: #1b6682; text-decoration: underline !important; }
-    html[data-theme="dark"] #media-coverage .experience-role a:hover { color: #78b8cd; }
+    #media-coverage .experience-role a:focus-visible { color: #7a1f1f; text-decoration: underline !important; }
+    html[data-theme="dark"] #media-coverage .experience-role a:hover { color: #e5a6a6; }
   </style>
 </section>
 
 <section id="writing-and-reflections">
-  <h2>✍️ Writing & Reflections</h2>
+  <h2>Writing & Reflections</h2>
   <p>
     This section gathers my reading reflections, research notes, public essays,
     and thoughts from my Ph.D. journey. Compared with formal publications, these
@@ -2569,7 +2570,7 @@ redirect_from:
 </section>
 
 <section id="videos">
-  <h2>🎬 Personal Moments — A glimpse into my journey beyond research</h2>
+  <h2>Personal Moments — A glimpse into my journey beyond research</h2>
   <ul class="video-list">
     <li>
       <strong>🎓 USC Graduation Ceremony</strong>
@@ -2651,7 +2652,7 @@ redirect_from:
 #videos h2 {
   font-size: 1.5em;
   margin-bottom: 20px;
-  color: #222;
+  color: inherit;
 }
 
 .video-list {
@@ -2783,7 +2784,7 @@ document.querySelectorAll(".video-cover[data-video-src]").forEach(function (cove
 </script>
 
 <section id="personal-gallery" class="personal-gallery">
-  <h2>📸 Personal Gallery — Moments That Inspire Me</h2>
+  <h2>Personal Gallery — Moments That Inspire Me</h2>
 
   <div class="personal-gallery-grid">
     <figure>
@@ -2838,7 +2839,7 @@ document.querySelectorAll(".video-cover[data-video-src]").forEach(function (cove
 </section>
 
 <section id="miscellaneous" class="misc-section">
-  <h2>🌎 Miscellaneous</h2>
+  <h2>Miscellaneous</h2>
 
   <p class="misc-text">
     Outside of research, I play basketball 🏀, football ⚽, golf 🏌️, and <strong>eFootball</strong>,

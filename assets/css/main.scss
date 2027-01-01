@@ -73,19 +73,19 @@
   transition: background-color .15s ease, border-color .15s ease, color .15s ease, transform .15s ease;
 
   &:hover {
-    border-color: #0b3d91;
-    color: #0b3d91;
+    border-color: #7a1f1f;
+    color: #7a1f1f;
     transform: translateY(-1px);
   }
 
   &:focus-visible {
-    outline: 3px solid rgba(11, 61, 145, .28);
+    outline: 3px solid rgba(122, 31, 31, .28);
     outline-offset: 2px;
   }
 
   &.is-active {
-    border-color: #0b3d91;
-    background: #0b3d91;
+    border-color: #7a1f1f;
+    background: #7a1f1f;
     color: #fff;
   }
 }
@@ -100,13 +100,13 @@
   color: #e5e7eb;
 
   &:hover {
-    border-color: #93c5fd;
-    color: #bfdbfe;
+    border-color: #e5a6a6;
+    color: #f0c9c9;
   }
 
   &.is-active {
-    border-color: #60a5fa;
-    background: #1d4ed8;
+    border-color: #963838;
+    background: #7d2b2b;
     color: #fff;
   }
 }
@@ -192,7 +192,7 @@ h1:before,
   margin-top: .5em;
   margin-left: -.5em;
   color: white;
-  background-color: #00369f; /* default: conference blue */
+  background-color: #500000;
   font-size: .8em;
 
   /* subtle polish */
@@ -332,7 +332,7 @@ h1:before,
 .paper-link:not(.link-paper):not(.link-doi):not(.link-code):not(.link-blog):not(.link-wechat) {
   background: #f3f4f6;
   border-color: #e5e7eb;
-  color: #0B3D91;
+  color: #7a1f1f;
 
   &:hover {
     background: #e5e7eb;
@@ -595,15 +595,15 @@ h1:before,
   &:hover { border-color: var(--stage-color); color: var(--stage-color); }
 
   &.is-active {
-    border-color: var(--stage-color);
-    background: var(--stage-color);
+    border-color: #500000;
+    background: #500000;
     color: #fff;
     .stage-dot { background: #fff; }
   }
 }
 
-.publication-filter--phd { --stage-color: #6b1d2a; --stage-tint: #fbf3f4; }
-.publication-filter--ms { --stage-color: #8a5a00; --stage-tint: #fdf8ec; }
+.publication-filter--phd { --stage-color: #6e6e6e; --stage-tint: #f5f5f5; }
+.publication-filter--ms { --stage-color: #6e6e6e; --stage-tint: #f5f5f5; }
 
 [data-theme="dark"] {
   .publication-filter--phd:hover, .publication-filter--ms:hover {
@@ -616,8 +616,8 @@ h1:before,
     color: #111827;
     .stage-dot { background: #111827; }
   }
-  .publication-filter--phd { --stage-color: #f0a3ae; --stage-tint: rgba(240, 163, 174, .08); }
-  .publication-filter--ms { --stage-color: #f2c66d; --stage-tint: rgba(242, 198, 109, .08); }
+  .publication-filter--phd { --stage-color: #c9c9c9; --stage-tint: rgba(201, 201, 201, .08); }
+  .publication-filter--ms { --stage-color: #c9c9c9; --stage-tint: rgba(201, 201, 201, .08); }
 }
 
 /* Homepage palette for the inner pages; loaded last so it wins. */

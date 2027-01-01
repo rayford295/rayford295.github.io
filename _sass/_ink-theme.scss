@@ -1,19 +1,22 @@
 /* ==========================================================================
    INK THEME
-   Carries the homepage palette (ink navy, teal, gold on white) into the
-   inner pages. Light mode only; dark mode keeps _dark-mode.scss. The homepage
-   styles itself in _layouts/homepage.html, so it is excluded.
+   Charcoal and maroon on white for the inner pages. Light mode only; dark
+   mode keeps _dark-mode.scss. The homepage styles itself in
+   _layouts/homepage.html with the same values, so it is excluded.
+   Buttons and badges use $ink-fill; links use the lighter $ink-accent so
+   they do not read as black text.
    ========================================================================== */
 
-$ink: #14283d;
-$ink-2: #243b53;
-$ink-text: #2a3d50;
-$ink-muted: #58718a;
-$ink-teal: #1b6682;
-$ink-teal-hover: #0b6e8a;
-$ink-gold: #c99f53;
+$ink: #1a1a1a;
+$ink-2: #333333;
+$ink-text: #333333;
+$ink-muted: #6e6e6e;
+$ink-accent: #7a1f1f;
+$ink-accent-hover: #a02c2c;
+$ink-fill: #500000;
+$ink-fill-hover: #6d1212;
 $ink-paper: #ffffff;
-$ink-line: rgba(38, 69, 99, 0.14);
+$ink-line: rgba(0, 0, 0, 0.12);
 
 /* White under short pages too, not a white strip below the body. */
 html:not([data-theme="dark"]) {
@@ -39,12 +42,12 @@ html:not([data-theme="dark"]) body:not(.homepage-minimal) {
     color: $ink-2;
 
     &:hover {
-      color: $ink-teal-hover;
+      color: $ink-accent-hover;
     }
 
     &:before {
       height: 2px;
-      background: linear-gradient(90deg, #78b8cd, $ink-gold);
+      background: $ink-accent;
     }
   }
 
@@ -57,33 +60,33 @@ html:not([data-theme="dark"]) body:not(.homepage-minimal) {
     }
   }
 
-  /* Links: teal with a light underline that firms up on hover.
+  /* Links: maroon with a light underline that firms up on hover.
      Publication buttons keep their own colours. */
   .page__content a:not(.paper-link):not(.publication-filter):not(.paper-venue-url) {
-    color: $ink-teal;
+    color: $ink-accent;
     text-decoration: underline;
-    text-decoration-color: rgba(27, 102, 130, 0.3);
+    text-decoration-color: rgba(122, 31, 31, 0.3);
     text-decoration-thickness: 1px;
     text-underline-offset: 0.18em;
     transition: color 0.15s ease, text-decoration-color 0.15s ease;
 
     &:hover,
     &:focus-visible {
-      color: $ink-teal-hover;
+      color: $ink-accent-hover;
       text-decoration-color: currentColor;
     }
   }
 
   .page__content blockquote {
-    border-left-color: $ink-gold;
-    background: rgba(201, 159, 83, 0.06);
+    border-left-color: $ink-accent;
+    background: rgba(122, 31, 31, 0.04);
     color: $ink-2;
   }
 
   /* Sidebar profile. */
   .author__avatar img {
     border: 3px solid #fff;
-    box-shadow: 0 0.5rem 1.6rem rgba(37, 56, 78, 0.16), 0 0 0 1px $ink-line;
+    box-shadow: 0 0.5rem 1.6rem rgba(0, 0, 0, 0.16), 0 0 0 1px $ink-line;
   }
 
   .author__name {
@@ -99,18 +102,23 @@ html:not([data-theme="dark"]) body:not(.homepage-minimal) {
     color: $ink-2;
 
     &:hover {
-      color: $ink-teal-hover;
+      color: $ink-accent-hover;
     }
+  }
+
+  /* One grey for every icon instead of each network's brand colour. */
+  .author__urls.social-icons i {
+    color: $ink-muted;
   }
 
   /* News cards. */
   .news-item {
-    border-left-color: $ink-teal;
-    box-shadow: 0 3px 10px rgba(37, 56, 78, 0.08);
+    border-left-color: $ink-accent;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
   }
 
   .news-date {
-    color: $ink-teal;
+    color: $ink-accent;
   }
 
   .news-text {
@@ -119,17 +127,17 @@ html:not([data-theme="dark"]) body:not(.homepage-minimal) {
 
   /* Publication filters follow the homepage's primary button colour. */
   .publication-filter:not(.publication-filter--phd):not(.publication-filter--ms) {
-    border-color: rgba(38, 69, 99, 0.24);
+    border-color: rgba(0, 0, 0, 0.2);
     color: $ink-2;
 
     &:hover {
-      border-color: $ink-teal;
-      color: $ink-teal;
+      border-color: $ink-accent;
+      color: $ink-accent;
     }
 
     &.is-active {
-      border-color: #1d4563;
-      background: #1d4563;
+      border-color: $ink-fill;
+      background: $ink-fill;
       color: #fff;
     }
   }
@@ -219,46 +227,53 @@ html:not([data-theme="dark"]) body:not(.homepage-minimal) {
 }
 
 /* Entries without a tone class (all of them today) get the ink palette:
-   Paper filled navy, links outlined, GitHub dark. A tone-journal /
+   Paper filled maroon, every other button outlined. A tone-journal /
    tone-conf / tone-book class on .paper-box still takes precedence. */
 .paper-box:not(.tone-journal):not(.tone-conf):not(.tone-book) {
-  --tone-bg: #1d4563;
-  --tone-bg-hover: #123e5a;
-  --tone-border: rgba(38, 69, 99, 0.32);
+  --tone-bg: #{$ink-fill};
+  --tone-bg-hover: #{$ink-fill-hover};
+  --tone-border: rgba(0, 0, 0, 0.22);
   --tone-fg: #fff;
 
   .link-paper {
-    border-color: #1d4563;
+    border-color: $ink-fill;
   }
 
-  .link-doi {
-    color: #1d4563;
+  .link-doi,
+  .link-code,
+  .link-blog,
+  .link-wechat {
+    border-color: var(--tone-border);
+    background: transparent;
+    color: $ink;
   }
 }
 
 html:not([data-theme="dark"]) body:not(.homepage-minimal) {
-  .link-doi:hover {
-    border-color: $ink-teal;
-    background: rgba(27, 102, 130, 0.06);
-    color: $ink-teal;
+  .link-doi:hover,
+  .link-code:hover,
+  .link-blog:hover,
+  .link-wechat:hover {
+    border-color: $ink-accent;
+    background: rgba(122, 31, 31, 0.06);
+    color: $ink-accent;
   }
 }
 
 [data-theme="dark"] {
   .paper-box:not(.tone-journal):not(.tone-conf):not(.tone-book) {
-    --tone-bg: #2b5c80;
-    --tone-bg-hover: #346c95;
+    --tone-bg: #7d2b2b;
+    --tone-bg-hover: #963838;
 
     .link-paper {
-      border-color: #2b5c80;
+      border-color: #7d2b2b;
       color: #fff;
     }
 
-    .link-code {
-      color: #fff;
-    }
-
-    .link-doi {
+    .link-doi,
+    .link-code,
+    .link-blog,
+    .link-wechat {
       border-color: #4b5563;
       color: #c9d1d9;
     }
