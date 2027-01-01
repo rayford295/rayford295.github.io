@@ -695,7 +695,7 @@ layout: compress
           <time class="homepage-minimal__world-clock-digital" datetime="">--:--</time>
         </article>
         <article class="homepage-minimal__world-clock" data-time-zone="Asia/Shanghai">
-          <p class="homepage-minimal__world-clock-city">Shenzhen, China</p>
+          <p class="homepage-minimal__world-clock-city">Beijing, China</p>
           <div class="homepage-minimal__world-clock-face" aria-hidden="true">
             <span class="homepage-minimal__world-clock-hand homepage-minimal__world-clock-hand--hour"></span>
             <span class="homepage-minimal__world-clock-hand homepage-minimal__world-clock-hand--minute"></span>
@@ -873,7 +873,7 @@ layout: compress
   var land = [];
   for (var r = 0; r < ROWS; r++) { var hex = MASK.substr(r * 36, 36), bits = BigInt('0x' + hex).toString(2).padStart(COLS, '0'); for (var c = 0; c < COLS; c++) if (bits[c] === '1') land.push([-180 + STEP / 2 + c * STEP, LAT0 - r * STEP]); }
   var HOME = [-96.33, 30.63];
-  var CITY = { "Xi'an, China": [108.94, 34.34], 'Shenzhen, China': [114.06, 22.54], 'Los Angeles, USA': [-118.24, 34.05], 'Helsinki, Finland': [24.94, 60.17], 'Texas, USA': HOME, 'New York, USA': [-74.0, 40.71] };
+  var CITY = { "Xi'an, China": [108.94, 34.34], 'Beijing, China': [116.41, 39.90], 'Los Angeles, USA': [-118.24, 34.05], 'Helsinki, Finland': [24.94, 60.17], 'Texas, USA': HOME, 'New York, USA': [-74.0, 40.71] };
   var clocks = [].slice.call(document.querySelectorAll('.homepage-minimal__world-clock'));
   var W, H, s, ox, oy, active = 0, locked = false, t0 = performance.now(), raf;
   function size() {
