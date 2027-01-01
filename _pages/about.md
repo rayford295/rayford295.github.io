@@ -199,9 +199,6 @@ redirect_from:
     #presentation .presentation-items strong {
       font-weight: 600;
     }
-    #presentation .presentation-items a {
-      font-weight: 400;
-    }
     #presentation .presentation-items > li > a:not(:hover):not(:focus-visible) {
       color: #6b6b6b;
     }

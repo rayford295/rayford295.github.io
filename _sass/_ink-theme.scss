@@ -57,11 +57,10 @@ html:not([data-theme="dark"]) body:not(.homepage-minimal) {
     }
   }
 
-  /* Links: semibold black, no underline, red on hover.
+  /* Links: same weight as the text around them, no underline, red on hover.
      Publication buttons keep their own colours. */
   .page__content a:not(.paper-link):not(.publication-filter):not(.paper-venue-url) {
     color: $ink;
-    font-weight: 600;
     transition: color 0.15s ease;
 
     &:hover,
