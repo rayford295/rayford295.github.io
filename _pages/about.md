@@ -651,8 +651,8 @@ redirect_from:
 
 <section id="about-me">
   <div class="job-market" style="border: 1px solid rgba(0,0,0,0.12); border-radius: 10px; background: #ffffff; box-shadow: 0 0.4rem 1.2rem rgba(0,0,0,0.06); padding: 14px 18px; margin: 0 0 1.4em; line-height: 1.6; color: #222222;">
-    <strong style="color: #c8201b; font-size: 1.05em;">Open to opportunities · Fall 2027</strong><br>
-    I am seeking <strong>postdoctoral fellowships</strong> and <strong>industry R&amp;D roles</strong> in AI for Science, multimodal AI, and agentic systems, starting Fall 2027.
+    <strong style="color: #c8201b; font-size: 1.05em;">Open to opportunities · Summer 2027</strong><br>
+    I am seeking <strong>postdoctoral fellowships</strong> and <strong>industry R&amp;D roles</strong> in AI for Science, multimodal AI, and agentic systems, starting Summer 2027.
     My expertise spans multi-agent systems, vision-language models, and high-performance computing.
     Please feel free to reach out at <a href="mailto:yyf990925@gmail.com">yyf990925@gmail.com</a>.
   </div>
