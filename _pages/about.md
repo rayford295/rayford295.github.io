@@ -265,6 +265,13 @@ redirect_from:
       object-fit: contain;
     }
 
+    /* Several logos are dark ink on transparent: give them a white tile in dark mode. */
+    html[data-theme="dark"] #professional-societies .society-logo-frame,
+    html[data-theme="dark"] #presentation .conference-logo-frame {
+      border-radius: 8px;
+      background: #fff;
+    }
+
     #presentation .conference-logo-caption {
       display: block;
       padding-top: 0.45rem;
