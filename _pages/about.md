@@ -1096,8 +1096,8 @@ redirect_from:
       <div class="experience-content">
         <p class="experience-date">Aug. 2024 – Present</p>
         <p class="experience-role">Ph.D. Candidate in Geography (GeoAI)</p>
-        <p class="experience-summary">Advisor: Prof. Lei Zou, GEAR Lab.</p>
-        <p class="experience-organization">Texas A&amp;M University</p>
+        <p class="experience-summary">Advisor: <a href="https://artsci.tamu.edu/geography/contact/profiles/lei-zou.html" target="_blank" rel="noopener noreferrer">Prof. Lei Zou</a>, <a href="https://www.geoearlab.com" target="_blank" rel="noopener noreferrer">GEAR Lab</a>.</p>
+        <p class="experience-organization"><a href="https://www.tamu.edu/" target="_blank" rel="noopener noreferrer">Texas A&amp;M University</a></p>
       </div>
     </article>
 
@@ -1108,8 +1108,8 @@ redirect_from:
       <div class="experience-content">
         <p class="experience-date">Aug. 2022 – May 2024</p>
         <p class="experience-role">M.S. in Spatial Data Science</p>
-        <p class="experience-summary">Advisors: Prof. John Wilson and Prof. Siqin Wang.</p>
-        <p class="experience-organization">University of Southern California</p>
+        <p class="experience-summary">Advisors: <a href="https://dornsife.usc.edu/spatial/profile/john-p-wilson/" target="_blank" rel="noopener noreferrer">Prof. John Wilson</a> and <a href="https://dornsife.usc.edu/spatial/profile/siqin-sisi-wang/" target="_blank" rel="noopener noreferrer">Prof. Siqin Wang</a>.</p>
+        <p class="experience-organization"><a href="https://www.usc.edu/" target="_blank" rel="noopener noreferrer">University of Southern California</a></p>
       </div>
     </article>
 
@@ -1120,8 +1120,8 @@ redirect_from:
       <div class="experience-content">
         <p class="experience-date">Aug. 2018 – May 2022</p>
         <p class="experience-role">B.S. in Software Engineering</p>
-        <p class="experience-summary">Advisors: Prof. Jieren Cheng and Prof. Qi Qi.</p>
-        <p class="experience-organization">Hainan University</p>
+        <p class="experience-summary">Advisors: <a href="https://cs.hainanu.edu.cn/info/1104/1857.htm" target="_blank" rel="noopener noreferrer">Prof. Jieren Cheng</a> and <a href="https://cs.hainanu.edu.cn/info/1198/1882.htm" target="_blank" rel="noopener noreferrer">Prof. Qi Qi</a>.</p>
+        <p class="experience-organization"><a href="https://www.hainanu.edu.cn/" target="_blank" rel="noopener noreferrer">Hainan University</a></p>
       </div>
     </article>
   </div>
